@@ -27,6 +27,9 @@ import bcrypt from "bcryptjs";
 import { readCopyrightNotices, toAscii } from "./midi-credit.js";
 import type { NextFunction, Request, Response } from "express";
 
+// These tests cover the string-instrument filters too, so the content pack for them is switched on
+// before the app (and its content) is imported.
+process.env.COURSE_PACKS = "piano,guitar,violin";
 const TEST_DATABASE_URL = process.env.TEST_DATABASE_URL;
 const SCORE_FIXTURE = join(import.meta.dirname, "scores/fixtures/liliuokalani-aloha-oe.mxl");
 const SCORE_FIXTURES = join(import.meta.dirname, "scores/fixtures");
