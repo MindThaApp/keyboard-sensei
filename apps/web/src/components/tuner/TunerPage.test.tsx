@@ -4,7 +4,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { FrameAnalyser } from "@keyboard-sensei/audio-analysis";
 import { detune, karplusStrong, sawtooth } from "@keyboard-sensei/audio-analysis/testing";
 import { MicSessionFactoryContext } from "../../audio/mic/useMicSession";
-import { toMicFrame, type MicFrame } from "../../audio/mic/micProcessorCore";
+import { toMicFrame, type MicFrame } from "@keyboard-sensei/audio-analysis/mic";
 import type { MicSession, OpenMicSession } from "../../audio/mic/micPipeline";
 import { MicError } from "../../audio/mic/micPipeline";
 import TunerPage from "./TunerPage";

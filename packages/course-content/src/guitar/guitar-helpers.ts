@@ -1,7 +1,7 @@
 import type { ChordTarget, ExpectedNoteEvent, GuitarHint, Lesson, LessonSection, MidiExercise } from "@keyboard-sensei/shared-types";
 import { BEGINNER_CONFIG, ELEMENTARY_CONFIG } from "@keyboard-sensei/midi-engine";
 import { chordBassPitchClass, chordMidiNotes, chordPitchClasses, fretToMidi, guitarChord, GUITAR_CHORDS, parseChordSymbol } from "@keyboard-sensei/music-theory";
-import { defineLesson } from "./helpers.js";
+import { defineLesson } from "../authoring/helpers.js";
 
 /**
  * Authoring toolkit for guitar content. Exercises are written the way a guitarist reads them:

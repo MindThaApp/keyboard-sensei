@@ -1,8 +1,8 @@
 import type { AnalysisProfileId, MicCalibration } from "@keyboard-sensei/audio-analysis";
 import { lastMicDeviceId, micCalibrationFor, rememberMicDevice } from "./micCalibrationStore";
-import { QUIET_PITCH_DB, type MicNoteFrame } from "./micNoteSource";
+import { QUIET_PITCH_DB, onPerfClock, type MicNoteFrame, type MicProfileId } from "@keyboard-sensei/audio-analysis/mic";
 import { openMicSession, type MicSession, type OpenMicSession } from "./micPipeline";
-import type { MicFrame } from "./micProcessorCore";
+
 
 /**
  * Microphone capture for mic grading: the "mic-analyser" AudioWorklet pipeline
@@ -12,8 +12,7 @@ import type { MicFrame } from "./micProcessorCore";
  * device: the worklet posts derived numbers only.
  */
 
-/** Instruments mic grading listens for; each has its own range, window and hop (ANALYSIS_PROFILES). */
-export type MicProfileId = Exclude<AnalysisProfileId, "tuner">;
+export type { MicProfileId };
 
 export interface MicCapture {
   deviceId: string;
@@ -30,20 +29,6 @@ export interface MicCaptureOptions {
   open?: OpenMicSession;
 }
 
-/** A worklet frame (AudioContext seconds) on the performance.now() clock (seconds). */
-export function onPerfClock(frame: MicFrame, toPerfMs: (contextTime: number) => number): MicNoteFrame {
-  const offsetS = toPerfMs(frame.time) / 1000 - frame.time;
-  return {
-    time: frame.time + offsetS,
-    pitchTime: frame.pitchTime + offsetS,
-    levelDb: frame.levelDb,
-    gated: frame.gated,
-    onset: frame.onset === null ? null : frame.onset + offsetS,
-    candidates: frame.candidates,
-    voicedProbability: frame.voicedProbability,
-    frequency: frame.frequency,
-  };
-}
 
 /** Opens the mic (errors are `MicError`s from micPipeline.ts) and calls `onFrame` for every analysis frame. */
 export async function startMicCapture(profile: MicProfileId, onFrame: (frame: MicNoteFrame) => void, options: MicCaptureOptions = {}): Promise<MicCapture> {

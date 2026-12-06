@@ -1,4 +1,4 @@
-import { MicProcessorCore, type FromMainMessage, type MicProcessorOptions } from "./micProcessorCore";
+import { MicProcessorCore, type FromMainMessage, type MicProcessorOptions } from "@keyboard-sensei/audio-analysis/mic";
 
 /**
  * AudioWorklet module "mic-analyser" (spec 4.1). Bundled by Vite as its own

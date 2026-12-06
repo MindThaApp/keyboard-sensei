@@ -19,7 +19,7 @@ import { getAudioContext } from "../../audio/audioEngine";
 import { latencyOffsetMs } from "../../audio/latency";
 import { listMicInputs, type MicInputDevice, type MicSession } from "../../audio/mic/micPipeline";
 import { micCalibrationFor, saveMicCalibration } from "../../audio/mic/micCalibrationStore";
-import type { MicFrame } from "../../audio/mic/micProcessorCore";
+import type { MicFrame } from "@keyboard-sensei/audio-analysis/mic";
 import { useMicSession } from "../../audio/mic/useMicSession";
 import { playClick } from "../../utils/clickTimbres";
 import { MicPermissionNotice } from "./MicPermissionNotice";

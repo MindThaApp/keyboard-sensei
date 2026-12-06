@@ -1,9 +1,11 @@
 import { describe, expect, it } from "vitest";
-import { renderStrums } from "@keyboard-sensei/audio-analysis/chord";
+import { renderStrums } from "../chord/index.js";
 import { GUITAR_CHORDS, chordMidiNotes } from "@keyboard-sensei/music-theory";
 import { scoreChordExercise } from "@keyboard-sensei/midi-engine";
-import { StrumSession } from "./strumSession";
-import { exercises } from "../../../../api/src/content";
+import { StrumSession } from "./strumSession.js";
+import { buildGuitarCourse } from "@keyboard-sensei/course-content";
+
+const { exercises } = buildGuitarCourse();
 
 const SR = 48000;
 

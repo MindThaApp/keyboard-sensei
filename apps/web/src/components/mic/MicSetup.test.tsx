@@ -3,7 +3,7 @@ import { act, fireEvent, render, screen } from "@testing-library/react";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { whiteNoise, sine, mix } from "@keyboard-sensei/audio-analysis/testing";
 import type { MicSession, OpenMicSession } from "../../audio/mic/micPipeline";
-import type { MicFrame } from "../../audio/mic/micProcessorCore";
+import type { MicFrame } from "@keyboard-sensei/audio-analysis/mic";
 import { MicSessionFactoryContext } from "../../audio/mic/useMicSession";
 import { resetMicCalibrationCache } from "../../audio/mic/micCalibrationStore";
 

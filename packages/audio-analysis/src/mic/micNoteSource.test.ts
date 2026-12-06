@@ -1,9 +1,8 @@
 import { describe, expect, it } from "vitest";
 import type { RawMidiEvent } from "@keyboard-sensei/shared-types";
-import { FrameAnalyser } from "@keyboard-sensei/audio-analysis";
+import { FrameAnalyser } from "../index.js";
 import { renderMelody, type MelodyNote, type MelodyOptions } from "@keyboard-sensei/audio-analysis/testing";
-import { onPerfClock, type MicProfileId } from "./micCapture";
-import { CLICK_GUARD_MS, MicNoteSource, QUIET_PITCH_DB, detectedToPerformed, levelToVelocity, type MicNoteSourceOptions } from "./micNoteSource";
+import { CLICK_GUARD_MS, onPerfClock, type MicProfileId, MicNoteSource, QUIET_PITCH_DB, detectedToPerformed, levelToVelocity, type MicNoteSourceOptions } from "./micNoteSource.js";
 
 const SR = 48_000;
 

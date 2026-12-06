@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import { validateLesson, validateMidiExercise } from "@keyboard-sensei/lesson-engine";
 import type { Lesson, LessonSection, NotationSection } from "@keyboard-sensei/shared-types";
-import { exercises as existingExercises, lessons as existingLessons } from "../content.js";
-import { midi } from "./build.js";
+import { exercises as existingExercises, lessons as existingLessons } from "../all.js";
+import { midi } from "../authoring/build.js";
 import { violinTier34Exercises, violinTier34Lessons, type ViolinExercise } from "./violin-tier34.js";
 
 const ENTRY = "violin-tier-2-last";

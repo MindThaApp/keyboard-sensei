@@ -8,7 +8,7 @@ import { metronome } from "../../utils/metronome";
 import { playSequence } from "../../audio/noteSequence";
 import { latencyOffsetMs } from "../../audio/latency";
 import { coveredNoteIds } from "./exerciseCoverage";
-import type { MicNoteSource } from "../../audio/mic/micNoteSource";
+import type { MicNoteSource } from "@keyboard-sensei/audio-analysis/mic";
 import { beatGridClicks } from "../../audio/mic/useMicInput";
 import { micNotesOnTimeline, type PauseSpan } from "../mic/exerciseInput";
 

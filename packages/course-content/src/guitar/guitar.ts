@@ -1,5 +1,5 @@
 import type { Lesson, LessonSection, MidiExercise } from "@keyboard-sensei/shared-types";
-import { midiSection, quiz, rewards } from "./helpers.js";
+import { midiSection, quiz, rewards } from "../authoring/helpers.js";
 import { chordDiagramsSection, fretboardSection, guitarLesson, guitarNotationSection, strumDrill, tabDrill } from "./guitar-helpers.js";
 
 /**

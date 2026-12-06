@@ -1,7 +1,7 @@
 import type { ExerciseKey, MidiExercise } from "@keyboard-sensei/shared-types";
 import { isViolinHint, type ViolinHint } from "@keyboard-sensei/shared-types";
 import { FINGER_PATTERNS, defaultFingering, printedMarks, type FingerPatternId, type ViolinFingering } from "@keyboard-sensei/music-theory/violin";
-import { drill, vexKey, type DrillInput } from "./build.js";
+import { drill, vexKey, type DrillInput } from "../authoring/build.js";
 
 /** Finger patterns taught so far, in the order lessons introduce them. */
 export const FIRST_PATTERN: readonly FingerPatternId[] = ["high2"];

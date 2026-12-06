@@ -1,5 +1,5 @@
 import type { Lesson, MidiExercise } from "@keyboard-sensei/shared-types";
-import { defineLesson, midiSection, quiz, rewards } from "./helpers.js";
+import { defineLesson, midiSection, quiz, rewards } from "../authoring/helpers.js";
 import { BOTH_PATTERNS, fingerboardData, violinDrill, violinNotation } from "./violin-helpers.js";
 
 /**

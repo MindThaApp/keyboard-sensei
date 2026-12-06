@@ -2,8 +2,8 @@ import { describe, expect, it } from "vitest";
 import { validateLesson, validateMidiExercise } from "@keyboard-sensei/lesson-engine";
 import { GUITAR_CHORDS, STANDARD_TUNING, chordBassPitchClass, chordPitchClasses, fretToMidi, parseChordSymbol } from "@keyboard-sensei/music-theory";
 import { isGuitarHint, type Lesson } from "@keyboard-sensei/shared-types";
-import { exercises as allExercises, lessons as allLessons } from "./content.js";
-import { validateTiers } from "./content/tiers.js";
+import { exercises as allExercises, lessons as allLessons } from "../all.js";
+import { validateCourseTiers as validateTiers } from "../tiers.js";
 
 const exerciseIdsOf = (lesson: Lesson) => lesson.sections.flatMap((s) => (s.type === "midi-exercise" ? [s.exerciseId] : []));
 const guitarLessons = allLessons.filter((lesson) => lesson.instrument === "guitar");

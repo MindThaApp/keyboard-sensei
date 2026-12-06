@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from "react";
 import type { MidiExercise } from "@keyboard-sensei/shared-types";
 import { useMicInput, type MicInput } from "../../audio/mic/useMicInput";
-import type { MicNoteSource } from "../../audio/mic/micNoteSource";
+import type { MicNoteSource } from "@keyboard-sensei/audio-analysis/mic";
 import { micEligibility, type ExerciseInputMode, type MicEligibility } from "./exerciseInput";
 
 export interface ExerciseInputState {

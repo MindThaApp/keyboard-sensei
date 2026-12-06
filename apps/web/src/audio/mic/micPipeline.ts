@@ -1,6 +1,6 @@
 import type { AnalysisProfileId } from "@keyboard-sensei/audio-analysis";
 import { getAudioContext, perfTimeAt } from "../audioEngine";
-import type { FromMainMessage, MicFrame, ToMainMessage } from "./micProcessorCore";
+import type { FromMainMessage, MicFrame, ToMainMessage } from "@keyboard-sensei/audio-analysis/mic";
 
 /**
  * The browser side of the mic pipeline (spec 4.1): getUserMedia with voice

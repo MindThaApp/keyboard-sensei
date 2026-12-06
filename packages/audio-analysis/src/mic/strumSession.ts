@@ -1,4 +1,4 @@
-import { analyseStrums } from "@keyboard-sensei/audio-analysis/chord";
+import { analyseStrums } from "../chord/index.js";
 import type { ChordDetection } from "@keyboard-sensei/shared-types";
 
 /**

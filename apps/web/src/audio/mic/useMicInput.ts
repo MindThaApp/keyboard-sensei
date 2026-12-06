@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 import { startMicCapture, type MicCapture, type MicProfileId } from "./micCapture";
-import { MicNoteSource, type MicListenState } from "./micNoteSource";
+import { MicNoteSource, type MicListenState } from "@keyboard-sensei/audio-analysis/mic";
 import { checkMicPermission, requestMicPermission } from "./micPermission";
 import { MicError } from "./micPipeline";
 import { loadA4Hz } from "./micSettings";

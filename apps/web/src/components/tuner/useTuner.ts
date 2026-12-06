@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from "react";
 import { TunerSmoother, type TunerReading } from "@keyboard-sensei/audio-analysis";
 import type { MicSession } from "../../audio/mic/micPipeline";
-import type { MicFrame } from "../../audio/mic/micProcessorCore";
+import type { MicFrame } from "@keyboard-sensei/audio-analysis/mic";
 
 export type TunerSignal = "listening" | "too-quiet" | "too-noisy";
 

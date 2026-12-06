@@ -25,6 +25,9 @@ importers:
       '@keyboard-sensei/challenge-gen':
         specifier: workspace:*
         version: link:../../packages/challenge-gen
+      '@keyboard-sensei/course-content':
+        specifier: workspace:*
+        version: link:../../packages/course-content
       '@keyboard-sensei/lesson-engine':
         specifier: workspace:*
         version: link:../../packages/lesson-engine
@@ -269,6 +272,12 @@ importers:
         specifier: workspace:*
         version: link:../shared-types
     devDependencies:
+      '@keyboard-sensei/course-content':
+        specifier: workspace:*
+        version: link:../course-content
+      '@keyboard-sensei/midi-engine':
+        specifier: workspace:*
+        version: link:../midi-engine
       typescript:
         specifier: ^5.8.3
         version: 5.9.3
@@ -277,6 +286,28 @@ importers:
         version: 3.2.6(@types/node@26.0.1)(jiti@2.7.0)(jsdom@30.1.3)(tsx@4.22.4)
 
   packages/challenge-gen:
+    devDependencies:
+      typescript:
+        specifier: ^5.8.3
+        version: 5.9.3
+      vitest:
+        specifier: ^3.2.4
+        version: 3.2.6(@types/node@26.0.1)(jiti@2.7.0)(jsdom@30.1.3)(tsx@4.22.4)
+
+  packages/course-content:
+    dependencies:
+      '@keyboard-sensei/lesson-engine':
+        specifier: workspace:*
+        version: link:../lesson-engine
+      '@keyboard-sensei/midi-engine':
+        specifier: workspace:*
+        version: link:../midi-engine
+      '@keyboard-sensei/music-theory':
+        specifier: workspace:*
+        version: link:../music-theory
+      '@keyboard-sensei/shared-types':
+        specifier: workspace:*
+        version: link:../shared-types
     devDependencies:
       typescript:
         specifier: ^5.8.3

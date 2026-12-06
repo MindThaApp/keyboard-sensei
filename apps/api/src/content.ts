@@ -1,6 +1,6 @@
 import type { ExerciseDynamics, Lesson, MidiExercise } from "@keyboard-sensei/shared-types";
-import { chainLessons } from "./content/helpers.js";
-import { estimateLessonMinutes } from "./content/build.js";
+import { chainLessons } from "@keyboard-sensei/course-content/authoring";
+import { estimateLessonMinutes } from "@keyboard-sensei/course-content/authoring";
 import { coreLessons, coreExercises } from "./content/core.js";
 import { repertoireLessons, repertoireExercises } from "./content/repertoire.js";
 import { earTrainingLessons, earTrainingExercises } from "./content/ear-training.js";
@@ -10,10 +10,7 @@ import { readingLessons, readingExercises } from "./content/reading.js";
 import { modernLessons, modernExercises } from "./content/modern.js";
 import { tierOf, withTier, validateTiers } from "./content/tiers.js";
 import { keyLessons, keyExercises } from "./content/keys.js";
-import { guitarChordsLessons, guitarExercises, guitarFoundationsLessons } from "./content/guitar.js";
-import { violinLessons, violinExercises } from "./content/violin.js";
-import { buildGuitarAdvancedLessons, guitarAdvancedExercises } from "./content/guitar-advanced.js";
-import { violinTier34Exercises, violinTier34Lessons } from "./content/violin-tier34.js";
+import { buildGuitarCourse, buildViolinCourse } from "@keyboard-sensei/course-content";
 
 /**
  * Exercises scored on dynamics as well (see ExerciseDynamics), because their
@@ -30,6 +27,17 @@ export const DYNAMICS_OPT_IN: Record<string, ExerciseDynamics> = {
   "broken-c-f-g-c": { evenVolume: true },
 };
 
+/**
+ * Course packs this server serves. The piano app serves only "piano"; the guitar and violin
+ * courses live in @keyboard-sensei/course-content and are opt-in (COURSE_PACKS="piano,guitar,violin")
+ * for hosts and tests that serve them.
+ */
+export function enabledPacks(env: string | undefined = process.env.COURSE_PACKS): Set<string> {
+  return new Set((env ?? "piano").split(",").map((pack) => pack.trim()).filter(Boolean));
+}
+const packs = enabledPacks();
+const extraCourses = [...(packs.has("guitar") ? [buildGuitarCourse()] : []), ...(packs.has("violin") ? [buildViolinCourse()] : [])];
+
 export const exercises: MidiExercise[] = [
   ...coreExercises,
   ...repertoireExercises,
@@ -39,10 +47,7 @@ export const exercises: MidiExercise[] = [
   ...keyExercises,
   ...readingExercises,
   ...modernExercises,
-  ...guitarExercises,
-  ...violinExercises,
-  ...guitarAdvancedExercises,
-  ...violinTier34Exercises,
+  ...extraCourses.flatMap((course) => course.exercises),
 ].map((exercise) => (DYNAMICS_OPT_IN[exercise.exerciseId] ? { ...exercise, dynamics: DYNAMICS_OPT_IN[exercise.exerciseId] } : exercise));
 
 const exerciseById = new Map(exercises.map((exercise) => [exercise.exerciseId, exercise]));
@@ -73,32 +78,10 @@ const readingPath = chainLessons(byTier(readingLessons), ["lesson-11"]);
 // Modern Chords opens after the foundation assessment (lesson 12), which covers triads.
 const modernPath = chainLessons(byTier(modernLessons), ["lesson-12"]);
 
-// Guitar has its own two paths, independent of the piano chain: a guitar lesson never unlocks from a piano
-// lesson. Chords start once the learner has tuned up and picked their first rhythms.
-const guitarFoundationsBase = chainLessons(byTier(guitarFoundationsLessons));
-const guitarChordsBase = chainLessons(byTier(guitarChordsLessons), ["guitar-open-string-rhythm"]);
-
-// Tiers 3-4 continue each guitar path from its last tier 0-2 lesson.
-const lastId = (path: Lesson[]): string => {
-  const last = path[path.length - 1];
-  if (!last) throw new Error("content.ts: an instrument path is empty");
-  return last.id;
-};
-const guitarAdvanced = buildGuitarAdvancedLessons({
-  foundations: [lastId(guitarFoundationsBase)],
-  chordsRhythm: [lastId(guitarChordsBase)],
-});
-const guitarFoundationsPath = [...guitarFoundationsBase, ...guitarAdvanced.filter((lesson) => lesson.path === "guitar-foundations")];
-const guitarChordsPath = [...guitarChordsBase, ...guitarAdvanced.filter((lesson) => lesson.path === "guitar-chords-rhythm")];
-
-// Violin opens straight away: no piano lesson is a prerequisite. Its chain is its own; the
-// violin-technique path (tiers 3-4) follows the last tier 0-2 violin lesson.
-const violinFoundationsPath = chainLessons(byTier(violinLessons));
-const violinTechniquePath: Lesson[] = violinTier34Lessons([lastId(violinFoundationsPath)]);
-
-export const lessons: Lesson[] = [...classicalPath, ...readingPath, ...modernPath, ...guitarFoundationsPath, ...guitarChordsPath, ...violinFoundationsPath, ...violinTechniquePath]
+export const lessons: Lesson[] = [...classicalPath, ...readingPath, ...modernPath]
   .map(withPractice)
   .map(withTier)
-  .map((lesson) => ({ ...lesson, estimatedMinutes: estimateLessonMinutes(lesson, exerciseById) }));
+  .map((lesson) => ({ ...lesson, estimatedMinutes: estimateLessonMinutes(lesson, exerciseById) }))
+  .concat(extraCourses.flatMap((course) => course.lessons));
 
 validateTiers(lessons);

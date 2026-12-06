@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { sawtooth, concat, silence } from "@keyboard-sensei/audio-analysis/testing";
-import { MicProcessorCore, type ToMainMessage } from "./micProcessorCore";
+import { MicProcessorCore, type ToMainMessage } from "./micProcessorCore.js";
 
 describe("mic worklet core", () => {
   it("turns render quanta into frames on the AudioContext clock", () => {

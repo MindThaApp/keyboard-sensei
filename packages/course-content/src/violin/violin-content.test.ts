@@ -1,9 +1,9 @@
 import { describe, expect, it } from "vitest";
 import { validateLesson, validateMidiExercise, violinExerciseProblems } from "@keyboard-sensei/lesson-engine";
 import { isViolinHint, type GuitarHint, type ViolinHint } from "@keyboard-sensei/shared-types";
-import { lessons, exercises } from "./content.js";
-import { violinExercises, violinLessons } from "./content/violin.js";
-import { violinDrill, violinNotation } from "./content/violin-helpers.js";
+import { lessons, exercises } from "../all.js";
+import { violinExercises, violinLessons } from "./violin.js";
+import { violinDrill, violinNotation } from "./violin-helpers.js";
 
 const exerciseById = new Map(exercises.map((exercise) => [exercise.exerciseId, exercise]));
 const allViolin = lessons.filter((lesson) => lesson.instrument === "violin");

@@ -1,7 +1,7 @@
 import type { ExerciseKey, Lesson, LessonSection, MidiExercise, SkillChip, TierId, ViolinHint, ViolinString } from "@keyboard-sensei/shared-types";
 import { printedMarks } from "@keyboard-sensei/music-theory/violin";
-import { authoredSpellings, drill, estimateLessonMinutes, midi } from "./build.js";
-import { chainLessons, defineLesson, midiSection, quiz, rewards } from "./helpers.js";
+import { authoredSpellings, drill, estimateLessonMinutes, midi } from "../authoring/build.js";
+import { chainLessons, defineLesson, midiSection, quiz, rewards } from "../authoring/helpers.js";
 
 /**
  * Violin lessons for tiers 3 and 4 (milestone M12, spec section 3.2):

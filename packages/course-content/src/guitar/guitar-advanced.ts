@@ -3,7 +3,7 @@ import {
   GUITAR_BARRE_CHORDS, GUITAR_CHORDS, chordBassPitchClass, chordMidiNotes, chordPitchClasses, fretToMidi, fretsForMidi,
   type GuitarChordShape,
 } from "@keyboard-sensei/music-theory";
-import { chainLessons, quiz, rewards } from "./helpers.js";
+import { chainLessons, quiz, rewards } from "../authoring/helpers.js";
 import { guitarNotationSection, type GuitarNotation, type GuitarNotationNote } from "./guitar-helpers.js";
 
 /**

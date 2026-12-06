@@ -3,7 +3,7 @@ import { GUITAR_BARRE_CHORDS, GUITAR_CHORDS, chordPitchClasses, fretToMidi, GUIT
 import { lessonSchema, midiExerciseSchema } from "@keyboard-sensei/lesson-engine";
 import { isGuitarHint } from "@keyboard-sensei/shared-types";
 import { buildGuitarAdvancedLessons, guitarAdvancedExercises as exercises, guitarAdvancedLessons as lessons } from "./guitar-advanced.js";
-import { exercises as existingExercises, lessons as existingLessons } from "../content.js";
+import { exercises as existingExercises, lessons as existingLessons } from "../all.js";
 
 const exerciseById = new Map(exercises.map((e) => [e.exerciseId, e]));
 

@@ -1,6 +1,9 @@
 import type { PerformedNote, RawMidiEvent } from "@keyboard-sensei/shared-types";
-import { NoteTracker, toTrackerFrame, type DetectedNote, type SegmentEvent, type SegmenterOptions, type TrackerFrame } from "@keyboard-sensei/audio-analysis";
-import type { MicProfileId } from "./micCapture";
+import { NoteTracker, toTrackerFrame, type DetectedNote, type SegmentEvent, type SegmenterOptions, type TrackerFrame, type AnalysisProfileId } from "../index.js";
+
+/** Instruments mic grading listens for; each has its own range, window and hop (ANALYSIS_PROFILES). */
+export type MicProfileId = Exclude<AnalysisProfileId, "tuner">;
+import type { MicFrame } from "./micProcessorCore.js";
 
 /**
  * The bridge from mic analysis to the exercise player (docs/specs/MUSIC-PORTAL.md 2.3).
@@ -218,4 +221,19 @@ export class MicNoteSource {
       for (const listener of this.stateListeners) listener(next);
     }
   }
+}
+
+/** A worklet frame (AudioContext seconds) on the performance.now() clock (seconds). */
+export function onPerfClock(frame: MicFrame, toPerfMs: (contextTime: number) => number): MicNoteFrame {
+  const offsetS = toPerfMs(frame.time) / 1000 - frame.time;
+  return {
+    time: frame.time + offsetS,
+    pitchTime: frame.pitchTime + offsetS,
+    levelDb: frame.levelDb,
+    gated: frame.gated,
+    onset: frame.onset === null ? null : frame.onset + offsetS,
+    candidates: frame.candidates,
+    voicedProbability: frame.voicedProbability,
+    frequency: frame.frequency,
+  };
 }

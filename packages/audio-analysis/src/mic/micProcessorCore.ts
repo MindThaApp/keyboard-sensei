@@ -1,4 +1,4 @@
-import { FrameAnalyser, type AnalysisFrame, type AnalysisProfileId } from "@keyboard-sensei/audio-analysis";
+import { FrameAnalyser, type AnalysisFrame, type AnalysisProfileId } from "../index.js";
 
 /**
  * What runs on the audio thread, minus the AudioWorklet boilerplate (so it is
