@@ -22,4 +22,4 @@ Store, pricing, paid API runs, legal wording, deleting data, creating repos or a
 
 - **Product name** is MIDI Portal (2026-12-06); "Music Portal" is retired.
 - **Violin and guitar** live outside this app. Violin goes to the separate strings app; guitar's home is Strings Portal, later. Guitar content stays in `mp/integration` for now. MIDI Portal stays piano-only.
-- **Score import (ABC and Humdrum kern)** is to be ported by hand from the archive (see the port commits).
+- **Score import (ABC and Humdrum kern)** is part of MIDI Portal. A check against the archive branch showed the parsers, fixtures, upload hooks, route tests and ops note are already on this branch with identical content, so there was nothing left to port.
