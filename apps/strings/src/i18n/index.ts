@@ -26,6 +26,7 @@ export const en = {
   "progress.streak": "Day streak",
   "progress.today": "Today",
   "progress.minutes": "{n} min",
+  "progress.streakGoal": "Minutes a day for the streak",
   "progress.longest": "Longest streak",
   "progress.completed": "Exercises with a score",
   "mic.denied": "Microphone access is blocked. Allow it in your browser or device settings, then try again.",

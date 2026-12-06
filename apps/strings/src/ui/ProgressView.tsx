@@ -1,10 +1,9 @@
 import type { Progress } from "../storage/store";
 import { currentStreak, dayKey, longestStreak } from "../logic/streak";
-import { STREAK_MINUTES } from "../config/app";
 import { t } from "../i18n";
 
-export function ProgressView({ progress }: { progress: Progress }) {
-  const min = STREAK_MINUTES * 60;
+export function ProgressView({ progress, streakMinutes, onStreakMinutes }: { progress: Progress; streakMinutes: number; onStreakMinutes: (m: number) => void }) {
+  const min = streakMinutes * 60;
   const today = new Date();
   const todaySec = progress.practice[dayKey(today)] ?? 0;
   const days = Array.from({ length: 7 }, (_, i) => {
@@ -29,6 +28,10 @@ export function ProgressView({ progress }: { progress: Progress }) {
           </div>
         ))}
       </div>
+      <label className="field">
+        {t("progress.streakGoal")}
+        <input type="number" min={1} max={120} value={streakMinutes} onChange={(e) => onStreakMinutes(Math.min(120, Math.max(1, Math.round(Number(e.target.value)) || 5)))} />
+      </label>
     </section>
   );
 }

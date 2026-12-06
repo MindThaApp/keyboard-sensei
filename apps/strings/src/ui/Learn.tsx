@@ -51,7 +51,7 @@ export function Learn({ progress, a4, onScore, onListened }: {
       <h1 id="learn-h">{t("learn.title")}</h1>
       {tiers.map(({ tier, lessons }) => (
         <div key={tier} className="stack tight">
-          <h2 className="tier">{t("learn.tier", { n: tier })}</h2>
+          <h2 className="tier">{t("learn.tier", { n: tier + 1 })}</h2>
           {lessons.map((l) => {
             const ex = lessonExercises(l);
             const done = ex.filter((e) => progress.best[e.exerciseId] !== undefined).length;

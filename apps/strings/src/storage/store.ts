@@ -1,4 +1,4 @@
-import { STORAGE_PREFIX } from "../config/app";
+import { STORAGE_PREFIX, STREAK_MINUTES } from "../config/app";
 import type { PracticeLog } from "../logic/streak";
 
 export interface Progress {
@@ -12,9 +12,11 @@ export interface Settings {
   a4: number;
   theme: "system" | "light" | "dark";
   reducedMotion: boolean;
+  /** Listened minutes that make a day count for the streak. */
+  streakMinutes: number;
 }
 
-export const DEFAULT_SETTINGS: Settings = { a4: 440, theme: "system", reducedMotion: false };
+export const DEFAULT_SETTINGS: Settings = { a4: 440, theme: "system", reducedMotion: false, streakMinutes: STREAK_MINUTES };
 export const EMPTY_PROGRESS: Progress = { best: {}, completed: [], practice: {} };
 
 function read<T>(key: string, fallback: T): T {

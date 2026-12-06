@@ -25,8 +25,8 @@ Each step is one tap from the previous one. The home screen always offers "Conti
 | Violin tuner | Chromatic. Shows the nearest string target (G3, D4, A4, E5), a needle and a numeric offset in cents, "settled" indicator, adjustable reference pitch (default A4 = 440 Hz, 430-450). Can lock a string. |
 | Intonation meter | Per-note offset in cents, colour plus text plus arrow (never colour alone). Tolerance tightens by tier (40, 30, 25 cents) as authored in the course. |
 | Bowing / rhythm feedback | Onset timing against the beat (early/late in ms), note length against the written value. Bowing marks from the course are shown as hints, not graded. |
-| Course | Existing violin content, tiers 0-4 (first steps to the second finger pattern, rhythm and bowing, and the technique tiers). Lessons unlock in order. |
-| Practice timer and streaks | Time counts only while the app is listening to playing. A day counts for the streak at 5 minutes. |
+| Course | Existing violin content, tiers 1-5 (first steps to the second finger pattern, rhythm and bowing, and the technique tiers). Lessons unlock in order. |
+| Practice timer and streaks | Time counts only while the app is listening to playing. A day counts for the streak at 5 minutes by default; the goal is a setting (1-120 minutes). |
 | Recordings of your own practice | Optional, off by default. Stored on the device only (IndexedDB), listed with date and lesson, deletable one by one or all at once. Never uploaded. |
 | Settings | Reference pitch, microphone choice and calibration, language, text size, reduced motion, theme. |
 
@@ -83,8 +83,19 @@ Shared code: until the shared packages land (see `docs/specs/SHARED-PACKAGES.md`
 
 In: shell, tuner, intonation play-along over the course, progress, practice timer and streak. Out (later): recordings playback UI polish, viola/cello, guitar, cloud sync, teacher sharing.
 
-## 11. Open questions
+## 11. Adapters to swap when the shared packages land
 
-- Final product name (see name check in the PR).
-- Whether the tier numbering shown to learners starts at 0 (internal ids, as now) or 1.
-- Whether the streak threshold should be configurable.
+| Adapter | Location | Replace with |
+|---|---|---|
+| Course export (lessons and exercises as JSON) | `scripts/export-course.ts` | The shared course-content format package. |
+| Audio analysis (pitch, note tracking) | imports of `@keyboard-sensei/audio-analysis` via aliases in `vite.config.ts`, `vitest.config.ts`, `tsconfig.json` | The shared audio package. Aliases point at `packages/*/src`. |
+| Microphone capture | `src/audio/mic.ts` (inline worklet that forwards blocks to the analyser) | The shared mic pipeline. |
+| Tuner and string matching | `src/logic/pitch.ts` | The shared tuner module. |
+
+## 12. Decisions and open questions
+
+Decided (2026-12-06): tiers are shown to learners as 1-5 (internal ids stay 0-4); the streak goal is configurable in Settings, default 5 minutes (recommended: short enough to keep a habit, long enough to mean real playing).
+
+Still open:
+
+- Final product name (fallbacks: Bowline, Fingerboard).

@@ -32,7 +32,7 @@ export function App() {
       <main id="main" key={tab} className="page">
         {tab === "tune" && <Tuner a4={settings.a4} onA4={(a4) => setSettings((s) => ({ ...s, a4 }))} />}
         {tab === "learn" && <Learn progress={progress} a4={settings.a4} onScore={onScore} onListened={onListened} />}
-        {tab === "progress" && <ProgressView progress={progress} />}
+        {tab === "progress" && <ProgressView progress={progress} streakMinutes={settings.streakMinutes} onStreakMinutes={(streakMinutes) => setSettings((s) => ({ ...s, streakMinutes }))} />}
       </main>
       <nav className="tabs" aria-label="Main">
         {TABS.map((id) => (
