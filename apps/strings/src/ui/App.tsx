@@ -1,0 +1,47 @@
+import { useCallback, useEffect, useState } from "react";
+import { Tuner } from "./Tuner";
+import { Learn } from "./Learn";
+import { ProgressView } from "./ProgressView";
+import { APP_NAME } from "../config/app";
+import { dayKey } from "../logic/streak";
+import { loadProgress, loadSettings, saveProgress, saveSettings, withAttempt, withPractice } from "../storage/store";
+import { t, type MessageKey } from "../i18n";
+
+type Tab = "tune" | "learn" | "progress";
+const TABS: Tab[] = ["tune", "learn", "progress"];
+const ICON: Record<Tab, string> = { tune: "♪", learn: "☰", progress: "★" };
+
+export function App() {
+  const [tab, setTab] = useState<Tab>("tune");
+  const [progress, setProgress] = useState(loadProgress);
+  const [settings, setSettings] = useState(loadSettings);
+  useEffect(() => saveProgress(progress), [progress]);
+  useEffect(() => {
+    saveSettings(settings);
+    const dark = settings.theme === "system" ? undefined : settings.theme;
+    if (dark) document.documentElement.dataset.theme = dark;
+    else delete document.documentElement.dataset.theme;
+  }, [settings]);
+
+  const onScore = useCallback((id: string, score: number) => setProgress((p) => withAttempt(p, id, score)), []);
+  const onListened = useCallback((s: number) => setProgress((p) => withPractice(p, dayKey(new Date()), s)), []);
+
+  return (
+    <div className="app">
+      <header className="top"><span className="brand">{APP_NAME}</span></header>
+      <main id="main" key={tab} className="page">
+        {tab === "tune" && <Tuner a4={settings.a4} onA4={(a4) => setSettings((s) => ({ ...s, a4 }))} />}
+        {tab === "learn" && <Learn progress={progress} a4={settings.a4} onScore={onScore} onListened={onListened} />}
+        {tab === "progress" && <ProgressView progress={progress} />}
+      </main>
+      <nav className="tabs" aria-label="Main">
+        {TABS.map((id) => (
+          <button key={id} aria-current={tab === id ? "page" : undefined} onClick={() => setTab(id)}>
+            <span aria-hidden="true">{ICON[id]}</span>
+            {t(`nav.${id}` as MessageKey)}
+          </button>
+        ))}
+      </nav>
+    </div>
+  );
+}
