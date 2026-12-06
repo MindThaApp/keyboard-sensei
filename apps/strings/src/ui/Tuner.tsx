@@ -1,11 +1,12 @@
 import { useEffect, useRef, useState } from "react";
 import { median } from "@keyboard-sensei/audio-analysis";
 import { openMic, MicError, type MicSession } from "../audio/mic";
-import { VIOLIN_STRINGS, describeCents, needlePosition, readString, tuneState, type StringReading, type ViolinString } from "../logic/pitch";
+import { offsetText } from "./offset";
+import { VIOLIN_STRINGS, needlePosition, readString, tuneState, type StringReading, type ViolinString } from "../logic/pitch";
 import { t } from "../i18n";
 
-const STATE_WORD = { "in-tune": "In tune", sharp: "Sharp", flat: "Flat" } as const;
-const STATE_ARROW = { "in-tune": "●", sharp: "▼ lower", flat: "▲ raise" } as const;
+const STATE_KEY = { "in-tune": "tuner.inTune", sharp: "tuner.sharp", flat: "tuner.flat" } as const;
+const arrow = (s: "in-tune" | "sharp" | "flat") => (s === "in-tune" ? "●" : s === "sharp" ? `▼ ${t("tuner.lower")}` : `▲ ${t("tuner.raise")}`);
 
 export function Tuner({ a4, onA4 }: { a4: number; onA4: (v: number) => void }) {
   const [running, setRunning] = useState(false);
@@ -82,7 +83,7 @@ export function Tuner({ a4, onA4 }: { a4: number; onA4: (v: number) => void }) {
   return (
     <section aria-labelledby="tuner-h" className="stack">
       <h1 id="tuner-h">{t("tuner.title")}</h1>
-      <div className="strings" role="group" aria-label="String targets">
+      <div className="strings" role="group" aria-label={t("tuner.strings")}>
         <button className="chip" aria-pressed={locked === null} onClick={() => setLocked(null)}>{t("tuner.auto")}</button>
         {VIOLIN_STRINGS.map((s) => (
           <button key={s.name} className="chip" aria-pressed={locked === s.name} data-active={reading?.string.name === s.name} onClick={() => setLocked(s.name)}>
@@ -101,8 +102,8 @@ export function Tuner({ a4, onA4 }: { a4: number; onA4: (v: number) => void }) {
         <div className="meter-read" aria-live="polite" aria-atomic="true">
           {reading && state ? (
             <>
-              <strong>{reading.string.name}</strong> <span>{STATE_WORD[state]}</span>
-              <div className="sub">{describeCents(reading.cents)} · {STATE_ARROW[state]}</div>
+              <strong>{reading.string.name}</strong> <span>{t(STATE_KEY[state])}</span>
+              <div className="sub">{offsetText(reading.cents)} · {arrow(state)}</div>
             </>
           ) : (
             <span className="sub">{running ? t("tuner.hint") : " "}</span>

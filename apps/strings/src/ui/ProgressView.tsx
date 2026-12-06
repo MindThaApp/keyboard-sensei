@@ -1,8 +1,8 @@
 import type { Progress } from "../storage/store";
 import { currentStreak, dayKey, longestStreak } from "../logic/streak";
-import { t } from "../i18n";
+import { LANGUAGES, t } from "../i18n";
 
-export function ProgressView({ progress, streakMinutes, onStreakMinutes }: { progress: Progress; streakMinutes: number; onStreakMinutes: (m: number) => void }) {
+export function ProgressView({ progress, streakMinutes, onStreakMinutes, language, onLanguage }: { progress: Progress; streakMinutes: number; onStreakMinutes: (m: number) => void; language: string; onLanguage: (code: string) => void }) {
   const min = streakMinutes * 60;
   const today = new Date();
   const todaySec = progress.practice[dayKey(today)] ?? 0;
@@ -31,6 +31,13 @@ export function ProgressView({ progress, streakMinutes, onStreakMinutes }: { pro
       <label className="field">
         {t("progress.streakGoal")}
         <input type="number" min={1} max={120} value={streakMinutes} onChange={(e) => onStreakMinutes(Math.min(120, Math.max(1, Math.round(Number(e.target.value)) || 5)))} />
+      </label>
+      <label className="field">
+        {t("settings.language")}
+        <select value={language} onChange={(e) => onLanguage(e.target.value)}>
+          <option value="auto">{t("settings.languageAuto")}</option>
+          {LANGUAGES.map((l) => <option key={l.code} value={l.code}>{l.name}</option>)}
+        </select>
       </label>
     </section>
   );

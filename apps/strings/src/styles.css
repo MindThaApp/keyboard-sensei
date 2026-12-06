@@ -38,7 +38,7 @@ button:disabled { opacity: 0.5; cursor: default; }
 .chip[data-active="true"]:not([aria-pressed="true"]) { border-color: var(--accent); }
 .strings { display: flex; flex-wrap: wrap; gap: 8px; }
 .field { display: flex; flex-direction: column; gap: 4px; max-width: 200px; }
-.field input { min-height: 44px; font: inherit; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
+.field input, .field select { min-height: 44px; font: inherit; padding: 0 10px; border-radius: 10px; border: 1px solid var(--line); background: var(--card); color: var(--fg); }
 .meter { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 18px 16px; }
 .meter-scale { display: flex; justify-content: space-between; font-size: 0.75rem; color: var(--muted); }
 .meter-track { position: relative; height: 56px; margin: 6px 0 12px; border-radius: 28px; background: color-mix(in srgb, var(--fg) 8%, transparent); overflow: hidden; }

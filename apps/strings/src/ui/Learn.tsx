@@ -32,7 +32,7 @@ export function Learn({ progress, a4, onScore, onListened }: {
         ))}
         {exercises.length > 0 && (
           <div className="stack">
-            <div className="strings" role="tablist" aria-label="Exercises">
+            <div className="strings" role="tablist" aria-label={t("learn.exercisesTab")}>
               {exercises.map((e, i) => (
                 <button key={e.exerciseId} role="tab" aria-selected={current?.exerciseId === e.exerciseId} className="chip" onClick={() => setExercise(e)}>
                   {i + 1}{progress.best[e.exerciseId] !== undefined ? ` · ${progress.best[e.exerciseId]}` : ""}

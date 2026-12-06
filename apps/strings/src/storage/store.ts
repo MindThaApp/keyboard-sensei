@@ -12,11 +12,13 @@ export interface Settings {
   a4: number;
   theme: "system" | "light" | "dark";
   reducedMotion: boolean;
+  /** "auto" follows the device language. */
+  language: string;
   /** Listened minutes that make a day count for the streak. */
   streakMinutes: number;
 }
 
-export const DEFAULT_SETTINGS: Settings = { a4: 440, theme: "system", reducedMotion: false, streakMinutes: STREAK_MINUTES };
+export const DEFAULT_SETTINGS: Settings = { a4: 440, theme: "system", reducedMotion: false, language: "auto", streakMinutes: STREAK_MINUTES };
 export const EMPTY_PROGRESS: Progress = { best: {}, completed: [], practice: {} };
 
 function read<T>(key: string, fallback: T): T {

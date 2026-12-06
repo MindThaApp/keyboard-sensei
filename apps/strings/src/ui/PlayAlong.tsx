@@ -2,11 +2,11 @@ import { useEffect, useRef, useState } from "react";
 import { NoteTracker, noteName } from "@keyboard-sensei/audio-analysis";
 import type { MidiExercise } from "@keyboard-sensei/shared-types";
 import { openMic, MicError, type MicSession } from "../audio/mic";
-import { gradeAttempt, toleranceFor, type AttemptResult, type NoteVerdict } from "../logic/grade";
-import { centsFromTarget, describeCents, needlePosition } from "../logic/pitch";
-import { t } from "../i18n";
+import { gradeAttempt, toleranceFor, type AttemptResult } from "../logic/grade";
+import { centsFromTarget, needlePosition } from "../logic/pitch";
+import { offsetText } from "./offset";
+import { t, type MessageKey } from "../i18n";
 
-const VERDICT_TEXT: Record<NoteVerdict, string> = { good: "In tune", flat: "Flat", sharp: "Sharp", "wrong-note": "Wrong note", missed: "Missed" };
 
 type Phase = "idle" | "count" | "play" | "done";
 
@@ -107,14 +107,14 @@ export function PlayAlong({ exercise, a4, onFinished, onListened }: {
   const busy = phase === "count" || phase === "play";
   return (
     <div className="stack">
-      <p className="sub">{exercise.tempoBpm} BPM · ±{toleranceFor(exercise)} cents</p>
-      <div className="notes" aria-label="Notes to play">
+      <p className="sub">{t("play.info", { bpm: exercise.tempoBpm, cents: toleranceFor(exercise) })}</p>
+      <div className="notes" aria-label={t("play.notes")}>
         {exercise.expected.map((n, i) => {
           const r = result?.notes[i];
           return (
             <span key={n.id} className="note" data-verdict={r?.verdict ?? "none"}>
               {noteName(n.note)}
-              {r && <span className="sr-only"> {VERDICT_TEXT[r.verdict]}</span>}
+              {r && <span className="sr-only"> {t(`verdict.${r.verdict}` as MessageKey)}</span>}
             </span>
           );
         })}
@@ -129,13 +129,13 @@ export function PlayAlong({ exercise, a4, onFinished, onListened }: {
       {result && (
         <div className="result" role="status">
           <h3>{t("play.score", { n: result.score })}</h3>
-          <p className="sub">Average {Math.round(result.meanAbsCents)} cents off · timing {Math.round(result.meanAbsTimingMs)} ms</p>
+          <p className="sub">{t("play.summary", { cents: Math.round(result.meanAbsCents), ms: Math.round(result.meanAbsTimingMs) })}</p>
           <ol className="result-list">
             {result.notes.map((r, i) => (
               <li key={r.expectedId} data-verdict={r.verdict}>
-                <strong>{noteName(exercise.expected[i]!.note)}</strong> {VERDICT_TEXT[r.verdict]}
-                {r.cents !== null && r.verdict !== "wrong-note" && <> · {describeCents(r.cents, toleranceFor(exercise))}</>}
-                {r.timingMs !== null && Math.abs(r.timingMs) > 120 && <> · {r.timingMs < 0 ? "early" : "late"} {Math.round(Math.abs(r.timingMs))} ms</>}
+                <strong>{noteName(exercise.expected[i]!.note)}</strong> {t(`verdict.${r.verdict}` as MessageKey)}
+                {r.cents !== null && r.verdict !== "wrong-note" && <> · {offsetText(r.cents, toleranceFor(exercise))}</>}
+                {r.timingMs !== null && Math.abs(r.timingMs) > 120 && <> · {t(r.timingMs < 0 ? "timing.early" : "timing.late", { n: Math.round(Math.abs(r.timingMs)) })}</>}
               </li>
             ))}
           </ol>

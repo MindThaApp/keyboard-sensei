@@ -1,41 +1,59 @@
-import { APP_NAME } from "../config/app";
+import en from "./locales/en.json";
 
-/** English is the source and the fallback; other languages are added as locale files with the same keys. */
-export const en = {
-  "app.name": APP_NAME,
-  "nav.tune": "Tune",
-  "nav.learn": "Learn",
-  "nav.progress": "Progress",
-  "tuner.title": "Violin tuner",
-  "tuner.start": "Start listening",
-  "tuner.stop": "Stop",
-  "tuner.hint": "Play an open string. The app picks the nearest one.",
-  "tuner.auto": "Auto",
-  "tuner.reference": "Reference A4 (Hz)",
-  "tuner.privacy": "Sound is analysed on this device and never leaves it.",
-  "learn.title": "Course",
-  "learn.tier": "Tier {n}",
-  "learn.exercises": "{n} exercises",
-  "learn.back": "Back",
-  "play.start": "Play along",
-  "play.countIn": "Count-in: {n}",
-  "play.listening": "Listening",
-  "play.again": "Try again",
-  "play.score": "Score {n}",
-  "progress.title": "Progress",
-  "progress.streak": "Day streak",
-  "progress.today": "Today",
-  "progress.minutes": "{n} min",
-  "progress.streakGoal": "Minutes a day for the streak",
-  "progress.longest": "Longest streak",
-  "progress.completed": "Exercises with a score",
-  "mic.denied": "Microphone access is blocked. Allow it in your browser or device settings, then try again.",
-  "mic.not-found": "No microphone was found.",
-  "mic.unsupported": "This browser cannot listen to the microphone.",
-  "mic.failed": "The microphone could not be started.",
-} as const;
+/** The 20 most spoken languages. English is the source of truth and the fallback for any missing key. */
+export const LANGUAGES = [
+  { code: "en", name: "English" },
+  { code: "zh", name: "中文" },
+  { code: "hi", name: "हिन्दी" },
+  { code: "es", name: "Español" },
+  { code: "fr", name: "Français" },
+  { code: "ar", name: "العربية", rtl: true },
+  { code: "bn", name: "বাংলা" },
+  { code: "pt", name: "Português" },
+  { code: "ru", name: "Русский" },
+  { code: "ur", name: "اردو", rtl: true },
+  { code: "id", name: "Bahasa Indonesia" },
+  { code: "de", name: "Deutsch" },
+  { code: "ja", name: "日本語" },
+  { code: "sw", name: "Kiswahili" },
+  { code: "mr", name: "मराठी" },
+  { code: "te", name: "తెలుగు" },
+  { code: "tr", name: "Türkçe" },
+  { code: "ta", name: "தமிழ்" },
+  { code: "vi", name: "Tiếng Việt" },
+  { code: "ko", name: "한국어" },
+] as const;
+export type LanguageCode = (typeof LANGUAGES)[number]["code"];
 export type MessageKey = keyof typeof en;
+type Messages = Partial<Record<MessageKey, string>>;
+
+const loaders = import.meta.glob<{ default: Messages }>("./locales/*.json");
+let active: Messages = {};
+
+/** Resolves "auto" (or any browser tag such as "pt-BR") to a supported code. */
+export function resolveLanguage(pref: string, navigatorLanguages: readonly string[] = []): LanguageCode {
+  const candidates = pref === "auto" ? navigatorLanguages : [pref];
+  for (const tag of candidates) {
+    const base = tag.toLowerCase().split("-")[0];
+    const hit = LANGUAGES.find((l) => l.code === base);
+    if (hit) return hit.code;
+  }
+  return "en";
+}
+
+export const isRtl = (code: string): boolean => LANGUAGES.some((l) => l.code === code && "rtl" in l && l.rtl);
+
+/** Loads a locale file (missing files fall back to English) and sets the document language and direction. */
+export async function setLanguage(code: LanguageCode): Promise<void> {
+  const load = loaders[`./locales/${code}.json`];
+  active = code === "en" || !load ? {} : (await load()).default;
+  if (typeof document !== "undefined") {
+    document.documentElement.lang = code;
+    document.documentElement.dir = isRtl(code) ? "rtl" : "ltr";
+  }
+}
 
 export function t(key: MessageKey, vars: Record<string, string | number> = {}): string {
-  return en[key].replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ""));
+  const text = active[key] ?? en[key];
+  return text.replace(/\{(\w+)\}/g, (_, k: string) => String(vars[k] ?? ""));
 }

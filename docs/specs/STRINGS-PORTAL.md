@@ -54,7 +54,7 @@ The build must run without a server: the course ships inside the app as a genera
 
 ## 7. Languages
 
-Top 20 by speakers, same set as the piano app: English, Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Swahili, Marathi, Telugu, Turkish, Tamil, Vietnamese, Korean. Strings live in `apps/strings/src/i18n`, keyed, with English as the source and fallback. The first build ships English with the key structure ready; other languages are added by locale file, reusing the piano app's translated musical terms where they match.
+Top 20 by speakers, same set as the piano app: English, Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Swahili, Marathi, Telugu, Turkish, Tamil, Vietnamese, Korean. Strings live in `apps/strings/src/i18n/locales/<code>.json` (codes: en zh hi es fr ar bn pt ru ur id de ja sw mr te tr ta vi ko), keyed, with `en.json` as the source and fallback for any missing key. The language follows the device unless chosen in the Progress tab; Arabic and Urdu switch the page to right-to-left. `pnpm locales` checks every locale file for missing, empty or unknown keys and for changed `{placeholders}`. Course text (lesson titles and explanations) is still English and is a separate translation pass.
 
 ## 8. Interface quality
 
