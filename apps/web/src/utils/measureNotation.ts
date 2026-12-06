@@ -1,4 +1,4 @@
-import type { ViolinMarks } from "./violinNotation";
+import type { ViolinMarks } from "@keyboard-sensei/instrument-ui";
 /**
  * One tickable on a staff, in the shape NotationRenderer draws. Lesson
  * content authors these by hand; utils/engraving.ts produces them from

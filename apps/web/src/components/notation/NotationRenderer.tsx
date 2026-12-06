@@ -18,7 +18,7 @@ import {
   type RenderContext,
 } from "vexflow";
 import { midiToVexKey, type NoteData } from "../../utils/measureNotation";
-import { violinLabels } from "../../utils/violinNotation";
+import { violinLabels } from "@keyboard-sensei/instrument-ui";
 import { displayAccidentals, keyFromSpec } from "../../utils/keySignature";
 
 /** VexFlow ticks per whole note (Tables.RESOLUTION, which the typings do not export). */

@@ -1,5 +1,5 @@
 import { FINGER_PATTERNS, VIOLIN_OPEN_STRING, VIOLIN_STRINGS, VIOLIN_STRING_NUMERAL, fingerboardY, type FingerPatternId, type ViolinStringName } from "@keyboard-sensei/music-theory/violin";
-import { t } from "../../i18n";
+import { t } from "./i18n.js";
 
 /** A finger placement to light up. `offset` is semitones above the open string (0 = open). */
 export interface FingerboardMark {

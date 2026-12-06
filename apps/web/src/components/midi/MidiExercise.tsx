@@ -9,7 +9,7 @@ import type { FocusModeApi } from "../../hooks/useFocusMode";
 import NotationRenderer from "../notation/NotationRenderer";
 import { COUNT_IN_BEATS, useExerciseAttempt, type RecordingClock } from "./useExerciseAttempt";
 import { engrave, type EngravedStaff, type EngraveInputNote, type StaffName } from "../../utils/engraving";
-import { applyViolinHints } from "../../utils/violinNotation";
+import { applyViolinHints } from "@keyboard-sensei/instrument-ui";
 import { estimateKey, type KeyInfo } from "../../utils/keySignature";
 import { loadHighlightEnabled, saveHighlightEnabled } from "../../utils/notationHighlight";
 import ExerciseInputControls from "../mic/ExerciseInputControls";

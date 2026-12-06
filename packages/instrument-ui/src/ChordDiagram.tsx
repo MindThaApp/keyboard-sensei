@@ -1,5 +1,5 @@
 import { findGuitarChord, type GuitarChordShape } from "@keyboard-sensei/music-theory";
-import { t } from "../../i18n";
+import { t } from "./i18n.js";
 
 /**
  * Guitar chord box: 6 strings (low E on the left), 4-5 frets, dots with finger numbers,

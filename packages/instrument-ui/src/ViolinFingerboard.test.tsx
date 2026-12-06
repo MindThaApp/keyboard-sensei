@@ -1,7 +1,7 @@
 // @vitest-environment jsdom
 import { render, screen } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
-import { ViolinFingerboard, fingerboardGeometry, patternMarks, tapeOffsets } from "./ViolinFingerboard";
+import { ViolinFingerboard, fingerboardGeometry, patternMarks, tapeOffsets } from "./ViolinFingerboard.js";
 
 describe("fingerboardGeometry", () => {
   it("puts higher notes further from the nut, with shrinking steps", () => {

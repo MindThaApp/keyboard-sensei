@@ -2,9 +2,11 @@
 import { render } from "@testing-library/react";
 import { beforeAll, describe, expect, it } from "vitest";
 import type { NotationSection } from "@keyboard-sensei/shared-types";
-import { lessons } from "../../../../api/src/content";
-import GuitarSection, { isGuitarSection } from "./GuitarSection";
+import { buildGuitarCourse, buildViolinCourse } from "@keyboard-sensei/course-content";
+import { GuitarSection, isGuitarSection } from "@keyboard-sensei/instrument-ui";
 import NotationRenderer from "./NotationRenderer";
+
+const lessons = [...buildGuitarCourse().lessons, ...buildViolinCourse().lessons];
 
 /**
  * Every guitar and violin notation section in the course, drawn the way the lesson page draws it

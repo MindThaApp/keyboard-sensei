@@ -1,7 +1,7 @@
-import { t } from "../../i18n";
-import ChordDiagram from "./ChordDiagram";
-import Fretboard, { type FretPosition } from "./Fretboard";
-import GuitarNotation, { isGuitarNotation, type GuitarNotationData } from "./GuitarNotation";
+import { t } from "./i18n.js";
+import ChordDiagram from "./ChordDiagram.js";
+import Fretboard, { type FretPosition } from "./Fretboard.js";
+import GuitarNotation, { isGuitarNotation, type GuitarNotationData } from "./GuitarNotation.js";
 
 /**
  * Lesson "notation" sections for guitar. `vexflowData.kind` picks the view:

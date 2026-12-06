@@ -1,9 +1,9 @@
 // @vitest-environment jsdom
 import { render } from "@testing-library/react";
 import { beforeAll, describe, expect, it } from "vitest";
-import ChordDiagram, { diagramModel } from "./ChordDiagram";
-import Fretboard, { detectedPositions } from "./Fretboard";
-import GuitarNotation, { guitarNotationModel, isGuitarNotation, staffKeyFor, type GuitarNotationData } from "./GuitarNotation";
+import ChordDiagram, { diagramModel } from "./ChordDiagram.js";
+import Fretboard, { detectedPositions } from "./Fretboard.js";
+import GuitarNotation, { guitarNotationModel, isGuitarNotation, staffKeyFor, type GuitarNotationData } from "./GuitarNotation.js";
 import { GUITAR_CHORDS, chordPitchClasses } from "@keyboard-sensei/music-theory";
 
 // jsdom has no SVG text measurement; VexFlow only needs plausible numbers.

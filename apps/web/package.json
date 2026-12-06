@@ -17,6 +17,7 @@
     "@capacitor/core": "^8.5.3",
     "@keyboard-sensei/audio-analysis": "workspace:*",
     "@keyboard-sensei/challenge-gen": "workspace:*",
+    "@keyboard-sensei/instrument-ui": "workspace:*",
     "@keyboard-sensei/lesson-engine": "workspace:*",
     "@keyboard-sensei/midi-engine": "workspace:*",
     "@keyboard-sensei/music-theory": "workspace:*",
@@ -38,6 +39,7 @@
     "zustand": "^4.5.5"
   },
   "devDependencies": {
+    "@keyboard-sensei/course-content": "workspace:*",
     "@sentry/vite-plugin": "11.9.0",
     "@testing-library/react": "^16.3.3",
     "@testing-library/user-event": "^14.6.8",

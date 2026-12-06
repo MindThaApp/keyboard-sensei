@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
-import { exercises } from "./content.js";
+import { buildGuitarCourse } from "@keyboard-sensei/course-content";
+const { exercises } = buildGuitarCourse();
 import { chordDetectionsSchema, detectionsAsPerformedNotes, scoreChordAttempt } from "./chord-attempts.js";
 import { exerciseSeconds } from "./progression/practice-time.js";
 

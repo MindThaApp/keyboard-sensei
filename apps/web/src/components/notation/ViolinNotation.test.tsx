@@ -2,7 +2,7 @@
 import { render } from "@testing-library/react";
 import { describe, expect, it } from "vitest";
 import NotationRenderer from "./NotationRenderer";
-import { violinLabels } from "../../utils/violinNotation";
+import { violinLabels } from "@keyboard-sensei/instrument-ui";
 
 const staff = {
   clef: "treble",
@@ -86,7 +86,7 @@ describe("violin notation rendering (snapshot)", () => {
   });
 });
 
-import { applyViolinHints } from "../../utils/violinNotation";
+import { applyViolinHints } from "@keyboard-sensei/instrument-ui";
 import { notationFor } from "../midi/MidiExercise";
 
 describe("violin exercise notation", () => {
@@ -162,7 +162,7 @@ describe("violin exercise notation", () => {
   });
 });
 
-import { fingerboardFromData } from "../../utils/violinNotation";
+import { fingerboardFromData } from "@keyboard-sensei/instrument-ui";
 
 describe("fingerboardFromData", () => {
   it("is null for ordinary staff notation", () => {

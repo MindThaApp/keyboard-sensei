@@ -1,4 +1,3 @@
-import GuitarSection, { isGuitarSection } from "../notation/GuitarSection";
 import { t, useT } from "../../i18n";
 import { useEffect, useState } from "react";
 import { Link, useNavigate, useParams, useSearchParams } from "react-router-dom";
@@ -188,7 +187,6 @@ export default function LessonPlayerPage() {
             case "theory-card":
               return <TheoryCardSectionView key={sectionIndex} section={section} lessonId={lesson.id} sectionIndex={sectionIndex} />;
             case "notation":
-              if (isGuitarSection(section.vexflowData)) return <GuitarSection key={sectionIndex} data={section.vexflowData} title={section.title} />;
               return <LiveNotationSection key={sectionIndex} data={section.vexflowData} title={section.title} />;
             case "quiz":
               return <QuizSectionView key={sectionIndex} section={section} />;

@@ -1,5 +1,5 @@
 import { STANDARD_TUNING, STRING_NAMES, fretToMidi } from "@keyboard-sensei/music-theory";
-import { t } from "../../i18n";
+import { t } from "./i18n.js";
 
 /**
  * Display-only fretboard (the guitar's counterpart of the on-screen piano): lights target

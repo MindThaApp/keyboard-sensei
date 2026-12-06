@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import { Accidental, Annotation, Formatter, GhostNote, Renderer, Stave, StaveConnector, StaveNote, TabNote, TabStave, Voice } from "vexflow";
 import { fretToMidi } from "@keyboard-sensei/music-theory";
-import { t } from "../../i18n";
+import { t } from "./i18n.js";
 
 /**
  * Guitar notation: standard staff (treble clef with the octave-below marking) stacked over tab,
