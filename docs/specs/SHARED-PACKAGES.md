@@ -66,7 +66,7 @@ holds `GuitarHint` / `ViolinHint` and the lesson types.
 
 ## `@keyboard-sensei/instrument-ui` (new, React)
 
-Fretboard, chord diagram, guitar tab/notation, violin fingerboard and violin notation helpers.
+Staff notation (`NotationRenderer`, `NoteData`, `midiToVexKey`; VexFlow, with violin finger/bow marks), fretboard, chord diagram, guitar tab/notation, violin fingerboard and violin notation helpers. The web app re-exports `NotationRenderer` from here.
 Text is looked up through a translator the host registers once:
 
 ```ts
