@@ -718,7 +718,7 @@
   "tuner.yourTunings": "你的调弦",
   "tuningAid.done.needTechnician": "需要调律师处理的音：",
   "tuningAid.done.summary": "已调好 {done, plural, other {# 个音}}。刚调好的音准会在接下来几天里逐渐稳定；一两周后再做一次钢琴检测，看看保持得如何。",
-  "tuningAid.done.summarySkipped": "已调好 {done, plural, other {# 个音}}，跳过 {skipped} 个。刚调好的音准会在接下来几天里逐渐稳定；一两周后再做一次钢琴检测，看看保持得如何。",
+  "tuningAid.done.summarySkipped": "已调好 {done, plural, other {# 个音}}，跳过 {skipped, plural, other {#}} 个。刚调好的音准会在接下来几天里逐渐稳定；一两周后再做一次钢琴检测，看看保持得如何。",
   "tuningAid.done.title": "调律完成",
   "tuningAid.fine.flat": "偏低：稍微调高",
   "tuningAid.fine.sharp": "偏高：稍微调低",

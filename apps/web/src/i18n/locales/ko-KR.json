@@ -718,7 +718,7 @@
   "tuner.yourTunings": "내 튜닝",
   "tuningAid.done.needTechnician": "조율사가 필요한 음:",
   "tuningAid.done.summary": "{done, plural, other {#음}}을 조율했습니다. 새로 조율한 상태는 며칠에 걸쳐 자리를 잡습니다. 1~2주 뒤 피아노 확인을 실행해 잘 유지되는지 보세요.",
-  "tuningAid.done.summarySkipped": "{done, plural, other {#음}}을 조율하고 {skipped}음을 건너뛰었습니다. 새로 조율한 상태는 며칠에 걸쳐 자리를 잡습니다. 1~2주 뒤 피아노 확인을 실행해 잘 유지되는지 보세요.",
+  "tuningAid.done.summarySkipped": "{done, plural, other {#음}}을 조율하고 {skipped, plural, other {#}}음을 건너뛰었습니다. 새로 조율한 상태는 며칠에 걸쳐 자리를 잡습니다. 1~2주 뒤 피아노 확인을 실행해 잘 유지되는지 보세요.",
   "tuningAid.done.title": "조율 완료",
   "tuningAid.fine.flat": "낮음: 조금 올리세요",
   "tuningAid.fine.sharp": "높음: 조금 내리세요",

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { IntlMessageFormat } from "intl-messageformat";
 import { DEFAULT_LOCALE, localeInfo } from "./locales";
+import { PENDING_TRANSLATIONS } from "./pendingTranslations";
 
 type Messages = Record<string, string>;
 
@@ -44,6 +45,12 @@ describe("locale catalogues", () => {
     const keys = Object.keys(catalogues[code]!);
     const missing = Object.keys(en).filter((key) => !(key in catalogues[code]!));
     const extra = keys.filter((key) => !(key in en));
+    const allowed = PENDING_TRANSLATIONS[code];
+    if (allowed !== undefined) {
+      expect(extra).toEqual([]);
+      expect(missing.length).toBeLessThanOrEqual(allowed);
+      return;
+    }
     expect({ missing, extra }).toEqual({ missing: [], extra: [] });
   });
 

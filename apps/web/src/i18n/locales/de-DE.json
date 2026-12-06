@@ -718,7 +718,7 @@
   "tuner.yourTunings": "Deine Stimmungen",
   "tuningAid.done.needTechnician": "Töne, die einen Klavierstimmer brauchen:",
   "tuningAid.done.summary": "{done, plural, one {# Ton gestimmt} other {# Töne gestimmt}}. Eine frische Stimmung setzt sich in den nächsten Tagen; mach in ein bis zwei Wochen den Klavier-Check, um zu sehen, wie sie hält.",
-  "tuningAid.done.summarySkipped": "{done, plural, one {# Ton gestimmt} other {# Töne gestimmt}}, {skipped} übersprungen. Eine frische Stimmung setzt sich in den nächsten Tagen; mach in ein bis zwei Wochen den Klavier-Check, um zu sehen, wie sie hält.",
+  "tuningAid.done.summarySkipped": "{done, plural, one {# Ton gestimmt} other {# Töne gestimmt}}, {skipped, plural, other {#}} übersprungen. Eine frische Stimmung setzt sich in den nächsten Tagen; mach in ein bis zwei Wochen den Klavier-Check, um zu sehen, wie sie hält.",
   "tuningAid.done.title": "Stimmung abgeschlossen",
   "tuningAid.fine.flat": "Zu tief: etwas höher stimmen",
   "tuningAid.fine.sharp": "Zu hoch: etwas tiefer stimmen",

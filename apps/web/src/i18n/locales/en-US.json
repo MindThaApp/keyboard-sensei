@@ -718,7 +718,7 @@
   "tuner.yourTunings": "Your tunings",
   "tuningAid.done.needTechnician": "Notes that need a technician:",
   "tuningAid.done.summary": "{done, plural, one {# note tuned} other {# notes tuned}}. A fresh tuning settles over the next days; run the Piano check in a week or two to see how it is holding.",
-  "tuningAid.done.summarySkipped": "{done, plural, one {# note tuned} other {# notes tuned}}, {skipped} skipped. A fresh tuning settles over the next days; run the Piano check in a week or two to see how it is holding.",
+  "tuningAid.done.summarySkipped": "{done, plural, one {# note tuned} other {# notes tuned}}, {skipped, plural, one {# skipped} other {# skipped}}. A fresh tuning settles over the next days; run the Piano check in a week or two to see how it is holding.",
   "tuningAid.done.title": "Tuning finished",
   "tuningAid.fine.flat": "Flat: raise it a little",
   "tuningAid.fine.sharp": "Sharp: lower it a little",

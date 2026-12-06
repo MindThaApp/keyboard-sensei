@@ -718,7 +718,7 @@
   "tuner.yourTunings": "你的調絃",
   "tuningAid.done.needTechnician": "需要調音師處理的音：",
   "tuningAid.done.summary": "已調好 {done, plural, other {# 個音}}。剛調好的音準會在接下來幾天裡逐漸穩定；一兩週後再做一次鋼琴檢測，看看保持得如何。",
-  "tuningAid.done.summarySkipped": "已調好 {done, plural, other {# 個音}}，略過 {skipped} 個。剛調好的音準會在接下來幾天裡逐漸穩定；一兩週後再做一次鋼琴檢測，看看保持得如何。",
+  "tuningAid.done.summarySkipped": "已調好 {done, plural, other {# 個音}}，略過 {skipped, plural, other {#}} 個。剛調好的音準會在接下來幾天裡逐漸穩定；一兩週後再做一次鋼琴檢測，看看保持得如何。",
   "tuningAid.done.title": "調音完成",
   "tuningAid.fine.flat": "偏低：稍微調高",
   "tuningAid.fine.sharp": "偏高：稍微調低",

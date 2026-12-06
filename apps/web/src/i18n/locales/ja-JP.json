@@ -718,7 +718,7 @@
   "tuner.yourTunings": "マイチューニング",
   "tuningAid.done.needTechnician": "調律師が必要な音：",
   "tuningAid.done.summary": "{done, plural, other {#音}}を調律しました。調律したばかりの状態は数日かけて落ち着きます。1〜2週間後にピアノチェックを行って、保たれているか確認してください。",
-  "tuningAid.done.summarySkipped": "{done, plural, other {#音}}を調律し、{skipped}音をスキップしました。調律したばかりの状態は数日かけて落ち着きます。1〜2週間後にピアノチェックを行って、保たれているか確認してください。",
+  "tuningAid.done.summarySkipped": "{done, plural, other {#音}}を調律し、{skipped, plural, other {#}}音をスキップしました。調律したばかりの状態は数日かけて落ち着きます。1〜2週間後にピアノチェックを行って、保たれているか確認してください。",
   "tuningAid.done.title": "調律が完了しました",
   "tuningAid.fine.flat": "低い：少し上げてください",
   "tuningAid.fine.sharp": "高い：少し下げてください",

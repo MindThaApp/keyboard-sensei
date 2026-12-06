@@ -12,6 +12,8 @@ Store, pricing, paid API runs, legal wording, deleting data, creating repos or a
 
 ## Proceeding on default
 
+- **Translations for 11 locales** (ar, bn-BD, fil-PH, hi-IN, id-ID, nl-NL, sv-SE, th-TH, tr-TR, ur-PK, vi-VN) lack 292 messages (microphone, tuning aid, Piano check, tuner). They show English until translated; `apps/web/src/i18n/pendingTranslations.ts` caps the gap so it can only shrink. Options: commission or machine-translate with review. Recommendation: translate with a native review, since the Piano check safety text is safety wording.
+
 - **Course packs.** Guitar and violin are served only when `COURSE_PACKS` enables them; default is piano only.
 - **Tuner.** Piano-only (chromatic) in this app.
 - **Stored instrument choices.** Guitar or violin values from older installs are read as piano and left in storage.
@@ -21,5 +23,5 @@ Store, pricing, paid API runs, legal wording, deleting data, creating repos or a
 ## Decided
 
 - **Product name** is MIDI Portal (2026-12-06); "Music Portal" is retired.
-- **Violin and guitar** live outside this app. Violin goes to the separate strings app; guitar's home is Strings Portal, later. Guitar content stays in `mp/integration` for now. MIDI Portal stays piano-only.
+- **Violin and guitar** live outside this app. Violin goes to the separate strings app; guitar's home is Strings Portal (confirmed by the owner). Guitar content stays in `mp/integration` for now. MIDI Portal stays piano-only.
 - **Score import (ABC and Humdrum kern)** is part of MIDI Portal. A check against the archive branch showed the parsers, fixtures, upload hooks, route tests and ops note are already on this branch with identical content, so there was nothing left to port.
