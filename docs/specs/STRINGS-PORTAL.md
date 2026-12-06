@@ -99,3 +99,11 @@ Decided (2026-12-06): tiers are shown to learners as 1-5 (internal ids stay 0-4)
 Still open:
 
 - Final product name (fallbacks: Bowline, Fingerboard).
+
+## 13. Status (2026-12-06)
+
+Built: shell, tuner, play-along with grading, progress and streaks (goal configurable), 20 UI languages (8 newer keys fall back to English until translated: `pnpm locales` lists them), optional on-device recordings (off by default), reduce-motion setting, installable offline web app (manifest and cache worker), Capacitor config.
+
+Not yet: Capacitor platform folders and Windows package (no builds until asked); course text translation; fingerboard and notation display in lessons; mic calibration; output-latency compensation in grading.
+
+Open: the Capacitor app id in `capacitor.config.ts` is a placeholder until the final name and store ids are chosen.

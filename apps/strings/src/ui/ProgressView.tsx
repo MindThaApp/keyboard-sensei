@@ -3,7 +3,9 @@ import { currentStreak, dayKey, longestStreak } from "../logic/streak";
 import { LANGUAGES, t } from "../i18n";
 import { Recordings } from "./Recordings";
 
-export function ProgressView({ progress, streakMinutes, onStreakMinutes, language, onLanguage, recordPractice, onRecordPractice }: {
+export function ProgressView({ progress, streakMinutes, onStreakMinutes, language, onLanguage, recordPractice, onRecordPractice, reducedMotion, onReducedMotion }: {
+  reducedMotion: boolean;
+  onReducedMotion: (on: boolean) => void;
   recordPractice: boolean;
   onRecordPractice: (on: boolean) => void; progress: Progress; streakMinutes: number; onStreakMinutes: (m: number) => void; language: string; onLanguage: (code: string) => void }) {
   const min = streakMinutes * 60;
@@ -38,6 +40,10 @@ export function ProgressView({ progress, streakMinutes, onStreakMinutes, languag
       <label className="check">
         <input type="checkbox" checked={recordPractice} onChange={(e) => onRecordPractice(e.target.checked)} />
         <span>{t("rec.toggle")}<span className="sub"> {t("rec.privacy")}</span></span>
+      </label>
+      <label className="check">
+        <input type="checkbox" checked={reducedMotion} onChange={(e) => onReducedMotion(e.target.checked)} />
+        <span>{t("settings.reducedMotion")}</span>
       </label>
       <Recordings />
       <label className="field">
