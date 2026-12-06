@@ -27,6 +27,8 @@ export function micErrorFrom(e: unknown): MicError {
 export interface MicSession {
   /** Audio-context time in seconds. */
   now(): number;
+  /** The live microphone stream (used only for optional on-device recording). */
+  stream: MediaStream;
   /** Schedules a metronome click at an audio-context time (seconds). */
   click(at: number, accent: boolean): void;
   stop(): void;
@@ -63,6 +65,7 @@ export async function openMic(handlers: MicHandlers, profile: "violin" | "tuner"
     await ctx.resume();
     return {
       now: () => ctx.currentTime,
+      stream,
       click(at, accent) {
         const osc = ctx.createOscillator();
         const gain = ctx.createGain();

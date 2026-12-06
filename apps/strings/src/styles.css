@@ -69,5 +69,10 @@ button:disabled { opacity: 0.5; cursor: default; }
 .tabs { position: fixed; inset-inline: 0; bottom: 0; display: flex; justify-content: center; padding-bottom: env(safe-area-inset-bottom); background: var(--card); border-top: 1px solid var(--line); }
 .tabs button { flex: 1; max-width: 240px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0; background: none; border: 0; font-size: 0.8rem; color: var(--muted); min-height: 56px; }
 .tabs button[aria-current="page"] { color: var(--accent); font-weight: 700; }
+.check { display: flex; gap: 10px; align-items: flex-start; }
+.check input { width: 22px; height: 22px; margin-top: 2px; }
+.skeleton { height: 64px; border-radius: 14px; background: linear-gradient(90deg, var(--line), transparent, var(--line)); background-size: 200% 100%; animation: shimmer 1.2s linear infinite; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+audio { width: 100%; }
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

@@ -14,11 +14,13 @@ export interface Settings {
   reducedMotion: boolean;
   /** "auto" follows the device language. */
   language: string;
+  /** Keep a recording of each play-along attempt on this device. Off by default. */
+  recordPractice: boolean;
   /** Listened minutes that make a day count for the streak. */
   streakMinutes: number;
 }
 
-export const DEFAULT_SETTINGS: Settings = { a4: 440, theme: "system", reducedMotion: false, language: "auto", streakMinutes: STREAK_MINUTES };
+export const DEFAULT_SETTINGS: Settings = { a4: 440, theme: "system", reducedMotion: false, language: "auto", recordPractice: false, streakMinutes: STREAK_MINUTES };
 export const EMPTY_PROGRESS: Progress = { best: {}, completed: [], practice: {} };
 
 function read<T>(key: string, fallback: T): T {

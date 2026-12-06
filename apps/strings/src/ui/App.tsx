@@ -37,8 +37,8 @@ export function App() {
       <header className="top"><span className="brand">{APP_NAME}</span></header>
       <main id="main" key={tab} className="page">
         {tab === "tune" && <Tuner a4={settings.a4} onA4={(a4) => setSettings((s) => ({ ...s, a4 }))} />}
-        {tab === "learn" && <Learn progress={progress} a4={settings.a4} onScore={onScore} onListened={onListened} />}
-        {tab === "progress" && <ProgressView progress={progress} streakMinutes={settings.streakMinutes} onStreakMinutes={(streakMinutes) => setSettings((s) => ({ ...s, streakMinutes }))} language={settings.language} onLanguage={(language) => setSettings((s) => ({ ...s, language }))} />}
+        {tab === "learn" && <Learn progress={progress} a4={settings.a4} record={settings.recordPractice} onScore={onScore} onListened={onListened} />}
+        {tab === "progress" && <ProgressView progress={progress} streakMinutes={settings.streakMinutes} onStreakMinutes={(streakMinutes) => setSettings((s) => ({ ...s, streakMinutes }))} recordPractice={settings.recordPractice} onRecordPractice={(recordPractice) => setSettings((s) => ({ ...s, recordPractice }))} language={settings.language} onLanguage={(language) => setSettings((s) => ({ ...s, language }))} />}
       </main>
       <nav className="tabs" aria-label={t("nav.main")}>
         {TABS.map((id) => (

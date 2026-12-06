@@ -51,5 +51,12 @@
   "learn.exercisesTab": "Exercises",
   "nav.main": "Main",
   "settings.language": "Language",
-  "settings.languageAuto": "Automatic (device language)"
+  "settings.languageAuto": "Automatic (device language)",
+  "rec.toggle": "Keep a recording of each attempt",
+  "rec.privacy": "Saved on this device only, never uploaded.",
+  "rec.title": "Your recordings",
+  "rec.empty": "No recordings yet.",
+  "rec.delete": "Delete",
+  "rec.deleteAll": "Delete all recordings",
+  "rec.confirmAll": "Delete all recordings on this device?"
 }

@@ -7,8 +7,9 @@ import { t } from "../i18n";
 
 const tiers = lessonsByTier();
 
-export function Learn({ progress, a4, onScore, onListened }: {
+export function Learn({ progress, a4, record, onScore, onListened }: {
   progress: Progress;
+  record: boolean;
   a4: number;
   onScore: (exerciseId: string, score: number) => void;
   onListened: (seconds: number) => void;
@@ -39,7 +40,7 @@ export function Learn({ progress, a4, onScore, onListened }: {
                 </button>
               ))}
             </div>
-            {current && <PlayAlong exercise={current} a4={a4} onFinished={(s) => onScore(current.exerciseId, s)} onListened={onListened} />}
+            {current && <PlayAlong exercise={current} title={lesson.title} record={record} a4={a4} onFinished={(s) => onScore(current.exerciseId, s)} onListened={onListened} />}
           </div>
         )}
       </section>

@@ -5,13 +5,16 @@ import { openMic, MicError, type MicSession } from "../audio/mic";
 import { gradeAttempt, toleranceFor, type AttemptResult } from "../logic/grade";
 import { centsFromTarget, needlePosition } from "../logic/pitch";
 import { offsetText } from "./offset";
+import { newId, recordingsSupported, saveRecording } from "../storage/recordings";
 import { t, type MessageKey } from "../i18n";
 
 
 type Phase = "idle" | "count" | "play" | "done";
 
-export function PlayAlong({ exercise, a4, onFinished, onListened }: {
+export function PlayAlong({ exercise, title, a4, record, onFinished, onListened }: {
   exercise: MidiExercise;
+  title: string;
+  record: boolean;
   a4: number;
   onFinished: (score: number) => void;
   onListened: (seconds: number) => void;
@@ -78,6 +81,17 @@ export function PlayAlong({ exercise, a4, onFinished, onListened }: {
       return;
     }
     const s = session.current!;
+    let recorder: MediaRecorder | null = null;
+    const chunks: Blob[] = [];
+    if (record && recordingsSupported()) {
+      try {
+        recorder = new MediaRecorder(s.stream);
+        recorder.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+        recorder.start();
+      } catch {
+        recorder = null;
+      }
+    }
     t0 = s.now() + 0.4;
     const lastBeat = Math.max(...exercise.expected.map((n) => n.startBeat + n.durationBeats));
     const totalBeats = beatsPerBar + lastBeat;
@@ -95,6 +109,17 @@ export function PlayAlong({ exercise, a4, onFinished, onListened }: {
           a4,
         });
         onListened(Math.round(totalBeats * spb));
+        const rec = recorder;
+        if (rec && rec.state !== "inactive") {
+          rec.onstop = () => {
+            const blob = new Blob(chunks, { type: rec.mimeType || "audio/webm" });
+            void saveRecording({
+              id: newId(), exerciseId: exercise.exerciseId, title, createdAt: new Date().toISOString(),
+              durationS: Math.round(totalBeats * spb), score: res.score, mimeType: blob.type, bytes: blob.size, blob,
+            }).catch(() => undefined);
+          };
+          rec.stop();
+        }
         cleanup();
         cents.current = null;
         setResult(res);

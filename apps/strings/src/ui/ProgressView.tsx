@@ -1,8 +1,11 @@
 import type { Progress } from "../storage/store";
 import { currentStreak, dayKey, longestStreak } from "../logic/streak";
 import { LANGUAGES, t } from "../i18n";
+import { Recordings } from "./Recordings";
 
-export function ProgressView({ progress, streakMinutes, onStreakMinutes, language, onLanguage }: { progress: Progress; streakMinutes: number; onStreakMinutes: (m: number) => void; language: string; onLanguage: (code: string) => void }) {
+export function ProgressView({ progress, streakMinutes, onStreakMinutes, language, onLanguage, recordPractice, onRecordPractice }: {
+  recordPractice: boolean;
+  onRecordPractice: (on: boolean) => void; progress: Progress; streakMinutes: number; onStreakMinutes: (m: number) => void; language: string; onLanguage: (code: string) => void }) {
   const min = streakMinutes * 60;
   const today = new Date();
   const todaySec = progress.practice[dayKey(today)] ?? 0;
@@ -32,6 +35,11 @@ export function ProgressView({ progress, streakMinutes, onStreakMinutes, languag
         {t("progress.streakGoal")}
         <input type="number" min={1} max={120} value={streakMinutes} onChange={(e) => onStreakMinutes(Math.min(120, Math.max(1, Math.round(Number(e.target.value)) || 5)))} />
       </label>
+      <label className="check">
+        <input type="checkbox" checked={recordPractice} onChange={(e) => onRecordPractice(e.target.checked)} />
+        <span>{t("rec.toggle")}<span className="sub"> {t("rec.privacy")}</span></span>
+      </label>
+      <Recordings />
       <label className="field">
         {t("settings.language")}
         <select value={language} onChange={(e) => onLanguage(e.target.value)}>
