@@ -30,7 +30,7 @@ const strum = (id: string, title: string, instructions: string, chords: string, 
 };
 const md = (title: string, body: string): LessonSection => ({ type: "markdown", title, body });
 const card = (title: string, body: string): LessonSection => ({ type: "theory-card", title, body });
-const original = { workTitle: "Course exercise", composer: "Music Portal", status: "original", copyrightHolder: null, licenseReference: null } as const;
+const original = { workTitle: "Course exercise", composer: "MIDI Portal", status: "original", copyrightHolder: null, licenseReference: null } as const;
 
 const FOUNDATIONS = "guitar-foundations" as const;
 const CHORDS = "guitar-chords-rhythm" as const;

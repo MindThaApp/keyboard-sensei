@@ -130,7 +130,7 @@ describe("locale catalogues", () => {
     });
 
     it("keeps the product name and format tokens intact", () => {
-      for (const key of ["mic.why", "pianoCheck.safety.technician"]) expect(messages[key]).toContain("Music Portal");
+      for (const key of ["mic.why", "pianoCheck.safety.technician"]) expect(messages[key]).toContain("MIDI Portal");
       expect(messages["pianoCheck.safety.note"]!.length).toBeGreaterThan(200);
     });
   });

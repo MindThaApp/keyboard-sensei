@@ -51,7 +51,7 @@ export const STORAGE_KEY_INVENTORY: readonly StorageKeyEntry[] = [
   { key: "ks-practice-song:", kind: "prefix", owner: "components/play/practiceSession.ts", holds: "per-song practice memory" },
   { key: "ks-practice-song-choices:", kind: "prefix", owner: "components/play/practiceSession.ts", holds: "per-song level choices" },
 
-  // Music Portal (new keys, all mp-)
+  // MIDI Portal (new keys, all mp-)
   { key: "mp-storage-version", kind: "exact", owner: "state/storageMigrations.ts", holds: "last storage migration applied" },
   { key: "mp-locale", kind: "exact", owner: "i18n/core.ts", holds: "chosen app language (absent = follow the device)" },
   { key: "mp-active-instrument", kind: "exact", owner: "contexts/InstrumentContext.tsx", holds: "active instrument, offline cache of the server value" },

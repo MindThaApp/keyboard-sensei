@@ -7,7 +7,7 @@ for the person filling in Partner Center; the text under each label is the store
 
 ## Product name
 
-Music Portal
+MIDI Portal
 
 ## Short description
 
@@ -15,10 +15,10 @@ Leer piano, gitaar en viool met lessen die naar je luisteren, plus een gratis st
 
 ## Description
 
-Music Portal helpt je piano, gitaar en viool te leren met korte, vriendelijke lessen die naar je spel luisteren. De app heette eerder Midivory; je account en voortgang blijven behouden.
+MIDI Portal helpt je piano, gitaar en viool te leren met korte, vriendelijke lessen die naar je spel luisteren. De app heette eerder Midivory; je account en voortgang blijven behouden.
 
 **Lessen die luisteren**
-Speel op je echte instrument en Music Portal luistert via je microfoon mee. Het controleert je noten en je timing. Op viool laat het ook zien hoe dicht elke noot bij de zuivere toon zit. Bij gitaar worden akkoorden als goed of fout gemarkeerd, met een hint over wat het hoorde. Alles wat de microfoon opvangt wordt op je pc geanalyseerd en weggegooid. Er wordt niets opgenomen en er wordt geen geluid geüpload.
+Speel op je echte instrument en MIDI Portal luistert via je microfoon mee. Het controleert je noten en je timing. Op viool laat het ook zien hoe dicht elke noot bij de zuivere toon zit. Bij gitaar worden akkoorden als goed of fout gemarkeerd, met een hint over wat het hoorde. Alles wat de microfoon opvangt wordt op je pc geanalyseerd en weggegooid. Er wordt niets opgenomen en er wordt geen geluid geüpload.
 
 **Piano, gitaar en viool**
 - Piano: gebruik een usb-midi-toetsenbord of het toetsenbord op het scherm. Met een akoestische piano beoordeelt de microfoonmodus eenstemmige melodieën. Bluetooth-midi-toetsenborden volgen later op Windows.
@@ -39,7 +39,7 @@ Dagelijkse uitdagingen, quizzen, reeksen en ervaringspunten houden je gemotiveer
 Het stemapparaat en de eerste lessen van elk instrument zijn gratis. Sommige latere lessen en extra hulpmiddelen horen bij een optionele upgrade. Als je de app al gebruikt, blijft alles wat je nu hebt van jou.
 
 **Privacy**
-Music Portal vraagt alleen om toegang tot de microfoon als je een les, het stemapparaat of de pianocontrole opent, en legt eerst uit waarom. Als je nee zegt, werkt alles wat een midi-toetsenbord of de instrumenten op het scherm gebruikt gewoon door.
+MIDI Portal vraagt alleen om toegang tot de microfoon als je een les, het stemapparaat of de pianocontrole opent, en legt eerst uit waarom. Als je nee zegt, werkt alles wat een midi-toetsenbord of de instrumenten op het scherm gebruikt gewoon door.
 
 Vragen of ideeën? Gebruik ‘Feedback versturen’ in de app.
 

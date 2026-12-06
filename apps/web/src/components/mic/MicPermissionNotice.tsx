@@ -3,7 +3,7 @@ import { t } from "../../i18n";
 
 /** The explanation shown before the browser's permission prompt (spec 4.7). */
 export const MIC_PRIVACY_SENTENCE =
-  "Music Portal listens to grade your playing. Sound is analysed on this device and never recorded or uploaded.";
+  "MIDI Portal listens to grade your playing. Sound is analysed on this device and never recorded or uploaded.";
 
 const ERROR_KEY: Record<MicErrorKind, string> = {
   denied: "denied",

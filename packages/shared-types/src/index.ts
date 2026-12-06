@@ -122,7 +122,7 @@ export interface AttemptsResponse { attempts: AttemptSummary[] }
 export interface ApiErrorResponse { error: { code: string; message: string; details?: unknown } }
 export * from "./sentry.js";
 
-// --- Music Portal: mic grading (M4). Additive; see docs/specs/MUSIC-PORTAL.md 2.4 and 4. ---
+// --- MIDI Portal: mic grading (M4). Additive; see docs/specs/MUSIC-PORTAL.md 2.4 and 4. ---
 // `MidiExercise.instrument` (absent = piano), `input` (absent = "midi") and
 // `intonationToleranceCents` (mic-mono only: a pitch-correct note further than this from
 // equal temperament is sharp/flat) are declared on MidiExercise above.
@@ -135,7 +135,7 @@ export interface PerformedNote { centsOffset?: number; pitchConfidence?: number;
 /** Summary of pitch-correct mic notes: mean absolute cents and the share inside the tolerance. */
 export interface IntonationResult { meanAbsCents: number; withinTolerancePct: number; toleranceCents: number; measuredNotes: number; score: number }
 export interface ScoringResult { intonation?: IntonationResult }
-// --- Music Portal: guitar (M5) and chord grading (M6). Additive; see docs/specs/MUSIC-PORTAL.md 2.4. ---
+// --- MIDI Portal: guitar (M5) and chord grading (M6). Additive; see docs/specs/MUSIC-PORTAL.md 2.4. ---
 export type ExerciseInput = "midi" | "mic-mono" | "mic-chord" | "any";
 /** A guitar fretting: string 1 = high e ... 6 = low E; fret 0 = open. */
 export interface GuitarHint { string: 1 | 2 | 3 | 4 | 5 | 6; fret: number; finger?: 0 | 1 | 2 | 3 | 4 }

@@ -14,7 +14,7 @@ export default function PrivacyPage() {
       <Prose>
         <p className="text-sm text-slate-500 dark:text-slate-400">Last updated {PRIVACY_LAST_UPDATED}</p>
         <p>
-          Music Portal (formerly Midivory) is an app for learning piano and other instruments. This page explains, in plain English, what we store about you, why,
+          MIDI Portal (formerly Midivory) is an app for learning piano. This page explains, in plain English, what we store about you, why,
           who else sees any of it, and how to delete it. We don't sell your data, show ads, or use analytics or
           tracking tools. The only diagnostic tool is the anonymous crash reporting described below, which you can turn off.
         </p>
@@ -171,7 +171,7 @@ export default function PrivacyPage() {
 
         <h2>Children</h2>
         <p>
-          Music Portal isn't directed at children under 13. If a younger child wants to learn, a parent or guardian
+          MIDI Portal isn't directed at children under 13. If a younger child wants to learn, a parent or guardian
           should create and manage the account. If you think a child under 13 has given us personal data, email us and
           we'll delete it.
         </p>

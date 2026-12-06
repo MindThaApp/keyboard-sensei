@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <!--
-    Music Portal for Windows: a WinUI 3 window hosting the web app (apps/web) in
+    MIDI Portal for Windows: a WinUI 3 window hosting the web app (apps/web) in
     WebView2, packaged as a single-project MSIX. See docs/windows.md.
   -->
   <PropertyGroup>
@@ -32,7 +32,7 @@
   <PropertyGroup>
     <MusicPortalIdentityName Condition="'$(MusicPortalIdentityName)' == ''">MusicPortal.LocalBuild</MusicPortalIdentityName>
     <MusicPortalPublisher Condition="'$(MusicPortalPublisher)' == ''">CN=MusicPortalLocalBuild</MusicPortalPublisher>
-    <MusicPortalPublisherDisplayName Condition="'$(MusicPortalPublisherDisplayName)' == ''">Music Portal (local build)</MusicPortalPublisherDisplayName>
+    <MusicPortalPublisherDisplayName Condition="'$(MusicPortalPublisherDisplayName)' == ''">MIDI Portal (local build)</MusicPortalPublisherDisplayName>
     <MusicPortalVersion Condition="'$(MusicPortalVersion)' == ''">1.0.0.0</MusicPortalVersion>
   </PropertyGroup>
 
@@ -67,7 +67,7 @@
       <_MpPublisherXml>$(MusicPortalPublisher.Replace('&amp;', '&amp;amp;').Replace('&lt;', '&amp;lt;').Replace('&gt;', '&amp;gt;').Replace('"', '&amp;quot;'))</_MpPublisherXml>
       <_MpDisplayNameXml>$(MusicPortalPublisherDisplayName.Replace('&amp;', '&amp;amp;').Replace('&lt;', '&amp;lt;').Replace('&gt;', '&amp;gt;'))</_MpDisplayNameXml>
       <_MpManifest>$(_MpManifest.Replace('Publisher="CN=MusicPortalLocalBuild"', 'Publisher="$(_MpPublisherXml)"'))</_MpManifest>
-      <_MpManifest>$(_MpManifest.Replace('&lt;PublisherDisplayName&gt;Music Portal (local build)&lt;/PublisherDisplayName&gt;', '&lt;PublisherDisplayName&gt;$(_MpDisplayNameXml)&lt;/PublisherDisplayName&gt;'))</_MpManifest>
+      <_MpManifest>$(_MpManifest.Replace('&lt;PublisherDisplayName&gt;MIDI Portal (local build)&lt;/PublisherDisplayName&gt;', '&lt;PublisherDisplayName&gt;$(_MpDisplayNameXml)&lt;/PublisherDisplayName&gt;'))</_MpManifest>
       <_MpManifest>$(_MpManifest.Replace('Version="1.0.0.0" /&gt;', 'Version="$(MusicPortalVersion)" /&gt;'))</_MpManifest>
     </PropertyGroup>
     <MakeDir Directories="$(MSBuildProjectDirectory)\$(IntermediateOutputPath)" />

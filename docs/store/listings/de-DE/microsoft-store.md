@@ -7,7 +7,7 @@ for the person filling in Partner Center; the text under each label is the store
 
 ## Product name
 
-Music Portal
+MIDI Portal
 
 ## Short description
 
@@ -15,10 +15,10 @@ Lerne Klavier, Gitarre und Geige mit Lektionen, die dir zuhören – plus kosten
 
 ## Description
 
-Music Portal hilft dir, Klavier, Gitarre und Geige mit kurzen, freundlichen Lektionen zu lernen, die dir beim Spielen zuhören. Früher hieß die App Midivory; dein Konto und dein Fortschritt bleiben erhalten.
+MIDI Portal hilft dir, Klavier, Gitarre und Geige mit kurzen, freundlichen Lektionen zu lernen, die dir beim Spielen zuhören. Früher hieß die App Midivory; dein Konto und dein Fortschritt bleiben erhalten.
 
 **Lektionen, die zuhören**
-Spiele auf deinem echten Instrument, und Music Portal hört über dein Mikrofon zu. Es prüft deine Töne und dein Timing. Bei der Geige zeigt es zusätzlich, wie nah jeder Ton an der richtigen Stimmung ist. Bei der Gitarre werden Akkorde als richtig oder falsch markiert, mit einem Hinweis, was erkannt wurde. Alles, was das Mikrofon aufnimmt, wird auf deinem PC analysiert und verworfen. Nichts wird aufgezeichnet, und es werden keine Audiodaten hochgeladen.
+Spiele auf deinem echten Instrument, und MIDI Portal hört über dein Mikrofon zu. Es prüft deine Töne und dein Timing. Bei der Geige zeigt es zusätzlich, wie nah jeder Ton an der richtigen Stimmung ist. Bei der Gitarre werden Akkorde als richtig oder falsch markiert, mit einem Hinweis, was erkannt wurde. Alles, was das Mikrofon aufnimmt, wird auf deinem PC analysiert und verworfen. Nichts wird aufgezeichnet, und es werden keine Audiodaten hochgeladen.
 
 **Klavier, Gitarre und Geige**
 - Klavier: mit einem USB-MIDI-Keyboard oder der Bildschirmtastatur. Bei einem akustischen Klavier bewertet der Mikrofonmodus einstimmige Melodien. Bluetooth-MIDI-Keyboards folgen später unter Windows.
@@ -39,7 +39,7 @@ Tägliche Herausforderungen, Quizze, Serien und Erfahrungspunkte halten dich dra
 Das Stimmgerät und die ersten Lektionen für jedes Instrument sind kostenlos. Einige spätere Lektionen und Zusatzwerkzeuge gehören zu einem optionalen Upgrade. Wenn du die App schon nutzt, bleibt alles, was du heute hast, deins.
 
 **Datenschutz**
-Music Portal fragt nur nach dem Mikrofonzugriff, wenn du eine Lektion, das Stimmgerät oder den Klavier-Check öffnest, und erklärt vorher den Grund. Wenn du ablehnst, funktioniert alles, was ein MIDI-Keyboard oder die Bildschirminstrumente nutzt, weiterhin.
+MIDI Portal fragt nur nach dem Mikrofonzugriff, wenn du eine Lektion, das Stimmgerät oder den Klavier-Check öffnest, und erklärt vorher den Grund. Wenn du ablehnst, funktioniert alles, was ein MIDI-Keyboard oder die Bildschirminstrumente nutzt, weiterhin.
 
 Fragen oder Ideen? Nutze „Feedback senden“ in der App.
 

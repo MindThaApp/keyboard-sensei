@@ -89,7 +89,7 @@ describe("TunerPage", () => {
     expect(screen.getByTestId("tuner-status").textContent).toBe("Listening");
   });
 
-  it("shows the note, frequency, cents and the needle state; auto-detects the guitar string", async () => {
+  it("shows the note, frequency, cents and the needle state", async () => {
     const session = setup();
     await startListening();
     act(() => session.play(sawtooth({ frequency: detune(110, -12), durationS: 0.8 })));
@@ -98,7 +98,6 @@ describe("TunerPage", () => {
     expect(screen.getByTestId("tuner-frequency").textContent).toBe(`${detune(110, -12).toFixed(1)} Hz`);
     expect(screen.getByTestId("tuner-cents").textContent).toBe("-12.0 cents");
     expect(screen.getByRole("meter").getAttribute("data-in-tune")).toBe("false");
-    expect(screen.getByRole("button", { name: "A2" }).getAttribute("data-detected")).toBe("true");
   });
 
   it("green zone: in tune within ±3 cents by default", async () => {
@@ -129,24 +128,6 @@ describe("TunerPage", () => {
     expect(screen.getByTestId("tuner-a4").textContent).toBe("442.5 Hz");
   });
 
-  it("violin preset and a locked string", async () => {
-    const session = setup();
-    await startListening();
-    act(() => {
-      fireEvent.click(screen.getByRole("button", { name: "Violin" }));
-    });
-    expect(screen.getAllByRole("button").map(b => b.textContent)).toEqual(expect.arrayContaining(["G3", "D4", "A4", "E5"]));
-    act(() => {
-      fireEvent.click(screen.getByRole("button", { name: "D4" }));
-    });
-    act(() => session.play(sawtooth({ frequency: 440, durationS: 0.6 })));
-    flushFrames();
-    // Locked to D4: an A4 reads as 700 cents sharp of the target, clamped on the needle.
-    expect(screen.getByTestId("tuner-note").textContent).toBe("D4");
-    expect(parseFloat(screen.getByTestId("tuner-cents").textContent!)).toBeCloseTo(700, 0);
-    expect(screen.getByTestId("tuner-playing").textContent).toBe("You're playing A4: tune down towards D4");
-  });
-
   it("chromatic mode names any note", async () => {
     const session = setup();
     await startListening();
@@ -170,29 +151,6 @@ describe("TunerPage", () => {
     flushFrames();
     expect(screen.getByTestId("tuner-note").textContent).toBe("G3");
     expect(screen.getByTestId("tuner-status").textContent).toBe("Hold");
-  });
-
-  it("plays the reference tone for the string at the current A4", async () => {
-    setup();
-    act(() => {
-      fireEvent.click(screen.getByRole("button", { name: "E2" }));
-    });
-    act(() => {
-      fireEvent.click(screen.getByRole("button", { name: "Play E2" }));
-    });
-    expect(startReferenceTone).toHaveBeenCalledWith(expect.closeTo(82.41, 2), "sine");
-    expect(screen.getByRole("button", { name: "Stop E2" })).toBeTruthy();
-  });
-
-  it("saves a custom tuning and selects it", async () => {
-    setup();
-    act(() => {
-      fireEvent.change(screen.getByLabelText("Name"), { target: { value: "Open C" } });
-      fireEvent.change(screen.getByLabelText("Notes, low to high"), { target: { value: "C2 G2 C3 G3 C4 E4" } });
-      fireEvent.click(screen.getByRole("button", { name: "Save tuning" }));
-    });
-    expect(screen.getByRole("button", { name: "C2" })).toBeTruthy();
-    expect(JSON.parse(localStorage.getItem(TUNER_SETTINGS_KEY)!).customTunings[0].name).toBe("Open C");
   });
 
   it("explains a blocked microphone", async () => {

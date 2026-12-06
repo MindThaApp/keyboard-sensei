@@ -13,7 +13,7 @@ import { useMicSession } from "../../audio/mic/useMicSession";
 import { startReferenceTone, type ReferenceTone } from "../../audio/referenceTone";
 import { MicPermissionNotice } from "../mic/MicPermissionNotice";
 import { DriftTrace, StrobeBand, TunerNeedle } from "./TunerDisplay";
-import { activeStrings, saveTunerSettings, useTunerSettings, type TunerSettings } from "./tunerSettings";
+import { TUNER_INSTRUMENTS, activeStrings, saveTunerSettings, useTunerSettings, type TunerSettings } from "./tunerSettings";
 import { useTuner, type TunerSignal } from "./useTuner";
 
 const INSTRUMENT_LABELS: Record<TuningInstrument, string> = {
@@ -197,7 +197,7 @@ function TuningPicker({ settings }: { settings: TunerSettings }) {
   return (
     <section className="card space-y-3 p-4" aria-label={t("tuner.instrumentAndTuning")}>
       <div className="flex flex-wrap gap-2" role="group" aria-label={t("tuner.instrumentLabel")}>
-        {(Object.keys(INSTRUMENT_LABELS) as TuningInstrument[]).map(instrument => (
+        {TUNER_INSTRUMENTS.map(instrument => (
           <button
             key={instrument}
             type="button"

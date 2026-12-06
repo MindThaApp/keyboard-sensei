@@ -1,4 +1,4 @@
-# Music Portal for Windows
+# MIDI Portal for Windows
 
 The Windows app (`apps/windows`) is a small WinUI 3 window with one WebView2 that
 serves the production build of `apps/web` from inside the MSIX package, the same
@@ -72,7 +72,7 @@ Center (Product identity) and are injected at build time by the
 |---|---|---|
 | `MusicPortalIdentityName` | `MUSICPORTAL_IDENTITY_NAME` | `MusicPortal.LocalBuild` |
 | `MusicPortalPublisher` | `MUSICPORTAL_PUBLISHER` | `CN=MusicPortalLocalBuild` |
-| `MusicPortalPublisherDisplayName` | `MUSICPORTAL_PUBLISHER_DISPLAY_NAME` | `Music Portal (local build)` |
+| `MusicPortalPublisherDisplayName` | `MUSICPORTAL_PUBLISHER_DISPLAY_NAME` | `MIDI Portal (local build)` |
 | `MusicPortalVersion` | (from the CI run number: `1.0.<run>.0`) | `1.0.0.0` |
 
 In GitHub: Settings → Secrets and variables → Actions. Secrets win over

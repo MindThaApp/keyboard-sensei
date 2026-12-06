@@ -8,7 +8,6 @@ import { useMidiContext } from "../midi/MidiContext";
 import MidiStatusBar from "../midi/MidiStatusBar";
 import VirtualPiano from "../piano/VirtualPiano";
 import InstrumentSection from "./InstrumentSection";
-import PlayedInstrumentSection from "./PlayedInstrumentSection";
 import SongLibrarySection from "./SongLibrarySection";
 import { NARRATION_VOICES } from "../../data/narrationVoices";
 import * as api from "../../services/api";
@@ -35,7 +34,6 @@ const TEST_NARRATION_SECTION_INDEX = 0;
 function GeneralSection() {
   return (
     <div className="space-y-6">
-      <PlayedInstrumentSection />
       <LanguageSection />
       <DailyGoalSection />
       <CrashReportingSection />

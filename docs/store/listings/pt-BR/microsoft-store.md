@@ -7,7 +7,7 @@ for the person filling in Partner Center; the text under each label is the store
 
 ## Product name
 
-Music Portal
+MIDI Portal
 
 ## Short description
 
@@ -15,10 +15,10 @@ Aprenda piano, violão e violino com aulas que ouvem você, além de um afinador
 
 ## Description
 
-O Music Portal ajuda você a aprender piano, violão e violino com aulas curtas e amigáveis que ouvem você tocar. Antes o app se chamava Midivory; sua conta e seu progresso continuam.
+O MIDI Portal ajuda você a aprender piano, violão e violino com aulas curtas e amigáveis que ouvem você tocar. Antes o app se chamava Midivory; sua conta e seu progresso continuam.
 
 **Aulas que ouvem**
-Toque seu instrumento de verdade e o Music Portal ouve pelo microfone. Ele confere suas notas e seu tempo. No violino, também mostra o quanto cada nota está próxima de afinada. No violão, os acordes são marcados como certos ou errados, com uma dica do que foi ouvido. Tudo o que o microfone capta é analisado no seu PC e descartado. Nada é gravado e nenhum áudio é enviado.
+Toque seu instrumento de verdade e o MIDI Portal ouve pelo microfone. Ele confere suas notas e seu tempo. No violino, também mostra o quanto cada nota está próxima de afinada. No violão, os acordes são marcados como certos ou errados, com uma dica do que foi ouvido. Tudo o que o microfone capta é analisado no seu PC e descartado. Nada é gravado e nenhum áudio é enviado.
 
 **Piano, violão e violino**
 - Piano: use um teclado MIDI USB ou o teclado na tela. Com um piano acústico, o modo microfone avalia melodias de uma linha. Teclados MIDI Bluetooth chegam depois no Windows.
@@ -39,7 +39,7 @@ Desafios diários, quizzes, sequências e pontos de experiência mantêm você n
 O afinador e as primeiras aulas de cada instrumento são gratuitos. Algumas aulas posteriores e ferramentas extras fazem parte de um upgrade opcional. Se você já usa o app, tudo o que tem hoje continua seu.
 
 **Privacidade**
-O Music Portal só pede acesso ao microfone quando você abre uma aula, o afinador ou a verificação do piano, e explica o motivo antes. Se você recusar, tudo o que usa um teclado MIDI ou os instrumentos na tela continua funcionando.
+O MIDI Portal só pede acesso ao microfone quando você abre uma aula, o afinador ou a verificação do piano, e explica o motivo antes. Se você recusar, tudo o que usa um teclado MIDI ou os instrumentos na tela continua funcionando.
 
 Dúvidas ou ideias? Use «Enviar feedback» no app.
 

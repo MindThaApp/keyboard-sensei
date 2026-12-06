@@ -1,4 +1,4 @@
-// Rasterises the Music Portal icon PNGs from the SVG sources.
+// Rasterises the MIDI Portal icon PNGs from the SVG sources.
 //
 //   node brand/generate-sources.mjs
 //   PLAYWRIGHT_MODULE=/path/to/node_modules/playwright/index.mjs node brand/rasterize.mjs [contact-sheet-dir]
@@ -106,7 +106,7 @@ if (sheetDir) {
       ${small(favicon, 64)}${small(favicon, 48)}${small(favicon, 32)}${small(favicon, 16)}
       <p style="margin:12px 0 8px">Wordmark</p>
       <div style="display:flex;align-items:center;gap:10px;font:800 28px -apple-system,system-ui,sans-serif;letter-spacing:-0.03em">
-        <span style="line-height:0;border-radius:8px;overflow:hidden">${sized(master, 36)}</span>Music Portal</div>
+        <span style="line-height:0;border-radius:8px;overflow:hidden">${sized(master, 36)}</span>MIDI Portal</div>
     </section>`;
   };
   fs.mkdirSync(sheetDir, { recursive: true });

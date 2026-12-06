@@ -11,7 +11,7 @@ export type TranslationKey = keyof typeof en;
 /** "auto" follows the device language. */
 export type LocalePreference = "auto" | string;
 
-/** New key (Music Portal), so the mp- prefix. */
+/** New key (MIDI Portal), so the mp- prefix. */
 const STORAGE_KEY = "mp-locale";
 
 const loaders = import.meta.glob<{ default: Messages }>("./locales/*.json");

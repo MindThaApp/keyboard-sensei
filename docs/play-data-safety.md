@@ -92,7 +92,7 @@ changes before launch.
 Mic grading, the tuner and the piano check listen through the microphone. The
 app declares `RECORD_AUDIO` (plus `MODIFY_AUDIO_SETTINGS`, which the WebView's
 audio capture asks for alongside it) and requests it at runtime only when the
-learner opens one of those features, after an in-app explanation: "Music Portal
+learner opens one of those features, after an in-app explanation: "MIDI Portal
 listens to grade your playing. Sound is analysed on this device and never
 recorded or uploaded."
 

@@ -174,7 +174,7 @@ export function vnotation(exercise: ViolinExercise, options: NotationOptions): L
   };
 }
 
-const original = (workTitle: string) => ({ workTitle, composer: "Music Portal", status: "original" as const });
+const original = (workTitle: string) => ({ workTitle, composer: "MIDI Portal", status: "original" as const });
 const G_MAJOR: ExerciseKey = { fifths: 1, mode: "major" };
 const D_MAJOR: ExerciseKey = { fifths: 2, mode: "major" };
 const A_MAJOR: ExerciseKey = { fifths: 3, mode: "major" };

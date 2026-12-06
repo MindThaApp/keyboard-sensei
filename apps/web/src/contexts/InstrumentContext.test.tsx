@@ -30,10 +30,10 @@ describe("InstrumentProvider", () => {
 
   it("stores a choice, queues it for the account, and keeps the active instrument among those played", async () => {
     mount();
-    await act(async () => ctx.choose(["guitar"], "guitar"));
-    expect(ctx.active).toBe("guitar");
-    expect(localStorage.getItem(ACTIVE_INSTRUMENT_KEY)).toBe("guitar");
-    expect(JSON.parse(localStorage.getItem(PLAYED_INSTRUMENTS_KEY)!)).toEqual(["guitar"]);
+    await act(async () => ctx.choose(["piano"], "piano"));
+    expect(ctx.active).toBe("piano");
+    expect(localStorage.getItem(ACTIVE_INSTRUMENT_KEY)).toBe("piano");
+    expect(JSON.parse(localStorage.getItem(PLAYED_INSTRUMENTS_KEY)!)).toEqual(["piano"]);
     expect(localStorage.getItem(INSTRUMENT_PENDING_KEY)).toBe("1");
     await act(async () => ctx.markSynced());
     expect(localStorage.getItem(INSTRUMENT_PENDING_KEY)).toBeNull();
@@ -42,8 +42,18 @@ describe("InstrumentProvider", () => {
   it("adopting the account's value does not queue a save", async () => {
     mount();
     await act(async () => ctx.adopt(["piano", "violin"], "violin"));
-    expect(ctx.active).toBe("violin");
+    // MIDI Portal teaches piano only: an account's string instruments are read as piano.
+    expect(ctx.active).toBe("piano");
+    expect(ctx.played).toEqual(["piano"]);
     expect(localStorage.getItem(INSTRUMENT_PENDING_KEY)).toBeNull();
+  });
+
+  it("reads stored string instruments as piano without rewriting them", () => {
+    localStorage.setItem(PLAYED_INSTRUMENTS_KEY, JSON.stringify(["guitar"]));
+    localStorage.setItem(ACTIVE_INSTRUMENT_KEY, "guitar");
+    mount();
+    expect(ctx.active).toBe("piano");
+    expect(localStorage.getItem(ACTIVE_INSTRUMENT_KEY)).toBe("guitar");
   });
 
   it("survives corrupt stored values", () => {

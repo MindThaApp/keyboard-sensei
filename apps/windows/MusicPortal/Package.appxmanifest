@@ -16,8 +16,8 @@
     Version="1.0.0.0" />
 
   <Properties>
-    <DisplayName>Music Portal</DisplayName>
-    <PublisherDisplayName>Music Portal (local build)</PublisherDisplayName>
+    <DisplayName>MIDI Portal</DisplayName>
+    <PublisherDisplayName>MIDI Portal (local build)</PublisherDisplayName>
     <Logo>Assets\StoreLogo.png</Logo>
   </Properties>
 
@@ -34,8 +34,8 @@
       Executable="$targetnametoken$.exe"
       EntryPoint="$targetentrypoint$">
       <uap:VisualElements
-        DisplayName="Music Portal"
-        Description="Piano, guitar and violin lessons with MIDI and microphone grading, and a tuner."
+        DisplayName="MIDI Portal"
+        Description="Piano lessons and play-along songs with MIDI and microphone grading."
         BackgroundColor="transparent"
         Square150x150Logo="Assets\Square150x150Logo.png"
         Square44x44Logo="Assets\Square44x44Logo.png">
@@ -48,7 +48,7 @@
   <Capabilities>
     <!-- Packaged desktop (WinUI 3) apps run as full trust; no extra access. -->
     <rescap:Capability Name="runFullTrust" />
-    <!-- Sign-in, lessons and progress sync with the Music Portal API. -->
+    <!-- Sign-in, lessons and progress sync with the MIDI Portal API. -->
     <Capability Name="internetClient" />
     <!-- Mic grading, the tuner and the piano check; sound is analysed on the device. -->
     <DeviceCapability Name="microphone" />

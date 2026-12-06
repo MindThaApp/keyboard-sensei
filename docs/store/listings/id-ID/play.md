@@ -7,7 +7,7 @@ person filling in the Console; the text under each label is the store text.
 
 ## App name (30 characters or fewer)
 
-Music Portal: Piano & Gitar
+MIDI Portal: Piano & Gitar
 
 (27 characters.)
 
@@ -19,10 +19,10 @@ Pelajaran piano, gitar, biola yang mendengarkan, plus tuner gratis.
 
 ## Full description (4,000 characters or fewer)
 
-Music Portal membantumu belajar piano, gitar, dan biola lewat pelajaran singkat yang ramah dan mendengarkan permainanmu. Dulu bernama Midivory; akun dan kemajuanmu tetap terbawa.
+MIDI Portal membantumu belajar piano, gitar, dan biola lewat pelajaran singkat yang ramah dan mendengarkan permainanmu. Dulu bernama Midivory; akun dan kemajuanmu tetap terbawa.
 
 **Pelajaran yang mendengarkan**
-Mainkan instrumen aslimu dan Music Portal mendengarkan lewat mikrofon. Ia memeriksa nada dan ketepatan waktumu. Pada biola, ia juga menunjukkan seberapa dekat tiap nada dengan nada yang tepat. Untuk gitar, akor ditandai benar atau salah, dengan petunjuk tentang apa yang terdengar. Semua yang ditangkap mikrofon dianalisis di ponselmu lalu dibuang. Tidak ada yang direkam dan tidak ada audio yang diunggah.
+Mainkan instrumen aslimu dan MIDI Portal mendengarkan lewat mikrofon. Ia memeriksa nada dan ketepatan waktumu. Pada biola, ia juga menunjukkan seberapa dekat tiap nada dengan nada yang tepat. Untuk gitar, akor ditandai benar atau salah, dengan petunjuk tentang apa yang terdengar. Semua yang ditangkap mikrofon dianalisis di ponselmu lalu dibuang. Tidak ada yang direkam dan tidak ada audio yang diunggah.
 
 **Piano, gitar, dan biola**
 - Piano: gunakan keyboard MIDI USB atau Bluetooth, keyboard di layar, atau piano akustikmu dengan mikrofon (melodi satu baris).
@@ -43,13 +43,13 @@ Tantangan harian, kuis, rentetan, dan poin pengalaman membuatmu terus bergerak. 
 Tuner dan pelajaran pertama untuk setiap instrumen gratis. Beberapa pelajaran lanjutan dan alat tambahan adalah bagian dari peningkatan opsional. Jika kamu sudah memakai aplikasi ini, semua yang kamu miliki hari ini tetap milikmu.
 
 **Privasi**
-Music Portal meminta akses mikrofon hanya saat kamu membuka pelajaran, tuner, atau pengecekan piano, dan menjelaskan alasannya lebih dulu. Jika kamu menolak, semua yang memakai keyboard MIDI atau instrumen di layar tetap berfungsi.
+MIDI Portal meminta akses mikrofon hanya saat kamu membuka pelajaran, tuner, atau pengecekan piano, dan menjelaskan alasannya lebih dulu. Jika kamu menolak, semua yang memakai keyboard MIDI atau instrumen di layar tetap berfungsi.
 
 Ada pertanyaan atau ide? Gunakan «Kirim masukan» di aplikasi.
 
 ## What's new (500 characters or fewer)
 
-Midivory kini menjadi Music Portal. Baru: pelajaran gitar dan biola, pelajaran yang mendengarkan lewat mikrofon (suara tetap di ponselmu), tuner kromatik gratis, dan pengecekan piano untuk piano akustik. Akun dan kemajuanmu tetap terbawa. Segera hadir: lebih banyak pelajaran gitar dan biola serta bantuan penyetelan piano terpandu.
+Midivory kini menjadi MIDI Portal. Baru: pelajaran gitar dan biola, pelajaran yang mendengarkan lewat mikrofon (suara tetap di ponselmu), tuner kromatik gratis, dan pengecekan piano untuk piano akustik. Akun dan kemajuanmu tetap terbawa. Segera hadir: lebih banyak pelajaran gitar dan biola serta bantuan penyetelan piano terpandu.
 
 ## Keywords
 

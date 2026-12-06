@@ -66,7 +66,7 @@ const CURRENT_INSTALL: Record<string, string> = {
   "ks-fx-debug": "stats",
   "ks-practice-song:song-123": JSON.stringify({ level: 2, bars: [1, 8] }),
   "ks-practice-song-choices:song-123": JSON.stringify({ hands: "right" }),
-  // Music Portal keys (new, mp-)
+  // MIDI Portal keys (new, mp-)
   "mp-locale": "de-DE",
   "mp-active-instrument": "guitar",
   "mp-played-instruments": JSON.stringify(["piano", "guitar"]),

@@ -1,14 +1,14 @@
-# Play Console: Data safety answers for Music Portal
+# Play Console: Data safety answers for MIDI Portal
 
 Replaces the microphone-related answers in `docs/play-data-safety.md` for the
-Music Portal release. Everything else in that sheet stays as it is (account,
+MIDI Portal release. Everything else in that sheet stays as it is (account,
 progress, uploads, feedback, crash reports, deletion, encryption, 13 and over).
 Apply the changes below, then keep both sheets in step with the privacy text in
 `docs/store/privacy-policy.md`.
 
 ## What changes
 
-| Item | Midivory answer | Music Portal answer |
+| Item | Midivory answer | MIDI Portal answer |
 |---|---|---|
 | Microphone used | Never | **Yes**, by lessons that listen, the tuner and Piano check |
 | Android permission | None | `RECORD_AUDIO` declared in the manifest |
@@ -18,7 +18,7 @@ Apply the changes below, then keep both sheets in step with the privacy text in
 
 ## Why "Voice or sound recordings" stays "Not collected"
 
-Play defines collection as data that leaves the device. Music Portal:
+Play defines collection as data that leaves the device. MIDI Portal:
 
 - reads microphone input in memory on the device;
 - analyses it into note numbers, cents, timings and chord labels;
@@ -55,6 +55,6 @@ Unchanged from `docs/play-data-safety.md`.
    (the spec adds audio objects to the Sentry redaction tests).
 2. No network request carries audio. Review the final build's network log
    during a microphone lesson, the tuner and Piano check.
-3. The privacy policy URL shows the Music Portal text with the Microphone
+3. The privacy policy URL shows the MIDI Portal text with the Microphone
    section.
 4. Contact email on the listing and the policy: mindthaapp@gmail.com.

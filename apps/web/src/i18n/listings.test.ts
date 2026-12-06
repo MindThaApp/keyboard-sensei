@@ -40,7 +40,7 @@ describe.each(MS)("Microsoft Store listing %s", (locale) => {
   it("exists with the required fields", () => {
     expect(existsSync(file)).toBe(true);
     const md = readFileSync(file, "utf8");
-    expect(section(md, "Product name")).toBe("Music Portal");
+    expect(section(md, "Product name")).toBe("MIDI Portal");
     expect(chars(section(md, "Short description"))).toBeGreaterThan(20);
     expect(chars(section(md, "Description"))).toBeGreaterThan(500);
     expect(section(md, "Features (one line each)").split("\n").filter((l) => l.startsWith("- ")).length).toBeGreaterThanOrEqual(10);

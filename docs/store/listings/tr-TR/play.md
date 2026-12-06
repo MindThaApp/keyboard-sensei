@@ -7,7 +7,7 @@ person filling in the Console; the text under each label is the store text.
 
 ## App name (30 characters or fewer)
 
-Music Portal: Piyano ve Gitar
+MIDI Portal: Piyano ve Gitar
 
 (29 characters.)
 
@@ -19,10 +19,10 @@ Seni dinleyen piyano, gitar ve keman dersleri, ücretsiz akort aleti de var.
 
 ## Full description (4,000 characters or fewer)
 
-Music Portal, çalışını dinleyen kısa ve samimi derslerle piyano, gitar ve keman öğrenmene yardım eder. Eskiden adı Midivory’ydi; hesabın ve ilerlemen korunur.
+MIDI Portal, çalışını dinleyen kısa ve samimi derslerle piyano, gitar ve keman öğrenmene yardım eder. Eskiden adı Midivory’ydi; hesabın ve ilerlemen korunur.
 
 **Dinleyen dersler**
-Gerçek enstrümanını çal, Music Portal mikrofonla dinlesin. Notalarını ve zamanlamanı kontrol eder. Kemanda her notanın doğru perdeye ne kadar yakın olduğunu da gösterir. Gitarda akorlar doğru veya yanlış olarak işaretlenir ve ne duyduğuna dair bir ipucu verilir. Mikrofonun yakaladığı her şey telefonunda analiz edilir ve atılır. Hiçbir şey kaydedilmez ve ses yüklenmez.
+Gerçek enstrümanını çal, MIDI Portal mikrofonla dinlesin. Notalarını ve zamanlamanı kontrol eder. Kemanda her notanın doğru perdeye ne kadar yakın olduğunu da gösterir. Gitarda akorlar doğru veya yanlış olarak işaretlenir ve ne duyduğuna dair bir ipucu verilir. Mikrofonun yakaladığı her şey telefonunda analiz edilir ve atılır. Hiçbir şey kaydedilmez ve ses yüklenmez.
 
 **Piyano, gitar ve keman**
 - Piyano: USB veya Bluetooth MIDI klavye, ekran klavyesi ya da mikrofonla akustik piyanonu kullan (tek sesli melodiler).
@@ -43,13 +43,13 @@ Günlük meydan okumalar, bilgi yarışmaları, seriler ve deneyim puanları sen
 Akort aleti ve her enstrümanın ilk dersleri ücretsizdir. Sonraki bazı dersler ve ek araçlar isteğe bağlı bir yükseltmenin parçasıdır. Uygulamayı zaten kullanıyorsan, bugün sahip olduğun her şey senin olarak kalır.
 
 **Gizlilik**
-Music Portal, mikrofon erişimini yalnızca bir ders, akort aleti veya piyano kontrolünü açtığında ister ve önce nedenini açıklar. Hayır dersen, MIDI klavye veya ekrandaki enstrümanları kullanan her şey çalışmaya devam eder.
+MIDI Portal, mikrofon erişimini yalnızca bir ders, akort aleti veya piyano kontrolünü açtığında ister ve önce nedenini açıklar. Hayır dersen, MIDI klavye veya ekrandaki enstrümanları kullanan her şey çalışmaya devam eder.
 
 Sorun veya fikrin mi var? Uygulamadaki “Geri bildirim gönder” seçeneğini kullan.
 
 ## What's new (500 characters or fewer)
 
-Midivory artık Music Portal. Yenilikler: gitar ve keman dersleri, mikrofonla dinleyen dersler (ses telefonunda kalır), ücretsiz kromatik akort aleti ve akustik piyanolar için piyano kontrolü. Hesabın ve ilerlemen korunur. Yakında: daha fazla gitar ve keman dersi ve rehberli bir piyano akort yardımcısı.
+Midivory artık MIDI Portal. Yenilikler: gitar ve keman dersleri, mikrofonla dinleyen dersler (ses telefonunda kalır), ücretsiz kromatik akort aleti ve akustik piyanolar için piyano kontrolü. Hesabın ve ilerlemen korunur. Yakında: daha fazla gitar ve keman dersi ve rehberli bir piyano akort yardımcısı.
 
 ## Keywords
 

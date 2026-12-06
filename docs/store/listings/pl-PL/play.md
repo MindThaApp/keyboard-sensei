@@ -7,7 +7,7 @@ person filling in the Console; the text under each label is the store text.
 
 ## App name (30 characters or fewer)
 
-Music Portal: Pianino i gitara
+MIDI Portal: Pianino i gitara
 
 (30 characters.)
 
@@ -19,10 +19,10 @@ Lekcje pianina, gitary i skrzypiec, które słuchają, plus darmowy stroik.
 
 ## Full description (4,000 characters or fewer)
 
-Music Portal pomaga uczyć się gry na pianinie, gitarze i skrzypcach dzięki krótkim, przyjaznym lekcjom, które słuchają Twojej gry. Aplikacja nazywała się wcześniej Midivory; Twoje konto i postępy zostają.
+MIDI Portal pomaga uczyć się gry na pianinie, gitarze i skrzypcach dzięki krótkim, przyjaznym lekcjom, które słuchają Twojej gry. Aplikacja nazywała się wcześniej Midivory; Twoje konto i postępy zostają.
 
 **Lekcje, które słuchają**
-Graj na prawdziwym instrumencie, a Music Portal słucha przez mikrofon. Sprawdza Twoje dźwięki i rytm. Na skrzypcach pokazuje też, jak blisko czystego stroju jest każdy dźwięk. W przypadku gitary akordy są oznaczane jako poprawne lub błędne, z podpowiedzią, co usłyszała aplikacja. Wszystko, co zbiera mikrofon, jest analizowane na Twoim telefonie i odrzucane. Nic nie jest nagrywane, a dźwięk nie jest przesyłany.
+Graj na prawdziwym instrumencie, a MIDI Portal słucha przez mikrofon. Sprawdza Twoje dźwięki i rytm. Na skrzypcach pokazuje też, jak blisko czystego stroju jest każdy dźwięk. W przypadku gitary akordy są oznaczane jako poprawne lub błędne, z podpowiedzią, co usłyszała aplikacja. Wszystko, co zbiera mikrofon, jest analizowane na Twoim telefonie i odrzucane. Nic nie jest nagrywane, a dźwięk nie jest przesyłany.
 
 **Pianino, gitara i skrzypce**
 - Pianino: używaj klawiatury MIDI przez USB lub Bluetooth, klawiatury na ekranie albo pianina akustycznego z mikrofonem (melodie jednogłosowe).
@@ -43,13 +43,13 @@ Codzienne wyzwania, quizy, serie i punkty doświadczenia pomagają wytrwać. Jed
 Stroik i pierwsze lekcje każdego instrumentu są darmowe. Niektóre późniejsze lekcje i dodatkowe narzędzia należą do opcjonalnego rozszerzenia. Jeśli już korzystasz z aplikacji, wszystko, co masz dziś, pozostaje Twoje.
 
 **Prywatność**
-Music Portal prosi o dostęp do mikrofonu tylko wtedy, gdy otwierasz lekcję, stroik lub sprawdzenie pianina, i najpierw wyjaśnia dlaczego. Jeśli odmówisz, wszystko, co korzysta z klawiatury MIDI lub instrumentów na ekranie, nadal działa.
+MIDI Portal prosi o dostęp do mikrofonu tylko wtedy, gdy otwierasz lekcję, stroik lub sprawdzenie pianina, i najpierw wyjaśnia dlaczego. Jeśli odmówisz, wszystko, co korzysta z klawiatury MIDI lub instrumentów na ekranie, nadal działa.
 
 Masz pytania lub pomysły? Użyj opcji „Wyślij opinię” w aplikacji.
 
 ## What's new (500 characters or fewer)
 
-Midivory to teraz Music Portal. Nowości: lekcje gitary i skrzypiec, lekcje słuchające przez mikrofon (dźwięk zostaje na Twoim telefonie), darmowy stroik chromatyczny i sprawdzenie pianina akustycznego. Twoje konto i postępy zostają. Wkrótce: więcej lekcji gitary i skrzypiec oraz asystent strojenia pianina.
+Midivory to teraz MIDI Portal. Nowości: lekcje gitary i skrzypiec, lekcje słuchające przez mikrofon (dźwięk zostaje na Twoim telefonie), darmowy stroik chromatyczny i sprawdzenie pianina akustycznego. Twoje konto i postępy zostają. Wkrótce: więcej lekcji gitary i skrzypiec oraz asystent strojenia pianina.
 
 ## Keywords
 

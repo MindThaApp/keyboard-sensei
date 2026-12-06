@@ -1,4 +1,4 @@
-// Writes the Music Portal mark sources from one description of the "Portal":
+// Writes the MIDI Portal mark sources from one description of the "Portal":
 // a ring with an eighth note stepping through it and one red light on the rim.
 //
 //   node brand/generate-sources.mjs

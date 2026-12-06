@@ -46,15 +46,17 @@ export interface TunerSettings {
 export const DEFAULT_TUNER_SETTINGS: Readonly<TunerSettings> = {
   a4Hz: REFERENCE_PITCH.defaultHz,
   greenZoneCents: 3,
-  instrument: "guitar",
-  tuningId: DEFAULT_TUNING_PRESET_ID.guitar!,
+  instrument: "piano",
+  tuningId: "chromatic",
   capo: 0,
   customTunings: [],
   referenceTimbre: "sine",
   a4PendingSync: false,
 };
 
-const INSTRUMENTS: TuningInstrument[] = ["guitar", "violin", "piano"];
+/** MIDI Portal tunes pianos only; the string-instrument tunings live with the strings app (older stored values fall back to piano). */
+export const TUNER_INSTRUMENTS: TuningInstrument[] = ["piano"];
+const INSTRUMENTS = TUNER_INSTRUMENTS;
 
 function parseCustomTunings(value: unknown): CustomTuning[] {
   if (!Array.isArray(value)) return [];
@@ -66,7 +68,7 @@ function parseCustomTunings(value: unknown): CustomTuning[] {
     const labels = t.strings.map(s => (s && typeof s === "object" ? String((s as { label?: unknown }).label ?? "") : ""));
     const valid = validateCustomTuning(t.name, labels);
     if (!valid.ok) continue;
-    const instrument = INSTRUMENTS.includes(t.instrument as TuningInstrument) ? (t.instrument as TuningInstrument) : "guitar";
+    const instrument = INSTRUMENTS.includes(t.instrument as TuningInstrument) ? (t.instrument as TuningInstrument) : "piano";
     out.push({ id: t.id, name: t.name, instrument, strings: valid.strings });
   }
   return out;
@@ -88,7 +90,7 @@ export function parseTunerSettings(raw: string | null): TunerSettings {
   const customTunings = parseCustomTunings(v.customTunings);
   const tuningId =
     typeof v.tuningId === "string" && (v.tuningId === "chromatic" || tuningPresetById(v.tuningId) || customTunings.some(t => t.id === v.tuningId))
-      ? v.tuningId
+      ? (instrument === "piano" ? "chromatic" : v.tuningId)
       : DEFAULT_TUNING_PRESET_ID[instrument] ?? "chromatic";
   const capo = typeof v.capo === "number" && Number.isInteger(v.capo) && v.capo >= 0 && v.capo <= 12 ? v.capo : 0;
   const referenceTimbre = v.referenceTimbre === "warm" ? "warm" : "sine";

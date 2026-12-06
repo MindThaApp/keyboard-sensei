@@ -19,7 +19,7 @@ class MicAnalyserProcessor extends AudioWorkletProcessor {
 
   constructor(options: { processorOptions?: MicProcessorOptions }) {
     super(options);
-    const processorOptions = options.processorOptions ?? { profile: "guitar" };
+    const processorOptions = options.processorOptions ?? { profile: "piano" };
     this.core = new MicProcessorCore(processorOptions, sampleRate, (message) => {
       if (message.type === "samples") this.port.postMessage(message, [message.samples.buffer]);
       else this.port.postMessage(message);

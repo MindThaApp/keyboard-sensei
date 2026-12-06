@@ -7,7 +7,7 @@ person filling in the Console; the text under each label is the store text.
 
 ## App name (30 characters or fewer)
 
-Music Portal: Piano at Gitara
+MIDI Portal: Piano at Gitara
 
 (29 characters.)
 
@@ -19,10 +19,10 @@ Mga aralin sa piano, gitara, biyolin na nakikinig, plus libreng tuner.
 
 ## Full description (4,000 characters or fewer)
 
-Tinutulungan ka ng Music Portal na matuto ng piano, gitara, at biyolin sa maiikli at magiliw na mga aralin na nakikinig sa pagtugtog mo. Dating Midivory ang pangalan nito; mananatili ang account at pag-usad mo.
+Tinutulungan ka ng MIDI Portal na matuto ng piano, gitara, at biyolin sa maiikli at magiliw na mga aralin na nakikinig sa pagtugtog mo. Dating Midivory ang pangalan nito; mananatili ang account at pag-usad mo.
 
 **Mga aralin na nakikinig**
-Tugtugin ang totoo mong instrumento at nakikinig ang Music Portal sa pamamagitan ng mikropono. Sinusuri nito ang mga nota at timing mo. Sa biyolin, ipinapakita rin nito kung gaano kalapit sa tamang tono ang bawat nota. Sa gitara, minamarkahan ang mga chord bilang tama o mali, na may pahiwatig kung ano ang narinig nito. Ang lahat ng nakukuha ng mikropono ay sinusuri sa telepono mo at itinatapon. Walang nire-record at walang audio na ina-upload.
+Tugtugin ang totoo mong instrumento at nakikinig ang MIDI Portal sa pamamagitan ng mikropono. Sinusuri nito ang mga nota at timing mo. Sa biyolin, ipinapakita rin nito kung gaano kalapit sa tamang tono ang bawat nota. Sa gitara, minamarkahan ang mga chord bilang tama o mali, na may pahiwatig kung ano ang narinig nito. Ang lahat ng nakukuha ng mikropono ay sinusuri sa telepono mo at itinatapon. Walang nire-record at walang audio na ina-upload.
 
 **Piano, gitara, at biyolin**
 - Piano: gumamit ng USB o Bluetooth MIDI keyboard, ng keyboard sa screen, o ng acoustic piano mo gamit ang mikropono (mga melodiyang isang linya).
@@ -43,13 +43,13 @@ Pinapatuloy ka ng mga pang-araw-araw na hamon, quiz, streak, at experience point
 Libre ang tuner at ang mga unang aralin ng bawat instrumento. Ang ilang susunod na aralin at dagdag na kagamitan ay bahagi ng opsyonal na upgrade. Kung gumagamit ka na ng app, mananatiling sa iyo ang lahat ng mayroon ka ngayon.
 
 **Privacy**
-Humihingi lang ang Music Portal ng access sa mikropono kapag binuksan mo ang aralin, ang tuner, o ang Pagsusuri ng Piano, at ipinapaliwanag muna kung bakit. Kung tatanggi ka, patuloy na gagana ang lahat ng gumagamit ng MIDI keyboard o ng mga instrumento sa screen.
+Humihingi lang ang MIDI Portal ng access sa mikropono kapag binuksan mo ang aralin, ang tuner, o ang Pagsusuri ng Piano, at ipinapaliwanag muna kung bakit. Kung tatanggi ka, patuloy na gagana ang lahat ng gumagamit ng MIDI keyboard o ng mga instrumento sa screen.
 
 May tanong o ideya? Gamitin ang «Magpadala ng feedback» sa app.
 
 ## What's new (500 characters or fewer)
 
-Music Portal na ang Midivory. Bago: mga aralin sa gitara at biyolin, mga aralin na nakikinig sa pamamagitan ng mikropono (nananatili sa telepono mo ang tunog), libreng chromatic tuner, at Pagsusuri ng Piano para sa mga acoustic piano. Mananatili ang account at pag-usad mo. Parating na: mas maraming aralin sa gitara at biyolin at may-gabay na tulong sa pag-tune ng piano.
+MIDI Portal na ang Midivory. Bago: mga aralin sa gitara at biyolin, mga aralin na nakikinig sa pamamagitan ng mikropono (nananatili sa telepono mo ang tunog), libreng chromatic tuner, at Pagsusuri ng Piano para sa mga acoustic piano. Mananatili ang account at pag-usad mo. Parating na: mas maraming aralin sa gitara at biyolin at may-gabay na tulong sa pag-tune ng piano.
 
 ## Keywords
 

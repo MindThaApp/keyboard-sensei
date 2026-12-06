@@ -1,3 +1,7 @@
+> **Superseded (2026-12-06).** The product is now **MIDI Portal**, a piano-focused app; guitar and
+> violin moved to shared packages for a separate strings app (docs/specs/SHARED-PACKAGES.md). Read
+> this document as history: the name "Music Portal" is no longer used.
+
 # Music Portal: product and technical spec
 
 Status: **proposal, for review**. Nothing here is built yet. This document plans

@@ -4,9 +4,9 @@ import { activeStrings, DEFAULT_TUNER_SETTINGS, loadTunerSettings, parseTunerSet
 describe("tuner settings", () => {
   beforeEach(() => localStorage.clear());
 
-  it("defaults: A4 440, standard guitar, ±3 cents", () => {
+  it("defaults: A4 440, piano (chromatic), ±3 cents", () => {
     expect(loadTunerSettings()).toEqual({ ...DEFAULT_TUNER_SETTINGS, customTunings: [] });
-    expect(activeStrings(loadTunerSettings())!.strings.map(s => s.midi)).toEqual([40, 45, 50, 55, 59, 64]);
+    expect(activeStrings(loadTunerSettings())).toBeNull();
   });
 
   it("saves a4Hz under mp-tuner-settings (the key grading reads) and keeps unknown fields", () => {
@@ -20,9 +20,10 @@ describe("tuner settings", () => {
 
   it("clamps and validates field by field", () => {
     const s = parseTunerSettings(JSON.stringify({ a4Hz: 500, greenZoneCents: 50, instrument: "banjo", tuningId: "nope", capo: 30 }));
-    expect(s).toMatchObject({ a4Hz: 440, greenZoneCents: 3, instrument: "guitar", tuningId: "guitar-standard", capo: 0 });
+    expect(s).toMatchObject({ a4Hz: 440, greenZoneCents: 3, instrument: "piano", tuningId: "chromatic", capo: 0 });
     expect(parseTunerSettings("{broken")).toMatchObject({ a4Hz: 440 });
-    expect(parseTunerSettings(JSON.stringify({ a4Hz: 415, instrument: "violin", tuningId: "violin-standard" }))).toMatchObject({ a4Hz: 415, tuningId: "violin-standard" });
+    // Settings saved by a version with string tunings are read as piano; a4 is kept.
+    expect(parseTunerSettings(JSON.stringify({ a4Hz: 415, instrument: "violin", tuningId: "violin-standard" }))).toMatchObject({ a4Hz: 415, instrument: "piano", tuningId: "chromatic" });
   });
 
   it("custom tunings are stored, validated and selectable", () => {

@@ -7,7 +7,7 @@ for the person filling in Partner Center; the text under each label is the store
 
 ## Product name
 
-Music Portal
+MIDI Portal
 
 ## Short description
 
@@ -15,10 +15,10 @@ Impara pianoforte, chitarra e violino con lezioni che ti ascoltano, più un acco
 
 ## Description
 
-Music Portal ti aiuta a imparare pianoforte, chitarra e violino con lezioni brevi e amichevoli che ti ascoltano mentre suoni. Prima si chiamava Midivory; il tuo account e i tuoi progressi restano.
+MIDI Portal ti aiuta a imparare pianoforte, chitarra e violino con lezioni brevi e amichevoli che ti ascoltano mentre suoni. Prima si chiamava Midivory; il tuo account e i tuoi progressi restano.
 
 **Lezioni che ascoltano**
-Suona il tuo strumento vero e Music Portal ti ascolta tramite il microfono. Controlla le tue note e il tuo tempo. Al violino mostra anche quanto ogni nota è vicina all’intonazione giusta. Per la chitarra, gli accordi sono segnati come giusti o sbagliati, con un indizio su ciò che ha sentito. Tutto ciò che il microfono rileva viene analizzato sul tuo PC e scartato. Nulla viene registrato e nessun audio viene caricato.
+Suona il tuo strumento vero e MIDI Portal ti ascolta tramite il microfono. Controlla le tue note e il tuo tempo. Al violino mostra anche quanto ogni nota è vicina all’intonazione giusta. Per la chitarra, gli accordi sono segnati come giusti o sbagliati, con un indizio su ciò che ha sentito. Tutto ciò che il microfono rileva viene analizzato sul tuo PC e scartato. Nulla viene registrato e nessun audio viene caricato.
 
 **Pianoforte, chitarra e violino**
 - Pianoforte: usa una tastiera MIDI USB o la tastiera sullo schermo. Con un pianoforte acustico, la modalità microfono valuta melodie a una voce. Le tastiere MIDI Bluetooth arriveranno più avanti su Windows.
@@ -39,7 +39,7 @@ Sfide quotidiane, quiz, serie e punti esperienza ti tengono in carreggiata. Un s
 L’accordatore e le prime lezioni di ogni strumento sono gratuiti. Alcune lezioni successive e strumenti extra fanno parte di un potenziamento facoltativo. Se usi già l’app, tutto ciò che hai oggi resta tuo.
 
 **Privacy**
-Music Portal chiede l’accesso al microfono solo quando apri una lezione, l’accordatore o la verifica del pianoforte, e spiega prima il motivo. Se rifiuti, tutto ciò che usa una tastiera MIDI o gli strumenti sullo schermo continua a funzionare.
+MIDI Portal chiede l’accesso al microfono solo quando apri una lezione, l’accordatore o la verifica del pianoforte, e spiega prima il motivo. Se rifiuti, tutto ciò che usa una tastiera MIDI o gli strumenti sullo schermo continua a funzionare.
 
 Domande o idee? Usa «Invia feedback» nell’app.
 

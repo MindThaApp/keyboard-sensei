@@ -1,15 +1,15 @@
-# Privacy policy text for Music Portal
+# Privacy policy text for MIDI Portal
 
-This is the full policy text for the Music Portal release, ready to move into
+This is the full policy text for the MIDI Portal release, ready to move into
 `apps/web/src/components/legal/PrivacyPage.tsx` (which is app code, so it is
 not edited here). It starts from the current Midivory policy and changes only
-what Music Portal changes: the name, the new instruments, and the microphone.
+what MIDI Portal changes: the name, the new instruments, and the microphone.
 Set the "Last updated" date to the release date. Contact email for the policy
 and the store listings: mindthaapp@gmail.com.
 
 Changes from the current policy, so a reviewer can find them quickly:
 
-- Name: Midivory becomes Music Portal ("formerly Midivory", kept for at least
+- Name: Midivory becomes MIDI Portal ("formerly Midivory", kept for at least
   two releases).
 - New section "Microphone".
 - "We never use your microphone" is removed from "Things you add".
@@ -23,7 +23,7 @@ Changes from the current policy, so a reviewer can find them quickly:
 
 Last updated [release date]
 
-Music Portal (formerly Midivory) is an app for learning piano, guitar and
+MIDI Portal (formerly Midivory) is an app for learning piano, guitar and
 violin. This page explains, in plain English, what we store about you, why, who
 else sees any of it, and how to delete it. We don't sell your data, show ads,
 or use analytics or tracking tools. The only diagnostic tool is the anonymous
@@ -34,7 +34,7 @@ crash reporting described below, which you can turn off.
 Some features use your device's microphone: lessons that listen to you play,
 the tuner and Piano check.
 
-- **Everything is processed on your device.** Music Portal analyses the sound
+- **Everything is processed on your device.** MIDI Portal analyses the sound
   in memory to work out which notes you played, how in tune they were and
   when. It then discards the sound.
 - **Nothing is recorded, saved or uploaded.** No audio ever leaves your device.
@@ -162,7 +162,7 @@ kept for 90 days.
 - **Importing from a link or the piano archive:** our server downloads the
   file for you, so the other site (or Hugging Face, which hosts the archive)
   sees our server's request, not yours.
-- **App stores.** If you get Music Portal from Google Play or the Microsoft
+- **App stores.** If you get MIDI Portal from Google Play or the Microsoft
   Store, the store tells us nothing about you beyond what it needs to deliver
   the app, and its own privacy policy covers what it collects.
 
@@ -187,7 +187,7 @@ as soon as it has been analysed.
 
 ## Children
 
-Music Portal isn't directed at children under 13. If a younger child wants to
+MIDI Portal isn't directed at children under 13. If a younger child wants to
 learn, a parent or guardian should create and manage the account. If you think
 a child under 13 has given us personal data, email us and we'll delete it.
 

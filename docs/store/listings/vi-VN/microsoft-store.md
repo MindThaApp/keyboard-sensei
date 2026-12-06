@@ -7,7 +7,7 @@ for the person filling in Partner Center; the text under each label is the store
 
 ## Product name
 
-Music Portal
+MIDI Portal
 
 ## Short description
 
@@ -15,10 +15,10 @@ Học piano, guitar và violin với các bài học biết lắng nghe bạn, k
 
 ## Description
 
-Music Portal giúp bạn học piano, guitar và violin qua những bài học ngắn, thân thiện, biết lắng nghe bạn chơi. Trước đây ứng dụng tên là Midivory; tài khoản và tiến độ của bạn được giữ nguyên.
+MIDI Portal giúp bạn học piano, guitar và violin qua những bài học ngắn, thân thiện, biết lắng nghe bạn chơi. Trước đây ứng dụng tên là Midivory; tài khoản và tiến độ của bạn được giữ nguyên.
 
 **Bài học biết lắng nghe**
-Hãy chơi nhạc cụ thật của bạn và Music Portal sẽ lắng nghe qua micrô. Ứng dụng kiểm tra nốt và nhịp của bạn. Với violin, nó còn cho biết mỗi nốt gần đúng cao độ đến đâu. Với guitar, hợp âm được đánh dấu đúng hoặc sai, kèm gợi ý về điều nó nghe được. Mọi âm thanh micrô thu được đều được phân tích trên máy tính của bạn rồi bị loại bỏ. Không có gì được ghi âm và không có âm thanh nào được tải lên.
+Hãy chơi nhạc cụ thật của bạn và MIDI Portal sẽ lắng nghe qua micrô. Ứng dụng kiểm tra nốt và nhịp của bạn. Với violin, nó còn cho biết mỗi nốt gần đúng cao độ đến đâu. Với guitar, hợp âm được đánh dấu đúng hoặc sai, kèm gợi ý về điều nó nghe được. Mọi âm thanh micrô thu được đều được phân tích trên máy tính của bạn rồi bị loại bỏ. Không có gì được ghi âm và không có âm thanh nào được tải lên.
 
 **Piano, guitar và violin**
 - Piano: dùng bàn phím MIDI USB hoặc bàn phím trên màn hình. Với piano cơ, chế độ micrô chấm điểm giai điệu một bè. Bàn phím MIDI Bluetooth sẽ có sau trên Windows.
@@ -39,7 +39,7 @@ Thử thách hằng ngày, câu đố, chuỗi ngày và điểm kinh nghiệm g
 Máy chỉnh âm và các bài học đầu tiên của mỗi nhạc cụ là miễn phí. Một số bài học sau và công cụ bổ sung thuộc gói nâng cấp tùy chọn. Nếu bạn đã dùng ứng dụng, mọi thứ bạn có hôm nay vẫn là của bạn.
 
 **Quyền riêng tư**
-Music Portal chỉ xin quyền dùng micrô khi bạn mở một bài học, máy chỉnh âm hoặc Kiểm tra piano, và giải thích lý do trước. Nếu bạn từ chối, mọi thứ dùng bàn phím MIDI hoặc nhạc cụ trên màn hình vẫn hoạt động.
+MIDI Portal chỉ xin quyền dùng micrô khi bạn mở một bài học, máy chỉnh âm hoặc Kiểm tra piano, và giải thích lý do trước. Nếu bạn từ chối, mọi thứ dùng bàn phím MIDI hoặc nhạc cụ trên màn hình vẫn hoạt động.
 
 Có câu hỏi hoặc ý tưởng? Hãy dùng «Gửi phản hồi» trong ứng dụng.
 

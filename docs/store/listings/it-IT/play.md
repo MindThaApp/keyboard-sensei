@@ -7,7 +7,7 @@ person filling in the Console; the text under each label is the store text.
 
 ## App name (30 characters or fewer)
 
-Music Portal: Piano e Chitarra
+MIDI Portal: Piano e Chitarra
 
 (30 characters.)
 
@@ -19,10 +19,10 @@ Lezioni di piano, chitarra e violino che ti ascoltano, più accordatore gratis.
 
 ## Full description (4,000 characters or fewer)
 
-Music Portal ti aiuta a imparare pianoforte, chitarra e violino con lezioni brevi e amichevoli che ti ascoltano mentre suoni. Prima si chiamava Midivory; il tuo account e i tuoi progressi restano.
+MIDI Portal ti aiuta a imparare pianoforte, chitarra e violino con lezioni brevi e amichevoli che ti ascoltano mentre suoni. Prima si chiamava Midivory; il tuo account e i tuoi progressi restano.
 
 **Lezioni che ascoltano**
-Suona il tuo strumento vero e Music Portal ti ascolta tramite il microfono. Controlla le tue note e il tuo tempo. Al violino mostra anche quanto ogni nota è vicina all’intonazione giusta. Per la chitarra, gli accordi sono segnati come giusti o sbagliati, con un indizio su ciò che ha sentito. Tutto ciò che il microfono rileva viene analizzato sul tuo telefono e scartato. Nulla viene registrato e nessun audio viene caricato.
+Suona il tuo strumento vero e MIDI Portal ti ascolta tramite il microfono. Controlla le tue note e il tuo tempo. Al violino mostra anche quanto ogni nota è vicina all’intonazione giusta. Per la chitarra, gli accordi sono segnati come giusti o sbagliati, con un indizio su ciò che ha sentito. Tutto ciò che il microfono rileva viene analizzato sul tuo telefono e scartato. Nulla viene registrato e nessun audio viene caricato.
 
 **Pianoforte, chitarra e violino**
 - Pianoforte: usa una tastiera MIDI USB o Bluetooth, la tastiera sullo schermo oppure il tuo pianoforte acustico con il microfono (melodie a una voce).
@@ -43,13 +43,13 @@ Sfide quotidiane, quiz, serie e punti esperienza ti tengono in carreggiata. Un s
 L’accordatore e le prime lezioni di ogni strumento sono gratuiti. Alcune lezioni successive e strumenti extra fanno parte di un potenziamento facoltativo. Se usi già l’app, tutto ciò che hai oggi resta tuo.
 
 **Privacy**
-Music Portal chiede l’accesso al microfono solo quando apri una lezione, l’accordatore o la verifica del pianoforte, e spiega prima il motivo. Se rifiuti, tutto ciò che usa una tastiera MIDI o gli strumenti sullo schermo continua a funzionare.
+MIDI Portal chiede l’accesso al microfono solo quando apri una lezione, l’accordatore o la verifica del pianoforte, e spiega prima il motivo. Se rifiuti, tutto ciò che usa una tastiera MIDI o gli strumenti sullo schermo continua a funzionare.
 
 Domande o idee? Usa «Invia feedback» nell’app.
 
 ## What's new (500 characters or fewer)
 
-Midivory ora è Music Portal. Novità: lezioni di chitarra e violino, lezioni che ascoltano tramite il microfono (il suono resta sul tuo telefono), accordatore cromatico gratuito e verifica del pianoforte per pianoforti acustici. Il tuo account e i tuoi progressi restano. In arrivo: altre lezioni di chitarra e violino e un assistente guidato all’accordatura del pianoforte.
+Midivory ora è MIDI Portal. Novità: lezioni di chitarra e violino, lezioni che ascoltano tramite il microfono (il suono resta sul tuo telefono), accordatore cromatico gratuito e verifica del pianoforte per pianoforti acustici. Il tuo account e i tuoi progressi restano. In arrivo: altre lezioni di chitarra e violino e un assistente guidato all’accordatura del pianoforte.
 
 ## Keywords
 

@@ -7,7 +7,7 @@ for the person filling in Partner Center; the text under each label is the store
 
 ## Product name
 
-Music Portal
+MIDI Portal
 
 ## Short description
 
@@ -15,10 +15,10 @@ Lär dig piano, gitarr och violin med lektioner som lyssnar på dig, plus en gra
 
 ## Description
 
-Music Portal hjälper dig att lära dig piano, gitarr och violin med korta, vänliga lektioner som lyssnar på ditt spel. Appen hette tidigare Midivory; ditt konto och dina framsteg följer med.
+MIDI Portal hjälper dig att lära dig piano, gitarr och violin med korta, vänliga lektioner som lyssnar på ditt spel. Appen hette tidigare Midivory; ditt konto och dina framsteg följer med.
 
 **Lektioner som lyssnar**
-Spela på ditt riktiga instrument så lyssnar Music Portal via mikrofonen. Den kontrollerar dina toner och ditt tempo. På violin visar den också hur nära rätt tonhöjd varje ton är. För gitarr markeras ackord som rätt eller fel, med en ledtråd om vad den hörde. Allt mikrofonen fångar upp analyseras på din dator och kastas. Inget spelas in och inget ljud laddas upp.
+Spela på ditt riktiga instrument så lyssnar MIDI Portal via mikrofonen. Den kontrollerar dina toner och ditt tempo. På violin visar den också hur nära rätt tonhöjd varje ton är. För gitarr markeras ackord som rätt eller fel, med en ledtråd om vad den hörde. Allt mikrofonen fångar upp analyseras på din dator och kastas. Inget spelas in och inget ljud laddas upp.
 
 **Piano, gitarr och violin**
 - Piano: använd ett MIDI-tangentbord via USB eller tangentbordet på skärmen. Med ett akustiskt piano bedömer mikrofonläget enstämmiga melodier. MIDI-tangentbord via Bluetooth kommer senare på Windows.
@@ -39,7 +39,7 @@ Dagliga utmaningar, frågesporter, sviter och erfarenhetspoäng håller dig igå
 Stämapparaten och de första lektionerna för varje instrument är gratis. Vissa senare lektioner och extra verktyg ingår i en valfri uppgradering. Om du redan använder appen är allt du har idag fortfarande ditt.
 
 **Integritet**
-Music Portal ber om mikrofonåtkomst först när du öppnar en lektion, stämapparaten eller pianokontrollen, och förklarar varför först. Om du säger nej fungerar allt som använder ett MIDI-tangentbord eller instrumenten på skärmen ändå.
+MIDI Portal ber om mikrofonåtkomst först när du öppnar en lektion, stämapparaten eller pianokontrollen, och förklarar varför först. Om du säger nej fungerar allt som använder ett MIDI-tangentbord eller instrumenten på skärmen ändå.
 
 Frågor eller idéer? Använd ”Skicka feedback” i appen.
 

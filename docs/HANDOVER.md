@@ -1,9 +1,12 @@
-# Music Portal handover, 2026-11-27
+# MIDI Portal handover, 2026-11-27
 
 ## What the app is
-Music Portal (Play: "Music Portal: Piano & Guitar"; applicationId com.midivory.app, unchanged), formerly Midivory, Keyboard Sensei and OctaviApp. Plan: docs/specs/MUSIC-PORTAL.md. GitHub repo MindThaApp/keyboard-sensei.
-Stack: pnpm monorepo. apps/web (React, Vite, TypeScript), apps/api (Express 5, Prisma, Postgres), apps/mobile (Capacitor 8), packages/playalong-core.
+MIDI Portal (Play: "MIDI Portal: Piano Lessons"), a piano-focused learning app, formerly Midivory (and before that Keyboard Sensei and OctaviApp). The name "Music Portal" was dropped on 2026-12-06 because another app uses it. Guitar and violin content and code were moved into shared workspace packages for a separate strings app (apps/strings); see docs/specs/SHARED-PACKAGES.md. Plan history: docs/specs/MUSIC-PORTAL.md (superseded).
+Internal identifiers are unchanged on purpose and still carry older names: applicationId and Kotlin package com.midivory.app, the @keyboard-sensei/* packages, the keyboard_sensei database, mp-* storage keys, and the MusicPortal* names of the Windows project, solution and MSIX package identity. Renaming them would orphan stored data and installed apps; do it as a separate, planned step.
+GitHub repo MindThaApp/keyboard-sensei.
+Stack: pnpm monorepo. apps/web (React, Vite, TypeScript), apps/api (Express 5, Prisma, Postgres), apps/mobile (Capacitor 8), apps/windows (MSIX shell), packages/* (playalong-core, audio-analysis, course-content, instrument-ui, ...).
 Layout: a keyboard-app folder holding OctaviApp (main checkout), worktrees and handover. Node 22 via nvm: run node/pnpm through `bash -ic`.
+The API serves only the piano course unless COURSE_PACKS (for example "piano,guitar,violin") says otherwise.
 
 ## Current state (checked 2026-11-27; no commits since 2026-10-26)
 - Local master = 2e33994. Home server (address in the owner's local handover notes) runs 2e33994 per MERGE-LOG (deployed 2026-10-26, not re-verified).

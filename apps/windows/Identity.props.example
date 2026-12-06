@@ -6,6 +6,6 @@
   <PropertyGroup>
     <MusicPortalIdentityName>MusicPortal.LocalTest</MusicPortalIdentityName>
     <MusicPortalPublisher>CN=MusicPortalLocalTest</MusicPortalPublisher>
-    <MusicPortalPublisherDisplayName>Music Portal (local test)</MusicPortalPublisherDisplayName>
+    <MusicPortalPublisherDisplayName>MIDI Portal (local test)</MusicPortalPublisherDisplayName>
   </PropertyGroup>
 </Project>

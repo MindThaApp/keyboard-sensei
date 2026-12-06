@@ -4,7 +4,7 @@ import type { MicInput } from "../../audio/mic/useMicInput";
 import { micSettingsHelp, openMicAppSettings } from "../../audio/mic/micPermission";
 
 /** The sentence every mic screen shows before asking (docs/specs/MUSIC-PORTAL.md 4.7). */
-export const MIC_EXPLANATION = "Music Portal listens to grade your playing. Sound is analysed on this device and never recorded or uploaded.";
+export const MIC_EXPLANATION = "MIDI Portal listens to grade your playing. Sound is analysed on this device and never recorded or uploaded.";
 
 const LISTEN_TEXT = {
   get listening() { return t("mic.input.listening"); },

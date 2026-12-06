@@ -47,7 +47,7 @@ export function BrandMark({ size = 32, className }: { size?: number; className?:
   );
 }
 
-/** The symbol and the name. The name is always spelled "Music Portal"; "Portal" is set in a lighter weight. */
+/** The symbol and the name. The name is always spelled "MIDI Portal"; "Portal" is set in a lighter weight. */
 export default function Wordmark({ size = "md", className = "" }: { size?: "md" | "lg"; className?: string }) {
   const large = size === "lg";
   return (
@@ -57,7 +57,7 @@ export default function Wordmark({ size = "md", className = "" }: { size?: "md" 
         className={`font-display font-extrabold tracking-tighter whitespace-nowrap ${large ? "text-3xl" : "text-lg"}`}
         style={{ fontWeight: 800, letterSpacing: "-0.04em" }}
       >
-        Music <span style={{ fontWeight: 500 }}>Portal</span>
+        MIDI <span style={{ fontWeight: 500 }}>Portal</span>
       </span>
     </span>
   );

@@ -63,7 +63,7 @@ function useFrames(session: MicSession | null, listener: (frame: MicFrame) => vo
 
 export default function MicSetup({ onClose }: { onClose?: () => void }) {
   const [deviceId, setDeviceId] = useState<string | undefined>(undefined);
-  const mic = useMicSession("guitar", deviceId);
+  const mic = useMicSession("piano", deviceId);
   const session = mic.state.status === "listening" ? mic.state.session : null;
   const [step, setStep] = useState<Step>("device");
   const [draft, setDraft] = useState<MicCalibration | null>(null);

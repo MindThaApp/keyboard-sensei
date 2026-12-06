@@ -31,9 +31,17 @@ function write(key: string, value: string | null): void {
   }
 }
 
+/**
+ * MIDI Portal teaches piano only. Guitar and violin live in the strings app, so whatever an older
+ * install or an account stored for them is read as piano here (nothing stored is deleted or rewritten).
+ */
+const PIANO_ONLY = true;
+const supported = (list: PlayedInstrument[]): PlayedInstrument[] => (PIANO_ONLY ? list.filter((instrument) => instrument === "piano") : list);
+const supportedActive = (instrument: PlayedInstrument): PlayedInstrument => (PIANO_ONLY ? "piano" : instrument);
+
 function loadPlayed(): PlayedInstrument[] {
   try {
-    return normalizePlayed(JSON.parse(read(PLAYED_INSTRUMENTS_KEY) ?? "[]"));
+    return supported(normalizePlayed(JSON.parse(read(PLAYED_INSTRUMENTS_KEY) ?? "[]")));
   } catch {
     return [];
   }
@@ -61,16 +69,17 @@ const InstrumentContext = createContext<InstrumentContextValue | null>(null);
 
 export function InstrumentProvider({ children }: { children: ReactNode }) {
   const [played, setPlayed] = useState<PlayedInstrument[]>(loadPlayed);
-  const [active, setActive] = useState<PlayedInstrument>(() => parseActive(read(ACTIVE_INSTRUMENT_KEY)));
+  const [active, setActive] = useState<PlayedInstrument>(() => supportedActive(parseActive(read(ACTIVE_INSTRUMENT_KEY))));
   const [pendingSync, setPendingSync] = useState(() => read(INSTRUMENT_PENDING_KEY) === "1");
-  const [promptDone, setPromptDone] = useState(() => read(INSTRUMENT_PROMPT_DONE_KEY) === "1");
+  const [promptDone, setPromptDone] = useState(() => PIANO_ONLY || read(INSTRUMENT_PROMPT_DONE_KEY) === "1");
 
   const apply = useCallback((nextPlayed: PlayedInstrument[], nextActive: PlayedInstrument) => {
-    const list = normalizePlayed([...nextPlayed, nextActive]);
+    const list = supported(normalizePlayed([...nextPlayed, nextActive]));
+    const activeNow = supportedActive(nextActive);
     setPlayed(list);
-    setActive(nextActive);
+    setActive(activeNow);
     write(PLAYED_INSTRUMENTS_KEY, JSON.stringify(list));
-    write(ACTIVE_INSTRUMENT_KEY, nextActive);
+    write(ACTIVE_INSTRUMENT_KEY, activeNow);
     write(INSTRUMENT_PROMPT_DONE_KEY, "1");
     setPromptDone(true);
   }, []);
@@ -111,5 +120,5 @@ export function useInstrument(): InstrumentContextValue {
 /** The active instrument without requiring the provider (stored value, else piano). */
 export function useActiveInstrument(): PlayedInstrument {
   const value = useContext(InstrumentContext);
-  return value?.active ?? parseActive(read(ACTIVE_INSTRUMENT_KEY));
+  return value?.active ?? supportedActive(parseActive(read(ACTIVE_INSTRUMENT_KEY)));
 }

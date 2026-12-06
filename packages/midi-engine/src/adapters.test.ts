@@ -3,7 +3,7 @@ import { MidiEventHub, MockMidiAdapter, dispatchMidiMessage } from "./adapters.j
 
 describe("MockMidiAdapter", () => {
   it("lists one virtual keyboard under the app's name", () => {
-    expect(new MockMidiAdapter(() => 0).listDevices()).toEqual([{ id: "mock", name: "Virtual Keyboard", manufacturer: "Music Portal" }]);
+    expect(new MockMidiAdapter(() => 0).listDevices()).toEqual([{ id: "mock", name: "Virtual Keyboard", manufacturer: "MIDI Portal" }]);
   });
 
   it("delivers every event to every subscriber, and stops after unsubscribe", () => {

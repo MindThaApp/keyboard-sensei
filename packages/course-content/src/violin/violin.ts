@@ -27,13 +27,13 @@ const staff = (title: string, exercise: MidiExercise, options?: Parameters<typeo
   type: "notation" as const,
   title,
   vexflowData: violinNotation(exercise, options),
-  contentRights: { workTitle: title, composer: "Music Portal", status: "original" as const, copyrightHolder: null, licenseReference: null },
+  contentRights: { workTitle: title, composer: "MIDI Portal", status: "original" as const, copyrightHolder: null, licenseReference: null },
 });
 const board = (title: string, data: Record<string, unknown>) => ({
   type: "notation" as const,
   title,
   vexflowData: data,
-  contentRights: { workTitle: title, composer: "Music Portal", status: "original" as const, copyrightHolder: null, licenseReference: null },
+  contentRights: { workTitle: title, composer: "MIDI Portal", status: "original" as const, copyrightHolder: null, licenseReference: null },
 });
 
 // ───────────────────────── Tier 0: first steps ─────────────────────────

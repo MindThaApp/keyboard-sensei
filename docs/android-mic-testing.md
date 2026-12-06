@@ -51,7 +51,7 @@ Copy the table into the test log and fill it in.
 
 | Step | Expected | Result |
 |---|---|---|
-| Fresh install, open a lesson exercise, choose **Microphone** | Explanation card shows ("Music Portal listens to grade your playing..."); no system prompt yet | |
+| Fresh install, open a lesson exercise, choose **Microphone** | Explanation card shows ("MIDI Portal listens to grade your playing..."); no system prompt yet | |
 | Tap **Not now** | Card closes, input back on Keyboard, MIDI still works | |
 | Choose Microphone again, tap **Turn on microphone** | Android's permission prompt appears | |
 | Choose **Allow** (while using the app) | Pill shows "Listening - mic"; Start becomes enabled | |

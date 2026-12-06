@@ -1,7 +1,9 @@
-# Music Portal
+# MIDI Portal
 
-Piano, guitar and violin lessons, with a tuner. Formerly **Midivory** (piano, MIDI-first);
-see `docs/specs/MUSIC-PORTAL.md` for the plan.
+Piano lessons and play-along songs with your MIDI keyboard, microphone grading for acoustic
+pianos and a Piano check. Formerly **Midivory**. Guitar and violin content is not part of this
+app: it lives in shared packages (`docs/specs/SHARED-PACKAGES.md`) used by the separate strings
+app. The earlier multi-instrument plan is `docs/specs/MUSIC-PORTAL.md` (superseded).
 
 The product name changed; the technical identifiers did not. The Android id
 `com.midivory.app`, the `@keyboard-sensei/*` packages, the `keyboard_sensei` database,

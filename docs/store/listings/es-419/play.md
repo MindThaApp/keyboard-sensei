@@ -7,7 +7,7 @@ person filling in the Console; the text under each label is the store text.
 
 ## App name (30 characters or fewer)
 
-Music Portal: Piano y Guitarra
+MIDI Portal: Piano y Guitarra
 
 (30 characters.)
 
@@ -19,10 +19,10 @@ Lecciones de piano, guitarra y violín que te escuchan, y afinador gratis.
 
 ## Full description (4,000 characters or fewer)
 
-Music Portal te ayuda a aprender piano, guitarra y violín con lecciones breves y amigables que te escuchan tocar. Antes se llamaba Midivory; tu cuenta y tu progreso se conservan.
+MIDI Portal te ayuda a aprender piano, guitarra y violín con lecciones breves y amigables que te escuchan tocar. Antes se llamaba Midivory; tu cuenta y tu progreso se conservan.
 
 **Lecciones que escuchan**
-Toca tu instrumento real y Music Portal te escucha con el micrófono. Verifica tus notas y tu ritmo. En el violín también muestra lo cerca que está cada nota de la afinación correcta. En la guitarra, los acordes se marcan como correctos o incorrectos, con una pista de lo que ha oído. Todo lo que capta el micrófono se analiza en tu celular y se descarta. No se graba nada ni se sube ningún audio.
+Toca tu instrumento real y MIDI Portal te escucha con el micrófono. Verifica tus notas y tu ritmo. En el violín también muestra lo cerca que está cada nota de la afinación correcta. En la guitarra, los acordes se marcan como correctos o incorrectos, con una pista de lo que ha oído. Todo lo que capta el micrófono se analiza en tu celular y se descarta. No se graba nada ni se sube ningún audio.
 
 **Piano, guitarra y violín**
 - Piano: usa un teclado MIDI USB o Bluetooth, el teclado en pantalla o tu piano acústico con el micrófono (melodías de una sola línea).
@@ -43,13 +43,13 @@ Desafíos diarios, cuestionarios, rachas y puntos de experiencia te mantienen en
 El afinador y las primeras lecciones de cada instrumento son gratuitos. Algunas lecciones posteriores y herramientas adicionales forman parte de una mejora opcional. Si ya usas la app, todo lo que tienes hoy sigue siendo tuyo.
 
 **Privacidad**
-Music Portal solo pide acceso al micrófono cuando abres una lección, el afinador o la verificación del piano, y antes explica por qué. Si dices que no, todo lo que usa un teclado MIDI o los instrumentos en pantalla sigue funcionando.
+MIDI Portal solo pide acceso al micrófono cuando abres una lección, el afinador o la verificación del piano, y antes explica por qué. Si dices que no, todo lo que usa un teclado MIDI o los instrumentos en pantalla sigue funcionando.
 
 ¿Preguntas o ideas? Usa «Enviar comentarios» en la app.
 
 ## What's new (500 characters or fewer)
 
-Midivory ahora es Music Portal. Novedades: lecciones de guitarra y violín, lecciones que escuchan con el micrófono (el sonido se queda en tu celular), afinador cromático gratuito y verificación del piano para pianos acústicos. Tu cuenta y tu progreso se conservan. Próximamente: más lecciones de guitarra y violín y una ayuda guiada para afinar el piano.
+Midivory ahora es MIDI Portal. Novedades: lecciones de guitarra y violín, lecciones que escuchan con el micrófono (el sonido se queda en tu celular), afinador cromático gratuito y verificación del piano para pianos acústicos. Tu cuenta y tu progreso se conservan. Próximamente: más lecciones de guitarra y violín y una ayuda guiada para afinar el piano.
 
 ## Keywords
 

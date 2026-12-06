@@ -8,9 +8,9 @@
         <controls:WebView2 x:Name="WebView" />
         <StackPanel x:Name="RuntimeMissingPanel" Visibility="Collapsed" Spacing="12" Padding="32"
                     HorizontalAlignment="Center" VerticalAlignment="Center" MaxWidth="520">
-            <TextBlock Text="Music Portal needs the Microsoft Edge WebView2 Runtime" Style="{StaticResource SubtitleTextBlockStyle}" TextWrapping="Wrap" />
+            <TextBlock Text="MIDI Portal needs the Microsoft Edge WebView2 Runtime" Style="{StaticResource SubtitleTextBlockStyle}" TextWrapping="Wrap" />
             <TextBlock TextWrapping="Wrap"
-                       Text="It is part of Windows 11 and most Windows 10 PCs, but it is missing on this one. Install it, then open Music Portal again." />
+                       Text="It is part of Windows 11 and most Windows 10 PCs, but it is missing on this one. Install it, then open MIDI Portal again." />
             <HyperlinkButton Content="Download the WebView2 Runtime" NavigateUri="https://go.microsoft.com/fwlink/p/?LinkId=2124703" />
         </StackPanel>
     </Grid>

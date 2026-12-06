@@ -5,7 +5,7 @@ The Android app wraps the `apps/web` production build in a Capacitor 8 shell
 side adds hardware MIDI, keep-awake, the back button and the Play packaging.
 
 - appId `com.midivory.app` (kept from the Midivory days: the Play listing and every
-  install are bound to it, so it never changes), name "Music Portal"
+  install are bound to it, so it never changes), name "MIDI Portal"
 - minSdk 24 (Android 7), targetSdk/compileSdk 36 (Android 16)
 - The page is served from `https://localhost` inside the app
 
@@ -208,7 +208,7 @@ keytool -genkeypair -v \
   -keystore keyboard-sensei-upload.jks \
   -alias upload \
   -keyalg RSA -keysize 4096 -validity 10000 \
-  -dname "CN=Music Portal, O=Music Portal"
+  -dname "CN=MIDI Portal, O=MIDI Portal"
 ```
 
 `keytool` asks for the keystore password (and uses the same one for the key by
@@ -270,8 +270,8 @@ fingerprint production users present; register it too.
 
 1. Create a Google Play developer account (one-time fee; identity
    verification can take a few days).
-2. **Create app**: name "Music Portal: Piano & Guitar" (store title, 28 of the
-   30 allowed characters; the installed app is just "Music Portal"), short
+2. **Create app**: name "MIDI Portal: Piano Lessons" (store title, 28 of the
+   30 allowed characters; the installed app is just "MIDI Portal"), short
    description from `docs/store-listings.md`, app (not game), free, accept the
    declarations. The existing listing (created under the app's former
    name) is renamed in place: same package, ratings and reviews.

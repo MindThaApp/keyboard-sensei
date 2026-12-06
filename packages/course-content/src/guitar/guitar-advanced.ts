@@ -7,7 +7,7 @@ import { chainLessons, quiz, rewards } from "../authoring/helpers.js";
 import { guitarNotationSection, type GuitarNotation, type GuitarNotationNote } from "./guitar-helpers.js";
 
 /**
- * Guitar tiers 3 and 4 (Music Portal M12). See docs/specs/MUSIC-PORTAL.md, section 3.1.
+ * Guitar tiers 3 and 4 (MIDI Portal M12). See docs/specs/MUSIC-PORTAL.md, section 3.1.
  *
  * Tier 3 (Elementary):          melody in first position, fingerstyle.
  * Tier 4 (Upper elementary):    pentatonic and blues leads, reading in position, barre and power chords, 12-bar blues.
