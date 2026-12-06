@@ -9,6 +9,7 @@
     "preview": "vite preview",
     "course": "tsx scripts/export-course.ts",
     "locales": "tsx scripts/check-locales.ts",
+    "locales:split": "tsx scripts/split-locales.ts",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "vitest run --passWithNoTests"
   },
