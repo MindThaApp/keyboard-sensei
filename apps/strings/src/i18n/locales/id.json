@@ -51,5 +51,6 @@
   "learn.exercisesTab": "Latihan",
   "nav.main": "Utama",
   "settings.language": "Bahasa",
-  "settings.languageAuto": "Otomatis (bahasa perangkat)"
+  "settings.languageAuto": "Otomatis (bahasa perangkat)",
+  "offline.banner": "Luring · latihan disimpan di perangkat ini"
 }

@@ -59,5 +59,6 @@
   "rec.delete": "Delete",
   "rec.deleteAll": "Delete all recordings",
   "rec.confirmAll": "Delete all recordings on this device?",
-  "settings.reducedMotion": "Reduce motion"
+  "settings.reducedMotion": "Reduce motion",
+  "offline.banner": "Offline · practice saved on this device"
 }

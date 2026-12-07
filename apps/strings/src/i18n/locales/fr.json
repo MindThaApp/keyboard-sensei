@@ -51,5 +51,6 @@
   "learn.exercisesTab": "Exercices",
   "nav.main": "Principal",
   "settings.language": "Langue",
-  "settings.languageAuto": "Automatique (langue de l'appareil)"
+  "settings.languageAuto": "Automatique (langue de l'appareil)",
+  "offline.banner": "Hors ligne · pratique enregistrée sur cet appareil"
 }

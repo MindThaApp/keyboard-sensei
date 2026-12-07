@@ -51,5 +51,6 @@
   "learn.exercisesTab": "అభ్యాసాలు",
   "nav.main": "ప్రధాన",
   "settings.language": "భాష",
-  "settings.languageAuto": "ఆటోమేటిక్ (పరికర భాష)"
+  "settings.languageAuto": "ఆటోమేటిక్ (పరికర భాష)",
+  "offline.banner": "ఆఫ్‌లైన్ · అభ్యాసం ఈ పరికరంలో సేవ్ చేయబడుతుంది"
 }

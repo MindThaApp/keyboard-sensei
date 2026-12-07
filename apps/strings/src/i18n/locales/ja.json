@@ -51,5 +51,6 @@
   "learn.exercisesTab": "練習",
   "nav.main": "メイン",
   "settings.language": "言語",
-  "settings.languageAuto": "自動（端末の言語）"
+  "settings.languageAuto": "自動（端末の言語）",
+  "offline.banner": "オフライン · 練習はこの端末に保存されます"
 }

@@ -51,5 +51,6 @@
   "learn.exercisesTab": "অনুশীলন",
   "nav.main": "মূল",
   "settings.language": "ভাষা",
-  "settings.languageAuto": "স্বয়ংক্রিয় (ডিভাইসের ভাষা)"
+  "settings.languageAuto": "স্বয়ংক্রিয় (ডিভাইসের ভাষা)",
+  "offline.banner": "অফলাইন · অনুশীলন এই ডিভাইসে সংরক্ষিত আছে"
 }

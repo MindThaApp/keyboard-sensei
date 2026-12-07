@@ -51,5 +51,6 @@
   "learn.exercisesTab": "مشقیں",
   "nav.main": "مرکزی",
   "settings.language": "زبان",
-  "settings.languageAuto": "خودکار (ڈیوائس کی زبان)"
+  "settings.languageAuto": "خودکار (ڈیوائس کی زبان)",
+  "offline.banner": "آف لائن · مشق اس آلے پر محفوظ ہے"
 }

@@ -51,5 +51,6 @@
   "learn.exercisesTab": "연습",
   "nav.main": "메인",
   "settings.language": "언어",
-  "settings.languageAuto": "자동 (기기 언어)"
+  "settings.languageAuto": "자동 (기기 언어)",
+  "offline.banner": "오프라인 · 연습 내용이 이 기기에 저장됩니다"
 }

@@ -51,5 +51,6 @@
   "learn.exercisesTab": "Egzersizler",
   "nav.main": "Ana menü",
   "settings.language": "Dil",
-  "settings.languageAuto": "Otomatik (cihaz dili)"
+  "settings.languageAuto": "Otomatik (cihaz dili)",
+  "offline.banner": "Çevrimdışı · çalışma bu cihaza kaydedilir"
 }

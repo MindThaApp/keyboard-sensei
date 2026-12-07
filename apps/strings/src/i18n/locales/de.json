@@ -51,5 +51,6 @@
   "learn.exercisesTab": "Übungen",
   "nav.main": "Hauptmenü",
   "settings.language": "Sprache",
-  "settings.languageAuto": "Automatisch (Gerätesprache)"
+  "settings.languageAuto": "Automatisch (Gerätesprache)",
+  "offline.banner": "Offline · Übungen werden auf diesem Gerät gespeichert"
 }

@@ -6,6 +6,7 @@ import { APP_NAME } from "../config/app";
 import { dayKey } from "../logic/streak";
 import { loadProgress, loadSettings, saveProgress, saveSettings, withAttempt, withPractice } from "../storage/store";
 import { resolveLanguage, setLanguage, t, type MessageKey } from "../i18n";
+import { useOnlineStatus } from "../offline/network";
 
 type Tab = "tune" | "learn" | "progress";
 const TABS: Tab[] = ["tune", "learn", "progress"];
@@ -15,6 +16,7 @@ export function App() {
   const [tab, setTab] = useState<Tab>("tune");
   const [progress, setProgress] = useState(loadProgress);
   const [settings, setSettings] = useState(loadSettings);
+  const online = useOnlineStatus();
   const [, setLangVersion] = useState(0);
   useEffect(() => {
     let live = true;
@@ -35,7 +37,14 @@ export function App() {
 
   return (
     <div className="app">
-      <header className="top"><span className="brand">{APP_NAME}</span></header>
+      <header className="top">
+        <span className="brand">{APP_NAME}</span>
+        {!online && (
+          <span className="offline-pill" role="status" aria-live="polite">
+            {t("offline.banner")}
+          </span>
+        )}
+      </header>
       <main id="main" key={tab} className="page">
         {tab === "tune" && <Tuner a4={settings.a4} onA4={(a4) => setSettings((s) => ({ ...s, a4 }))} />}
         {tab === "learn" && <Learn progress={progress} a4={settings.a4} record={settings.recordPractice} onScore={onScore} onListened={onListened} />}

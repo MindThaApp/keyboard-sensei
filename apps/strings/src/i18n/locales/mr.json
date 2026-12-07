@@ -51,5 +51,6 @@
   "learn.exercisesTab": "सराव",
   "nav.main": "मुख्य",
   "settings.language": "भाषा",
-  "settings.languageAuto": "स्वयंचलित (डिव्हाइसची भाषा)"
+  "settings.languageAuto": "स्वयंचलित (डिव्हाइसची भाषा)",
+  "offline.banner": "ऑफलाइन · सराव या डिव्हाइसवर जतन केला जातो"
 }

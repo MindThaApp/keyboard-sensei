@@ -51,5 +51,6 @@
   "learn.exercisesTab": "Упражнения",
   "nav.main": "Главная",
   "settings.language": "Язык",
-  "settings.languageAuto": "Авто (язык устройства)"
+  "settings.languageAuto": "Авто (язык устройства)",
+  "offline.banner": "Нет сети · занятия сохраняются на этом устройстве"
 }

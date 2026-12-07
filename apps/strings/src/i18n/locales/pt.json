@@ -51,5 +51,6 @@
   "learn.exercisesTab": "Exercícios",
   "nav.main": "Principal",
   "settings.language": "Idioma",
-  "settings.languageAuto": "Automático (idioma do dispositivo)"
+  "settings.languageAuto": "Automático (idioma do dispositivo)",
+  "offline.banner": "Offline · prática salva neste dispositivo"
 }

@@ -51,5 +51,6 @@
   "learn.exercisesTab": "التمارين",
   "nav.main": "الرئيسية",
   "settings.language": "اللغة",
-  "settings.languageAuto": "تلقائي (لغة الجهاز)"
+  "settings.languageAuto": "تلقائي (لغة الجهاز)",
+  "offline.banner": "دون اتصال · يُحفظ التمرين على هذا الجهاز"
 }

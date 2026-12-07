@@ -51,5 +51,6 @@
   "learn.exercisesTab": "अभ्यास",
   "nav.main": "मुख्य",
   "settings.language": "भाषा",
-  "settings.languageAuto": "स्वचालित (डिवाइस की भाषा)"
+  "settings.languageAuto": "स्वचालित (डिवाइस की भाषा)",
+  "offline.banner": "ऑफ़लाइन · अभ्यास इस डिवाइस पर सहेजा गया है"
 }

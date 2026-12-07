@@ -51,5 +51,6 @@
   "learn.exercisesTab": "பயிற்சிகள்",
   "nav.main": "முதன்மை",
   "settings.language": "மொழி",
-  "settings.languageAuto": "தானியங்கி (சாதன மொழி)"
+  "settings.languageAuto": "தானியங்கி (சாதன மொழி)",
+  "offline.banner": "ஆஃப்லைன் · பயிற்சி இந்த சாதனத்தில் சேமிக்கப்படும்"
 }

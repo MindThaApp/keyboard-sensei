@@ -51,5 +51,6 @@
   "learn.exercisesTab": "Bài tập",
   "nav.main": "Chính",
   "settings.language": "Ngôn ngữ",
-  "settings.languageAuto": "Tự động (ngôn ngữ thiết bị)"
+  "settings.languageAuto": "Tự động (ngôn ngữ thiết bị)",
+  "offline.banner": "Ngoại tuyến · luyện tập được lưu trên thiết bị này"
 }
