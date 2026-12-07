@@ -52,5 +52,13 @@
   "nav.main": "الرئيسية",
   "settings.language": "اللغة",
   "settings.languageAuto": "تلقائي (لغة الجهاز)",
+  "rec.toggle": "الاحتفاظ بتسجيل لكل محاولة",
+  "rec.privacy": "يُحفظ على هذا الجهاز فقط ولا يُرفع أبداً.",
+  "rec.title": "تسجيلاتك",
+  "rec.empty": "لا توجد تسجيلات بعد.",
+  "rec.delete": "حذف",
+  "rec.deleteAll": "حذف جميع التسجيلات",
+  "rec.confirmAll": "هل تريد حذف جميع التسجيلات على هذا الجهاز؟",
+  "settings.reducedMotion": "تقليل الحركة",
   "offline.banner": "دون اتصال · يُحفظ التمرين على هذا الجهاز"
 }

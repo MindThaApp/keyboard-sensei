@@ -52,5 +52,13 @@
   "nav.main": "Ana menü",
   "settings.language": "Dil",
   "settings.languageAuto": "Otomatik (cihaz dili)",
+  "rec.toggle": "Her denemenin kaydını sakla",
+  "rec.privacy": "Yalnızca bu cihazda saklanır, asla yüklenmez.",
+  "rec.title": "Kayıtların",
+  "rec.empty": "Henüz kayıt yok.",
+  "rec.delete": "Sil",
+  "rec.deleteAll": "Tüm kayıtları sil",
+  "rec.confirmAll": "Bu cihazdaki tüm kayıtlar silinsin mi?",
+  "settings.reducedMotion": "Hareketi azalt",
   "offline.banner": "Çevrimdışı · çalışma bu cihaza kaydedilir"
 }

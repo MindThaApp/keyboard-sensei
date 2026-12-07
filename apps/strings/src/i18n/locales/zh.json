@@ -52,5 +52,13 @@
   "nav.main": "主导航",
   "settings.language": "语言",
   "settings.languageAuto": "自动（跟随设备语言）",
+  "rec.toggle": "保留每次尝试的录音",
+  "rec.privacy": "仅保存在本机，绝不会上传。",
+  "rec.title": "你的录音",
+  "rec.empty": "暂无录音。",
+  "rec.delete": "删除",
+  "rec.deleteAll": "删除所有录音",
+  "rec.confirmAll": "删除此设备上的所有录音？",
+  "settings.reducedMotion": "减少动态效果",
   "offline.banner": "离线 · 练习已保存在此设备上"
 }

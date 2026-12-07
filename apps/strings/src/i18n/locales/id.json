@@ -52,5 +52,13 @@
   "nav.main": "Utama",
   "settings.language": "Bahasa",
   "settings.languageAuto": "Otomatis (bahasa perangkat)",
+  "rec.toggle": "Simpan rekaman setiap percobaan",
+  "rec.privacy": "Hanya disimpan di perangkat ini, tidak pernah diunggah.",
+  "rec.title": "Rekaman Anda",
+  "rec.empty": "Belum ada rekaman.",
+  "rec.delete": "Hapus",
+  "rec.deleteAll": "Hapus semua rekaman",
+  "rec.confirmAll": "Hapus semua rekaman di perangkat ini?",
+  "settings.reducedMotion": "Kurangi gerakan",
   "offline.banner": "Luring · latihan disimpan di perangkat ini"
 }

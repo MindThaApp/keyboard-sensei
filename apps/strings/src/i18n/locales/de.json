@@ -52,5 +52,13 @@
   "nav.main": "Hauptmenü",
   "settings.language": "Sprache",
   "settings.languageAuto": "Automatisch (Gerätesprache)",
+  "rec.toggle": "Aufnahme jedes Versuchs speichern",
+  "rec.privacy": "Nur auf diesem Gerät gespeichert, nie hochgeladen.",
+  "rec.title": "Deine Aufnahmen",
+  "rec.empty": "Noch keine Aufnahmen.",
+  "rec.delete": "Löschen",
+  "rec.deleteAll": "Alle Aufnahmen löschen",
+  "rec.confirmAll": "Alle Aufnahmen auf diesem Gerät löschen?",
+  "settings.reducedMotion": "Bewegung reduzieren",
   "offline.banner": "Offline · Übungen werden auf diesem Gerät gespeichert"
 }

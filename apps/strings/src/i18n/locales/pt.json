@@ -52,5 +52,13 @@
   "nav.main": "Principal",
   "settings.language": "Idioma",
   "settings.languageAuto": "Automático (idioma do dispositivo)",
+  "rec.toggle": "Guardar uma gravação de cada tentativa",
+  "rec.privacy": "Salvo apenas neste dispositivo, nunca enviado.",
+  "rec.title": "Suas gravações",
+  "rec.empty": "Nenhuma gravação ainda.",
+  "rec.delete": "Excluir",
+  "rec.deleteAll": "Excluir todas as gravações",
+  "rec.confirmAll": "Excluir todas as gravações neste dispositivo?",
+  "settings.reducedMotion": "Reduzir movimento",
   "offline.banner": "Offline · prática salva neste dispositivo"
 }
