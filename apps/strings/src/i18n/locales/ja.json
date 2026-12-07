@@ -51,5 +51,13 @@
   "learn.exercisesTab": "練習",
   "nav.main": "メイン",
   "settings.language": "言語",
-  "settings.languageAuto": "自動（端末の言語）"
+  "settings.languageAuto": "自動（端末の言語）",
+  "rec.toggle": "各チャレンジの録音を保存",
+  "rec.privacy": "この端末内にのみ保存され、アップロードされません。",
+  "rec.title": "録音一覧",
+  "rec.empty": "録音はまだありません。",
+  "rec.delete": "削除",
+  "rec.deleteAll": "すべての録音を削除",
+  "rec.confirmAll": "この端末のすべての録音を削除しますか？",
+  "settings.reducedMotion": "動きを減らす"
 }

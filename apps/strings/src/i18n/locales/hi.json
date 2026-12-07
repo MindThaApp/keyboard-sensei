@@ -51,5 +51,13 @@
   "learn.exercisesTab": "अभ्यास",
   "nav.main": "मुख्य",
   "settings.language": "भाषा",
-  "settings.languageAuto": "स्वचालित (डिवाइस की भाषा)"
+  "settings.languageAuto": "स्वचालित (डिवाइस की भाषा)",
+  "rec.toggle": "हर प्रयास की रिकॉर्डिंग सहेजें",
+  "rec.privacy": "केवल इसी डिवाइस पर सहेजा जाता है, कभी अपलोड नहीं होता।",
+  "rec.title": "आपकी रिकॉर्डिंग",
+  "rec.empty": "अभी तक कोई रिकॉर्डिंग नहीं है।",
+  "rec.delete": "हटाएं",
+  "rec.deleteAll": "सभी रिकॉर्डिंग हटाएं",
+  "rec.confirmAll": "इस डिवाइस की सभी रिकॉर्डिंग हटाएं?",
+  "settings.reducedMotion": "मोशन कम करें"
 }

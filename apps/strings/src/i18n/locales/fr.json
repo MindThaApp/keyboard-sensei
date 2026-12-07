@@ -51,5 +51,13 @@
   "learn.exercisesTab": "Exercices",
   "nav.main": "Principal",
   "settings.language": "Langue",
-  "settings.languageAuto": "Automatique (langue de l'appareil)"
+  "settings.languageAuto": "Automatique (langue de l'appareil)",
+  "rec.toggle": "Conserver un enregistrement de chaque essai",
+  "rec.privacy": "Enregistré uniquement sur cet appareil, jamais envoyé.",
+  "rec.title": "Vos enregistrements",
+  "rec.empty": "Aucun enregistrement pour le moment.",
+  "rec.delete": "Supprimer",
+  "rec.deleteAll": "Supprimer tous les enregistrements",
+  "rec.confirmAll": "Supprimer tous les enregistrements sur cet appareil ?",
+  "settings.reducedMotion": "Réduire les animations"
 }

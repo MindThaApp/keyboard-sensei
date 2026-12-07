@@ -51,5 +51,13 @@
   "learn.exercisesTab": "Bài tập",
   "nav.main": "Chính",
   "settings.language": "Ngôn ngữ",
-  "settings.languageAuto": "Tự động (ngôn ngữ thiết bị)"
+  "settings.languageAuto": "Tự động (ngôn ngữ thiết bị)",
+  "rec.toggle": "Lưu bản ghi cho mỗi lần thử",
+  "rec.privacy": "Chỉ lưu trên thiết bị này, không bao giờ tải lên.",
+  "rec.title": "Bản ghi của bạn",
+  "rec.empty": "Chưa có bản ghi nào.",
+  "rec.delete": "Xóa",
+  "rec.deleteAll": "Xóa tất cả bản ghi",
+  "rec.confirmAll": "Xóa tất cả bản ghi trên thiết bị này?",
+  "settings.reducedMotion": "Giảm chuyển động"
 }

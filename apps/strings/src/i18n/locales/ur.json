@@ -51,5 +51,13 @@
   "learn.exercisesTab": "مشقیں",
   "nav.main": "مرکزی",
   "settings.language": "زبان",
-  "settings.languageAuto": "خودکار (ڈیوائس کی زبان)"
+  "settings.languageAuto": "خودکار (ڈیوائس کی زبان)",
+  "rec.toggle": "ہر کوشش کی ریکارڈنگ محفوظ کریں",
+  "rec.privacy": "صرف اسی ڈیوائس پر محفوظ ہوتی ہے، کبھی اپ لوڈ نہیں ہوتی۔",
+  "rec.title": "آپ کی ریکارڈنگز",
+  "rec.empty": "ابھی تک کوئی ریکارڈنگ نہیں۔",
+  "rec.delete": "حذف کریں",
+  "rec.deleteAll": "تمام ریکارڈنگز حذف کریں",
+  "rec.confirmAll": "کیا اس ڈیوائس کی تمام ریکارڈنگز حذف کر دیں؟",
+  "settings.reducedMotion": "حرکت کم کریں"
 }

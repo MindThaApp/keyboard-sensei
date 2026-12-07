@@ -51,5 +51,13 @@
   "learn.exercisesTab": "অনুশীলন",
   "nav.main": "মূল",
   "settings.language": "ভাষা",
-  "settings.languageAuto": "স্বয়ংক্রিয় (ডিভাইসের ভাষা)"
+  "settings.languageAuto": "স্বয়ংক্রিয় (ডিভাইসের ভাষা)",
+  "rec.toggle": "প্রতিটি চেষ্টার রেকর্ডিং সংরক্ষণ করুন",
+  "rec.privacy": "শুধু এই ডিভাইসেই সংরক্ষিত, কখনো আপলোড করা হয় না।",
+  "rec.title": "আপনার রেকর্ডিং",
+  "rec.empty": "এখনও কোনো রেকর্ডিং নেই।",
+  "rec.delete": "মুছুন",
+  "rec.deleteAll": "সব রেকর্ডিং মুছুন",
+  "rec.confirmAll": "এই ডিভাইসের সব রেকর্ডিং মুছে ফেলবেন?",
+  "settings.reducedMotion": "গতি কমান"
 }
