@@ -1,0 +1,11 @@
+{
+  "name": "Strings Portal",
+  "short_name": "Strings",
+  "description": "Violin practice that listens",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f4ef",
+  "theme_color": "#14171f",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
