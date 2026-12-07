@@ -51,5 +51,13 @@
   "learn.exercisesTab": "Mazoezi",
   "nav.main": "Kuu",
   "settings.language": "Lugha",
-  "settings.languageAuto": "Otomatiki (lugha ya kifaa)"
+  "settings.languageAuto": "Otomatiki (lugha ya kifaa)",
+  "rec.toggle": "Hifadhi rekodi ya kila jaribio",
+  "rec.privacy": "Huhifadhiwa kwenye kifaa hiki pekee, haipakiwi kamwe.",
+  "rec.title": "Rekodi zako",
+  "rec.empty": "Hakuna rekodi bado.",
+  "rec.delete": "Futa",
+  "rec.deleteAll": "Futa rekodi zote",
+  "rec.confirmAll": "Futa rekodi zote kwenye kifaa hiki?",
+  "settings.reducedMotion": "Punguza mwendo"
 }

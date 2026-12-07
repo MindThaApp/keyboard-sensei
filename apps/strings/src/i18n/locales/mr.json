@@ -51,5 +51,13 @@
   "learn.exercisesTab": "सराव",
   "nav.main": "मुख्य",
   "settings.language": "भाषा",
-  "settings.languageAuto": "स्वयंचलित (डिव्हाइसची भाषा)"
+  "settings.languageAuto": "स्वयंचलित (डिव्हाइसची भाषा)",
+  "rec.toggle": "प्रत्येक प्रयत्नाचे रेकॉर्डिंग जतन करा",
+  "rec.privacy": "फक्त याच डिव्हाइसवर जतन होते, कधीही अपलोड होत नाही.",
+  "rec.title": "तुमचे रेकॉर्डिंग",
+  "rec.empty": "अद्याप कोणतेही रेकॉर्डिंग नाही.",
+  "rec.delete": "हटवा",
+  "rec.deleteAll": "सर्व रेकॉर्डिंग हटवा",
+  "rec.confirmAll": "या डिव्हाइसवरील सर्व रेकॉर्डिंग हटवायचे का?",
+  "settings.reducedMotion": "हालचाल कमी करा"
 }

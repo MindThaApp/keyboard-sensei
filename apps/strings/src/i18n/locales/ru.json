@@ -51,5 +51,13 @@
   "learn.exercisesTab": "Упражнения",
   "nav.main": "Главная",
   "settings.language": "Язык",
-  "settings.languageAuto": "Авто (язык устройства)"
+  "settings.languageAuto": "Авто (язык устройства)",
+  "rec.toggle": "Сохранять запись каждой попытки",
+  "rec.privacy": "Хранится только на этом устройстве и никуда не загружается.",
+  "rec.title": "Ваши записи",
+  "rec.empty": "Записей пока нет.",
+  "rec.delete": "Удалить",
+  "rec.deleteAll": "Удалить все записи",
+  "rec.confirmAll": "Удалить все записи на этом устройстве?",
+  "settings.reducedMotion": "Уменьшить анимацию"
 }

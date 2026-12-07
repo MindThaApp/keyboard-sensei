@@ -102,7 +102,7 @@ Still open:
 
 ## 13. Status (2026-12-06)
 
-Built: shell, tuner, play-along with grading, progress and streaks (goal configurable), 20 UI languages (8 newer keys fall back to English until translated: `pnpm locales` lists them), optional on-device recordings (off by default), reduce-motion setting, installable offline web app (manifest and cache worker), Capacitor config.
+Built: shell, tuner, play-along with grading, progress and streaks (goal configurable), 20 UI languages (all keys translated and verified by `pnpm locales --strict`), optional on-device recordings (off by default), reduce-motion setting, installable offline web app (manifest and cache worker), Capacitor config.
 
 Not yet: Capacitor platform folders and Windows package (no builds until asked); course text translation; fingerboard and notation display in lessons; mic calibration; output-latency compensation in grading.
 
