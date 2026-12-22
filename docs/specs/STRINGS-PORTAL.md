@@ -25,8 +25,8 @@ Each step is one tap from the previous one. The home screen always offers "Conti
 | Violin tuner | Chromatic. Shows the nearest string target (G3, D4, A4, E5), a needle and a numeric offset in cents, "settled" indicator, adjustable reference pitch (default A4 = 440 Hz, 430-450). Can lock a string. |
 | Intonation meter | Per-note offset in cents, colour plus text plus arrow (never colour alone). Tolerance tightens by tier (40, 30, 25 cents) as authored in the course. |
 | Bowing / rhythm feedback | Onset timing against the beat (early/late in ms), note length against the written value. Bowing marks from the course are shown as hints, not graded. |
-| Course | Existing violin content, tiers 1-5 (first steps to the second finger pattern, rhythm and bowing, and the technique tiers). Lessons unlock in order. |
-| Practice timer and streaks | Time counts only while the app is listening to playing. A day counts for the streak at 5 minutes by default; the goal is a setting (1-120 minutes). |
+| Course | Existing violin content, tiers 1-5 (first steps to the second finger pattern, rhythm and bowing, and the technique tiers). All lessons are open, so a returning player can start anywhere; the app marks the next unfinished one. A lesson is done when every exercise reaches its pass mark (70). |
+| Practice timer and streaks | An attempt counts only when at least a third of its notes were heard. A day counts for the streak at 5 minutes by default; the goal is a setting (1-120 minutes). |
 | Recordings of your own practice | Optional, off by default. Stored on the device only (IndexedDB), listed with date and lesson, deletable one by one or all at once. Never uploaded. |
 | Settings | Reference pitch, microphone choice and calibration, language, text size, reduced motion, theme. |
 
@@ -100,10 +100,22 @@ Still open:
 
 - Final product name (fallbacks: Bowline, Fingerboard).
 
-## 13. Status (2026-12-06)
+## 13. Status (2026-12-22)
 
-Built: shell, tuner, play-along with grading, progress and streaks (goal configurable), 20 UI languages (all keys translated and verified by `pnpm locales --strict`), optional on-device recordings (off by default), reduce-motion setting, installable offline web app (manifest and cache worker), Capacitor config.
+Built and checked in a desktop browser with synthesised violin audio fed in as the microphone:
 
-Not yet: Capacitor platform folders and Windows package (no builds until asked); course text translation; fingerboard and notation display in lessons; mic calibration; output-latency compensation in grading.
+- Tuner with string lock and adjustable A4.
+- Full lessons: text, staff notation (finger numbers, bowings, slurs, positions), fingerboard, play-along exercises and quizzes.
+- Play-along: count-in, visual beat, live meter, 60/80/100% tempo, "Hear it first", per-note pitch, timing and length feedback. The click stops after the count-in unless turned on, because the microphone hears it from a speaker.
+- Microphone check: sets the noise gate, checks the playing level and measures the delay from its own clicks; the delay can also be typed in.
+- Progress, streak, optional on-device recordings, settings (microphone, A4, language, theme, motion).
+- 20 interface languages, complete (`pnpm locales --strict`).
+- Offline after one visit: the build writes the full file list into the cache worker.
 
-Open: the Capacitor app id in `capacitor.config.ts` is a placeholder until the final name and store ids are chosen.
+Not done:
+
+- Tests on real phones, tablets and violins, including the click-delay measurement.
+- Android, iOS and Windows packages: waiting for the final name and app id (the id in `capacitor.config.ts` is a placeholder).
+- Translation of the course text. It is shown in English and marked as English for screen readers.
+- Native-speaker review of the interface translations.
+- "Speak offsets" option and text-size setting from sections 3 and 6.

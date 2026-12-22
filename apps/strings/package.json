@@ -16,11 +16,12 @@
   "dependencies": {
     "@capacitor/core": "^8.5.3",
     "@keyboard-sensei/audio-analysis": "workspace:*",
+    "@keyboard-sensei/music-theory": "workspace:*",
     "react": "^18.3.1",
-    "react-dom": "^18.3.1"
+    "react-dom": "^18.3.1",
+    "vexflow": "^4.2.5"
   },
   "devDependencies": {
-    "@keyboard-sensei/music-theory": "workspace:*",
     "@keyboard-sensei/shared-types": "workspace:*",
     "@testing-library/react": "^16.3.3",
     "@types/node": "^20.14.0",

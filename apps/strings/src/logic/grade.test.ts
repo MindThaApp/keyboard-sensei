@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import type { MidiExercise } from "@keyboard-sensei/shared-types";
 import { midiToFrequency } from "@keyboard-sensei/audio-analysis";
-import { gradeAttempt, toleranceFor, type PlayedNote } from "./grade";
+import { gradeAttempt, practisedSeconds, toleranceFor, type PlayedNote } from "./grade";
 
 const note = (id: string, midi: number, startBeat: number, durationBeats = 1) =>
   ({ id, note: midi, startBeat, durationBeats, hand: "right", finger: null, chordGroupId: null, voice: "melody" }) as const;
@@ -102,5 +102,19 @@ describe("toleranceFor", () => {
   it("uses exercise tolerance when defined and falls back to 30 cents", () => {
     expect(toleranceFor({ intonationToleranceCents: 25 } as MidiExercise)).toBe(25);
     expect(toleranceFor({} as MidiExercise)).toBe(30);
+  });
+});
+
+describe("latency and practice time", () => {
+  it("takes the known delay off every onset", () => {
+    const late = [play(69, 0.18), play(71, 1.18), play(73, 2.18)];
+    expect(gradeAttempt(exercise, late, opts).notes[0]!.timingMs).toBeCloseTo(180, 3);
+    const r = gradeAttempt(exercise, late, { ...opts, latencyMs: 180 });
+    expect(r.notes[0]!.timingMs).toBeCloseTo(0, 3);
+    expect(r.score).toBe(100);
+  });
+  it("counts practice only when the player was actually playing", () => {
+    expect(practisedSeconds(gradeAttempt(exercise, [], opts), 20)).toBe(0);
+    expect(practisedSeconds(gradeAttempt(exercise, [play(69, 0)], opts), 20.4)).toBe(20);
   });
 });

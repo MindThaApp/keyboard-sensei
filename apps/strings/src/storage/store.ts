@@ -18,9 +18,17 @@ export interface Settings {
   recordPractice: boolean;
   /** Listened minutes that make a day count for the streak. */
   streakMinutes: number;
+  /** Keep the click going after the count-in. Off by default: from a speaker it is heard by the microphone. */
+  metronome: boolean;
+  /** Chosen microphone, "" for the system default. */
+  micId: string;
+  /** Noise gate from the microphone check, dBFS; null until checked. */
+  gateDb: number | null;
+  /** Measured or typed-in delay between a beat and the note arriving, ms; null = estimate it. */
+  latencyMs: number | null;
 }
 
-export const DEFAULT_SETTINGS: Settings = { a4: 440, theme: "system", reducedMotion: false, language: "auto", recordPractice: false, streakMinutes: STREAK_MINUTES };
+export const DEFAULT_SETTINGS: Settings = { a4: 440, theme: "system", reducedMotion: false, language: "auto", recordPractice: false, streakMinutes: STREAK_MINUTES, metronome: false, micId: "", gateDb: null, latencyMs: null };
 export const EMPTY_PROGRESS: Progress = { best: {}, completed: [], practice: {} };
 
 function read<T>(key: string, fallback: T): T {

@@ -1,52 +1,86 @@
-import { useState } from "react";
-import type { MidiExercise } from "@keyboard-sensei/shared-types";
-import { lessonExercises, lessonsByTier, type CourseLesson } from "../data/course";
-import { PlayAlong } from "./PlayAlong";
-import type { Progress } from "../storage/store";
+import type { LessonSection } from "@keyboard-sensei/shared-types";
+import { exerciseById, lessonExercises, lessonsByTier, type CourseLesson } from "../data/course";
+import { lessonDone, nextLesson } from "../logic/lessons";
+import type { BoardMark, StaffData } from "../logic/notation";
+import type { Progress, Settings } from "../storage/store";
 import { t } from "../i18n";
+import { Fingerboard } from "./Fingerboard";
+import { PlayAlong } from "./PlayAlong";
+import { Prose } from "./Prose";
+import { Quiz, type AnswerableQuestion } from "./Quiz";
+import { Staff } from "./Staff";
 
 const tiers = lessonsByTier();
+const ordered = tiers.flatMap((g) => g.lessons);
 
-export function Learn({ progress, a4, record, onScore, onListened }: {
+interface Shared {
   progress: Progress;
-  record: boolean;
-  a4: number;
+  settings: Settings;
   onScore: (exerciseId: string, score: number) => void;
   onListened: (seconds: number) => void;
-}) {
-  const [lesson, setLesson] = useState<CourseLesson | null>(null);
-  const [exercise, setExercise] = useState<MidiExercise | null>(null);
+}
 
-  if (lesson) {
-    const exercises = lessonExercises(lesson);
-    const current = exercise ?? exercises[0] ?? null;
+/** The course text is written in English, so it is marked as such whatever the interface language is. */
+function Section({ section, lesson, progress, settings, onScore, onListened }: Shared & { section: LessonSection; lesson: CourseLesson }) {
+  if (section.type === "quiz") {
+    const questions = section.questions.filter((q): q is AnswerableQuestion => q.correctIndex !== undefined);
+    return questions.length ? <Quiz questions={questions} /> : null;
+  }
+  if (section.type === "midi-exercise") {
+    const exercise = exerciseById(section.exerciseId);
+    if (!exercise) return null;
+    const best = progress.best[exercise.exerciseId];
     return (
-      <section className="stack" aria-labelledby="lesson-h">
-        <button className="link" onClick={() => { setLesson(null); setExercise(null); }}>← {t("learn.back")}</button>
-        <h1 id="lesson-h">{lesson.title}</h1>
-        <ul className="plain">{lesson.objectives.map((o) => <li key={o}>{o}</li>)}</ul>
-        {lesson.sections.filter((s) => s.type === "markdown" || s.type === "theory-card").slice(0, 3).map((s, i) => (
-          <article key={i} className="card">
-            <h2>{(s as { title: string }).title}</h2>
-            <p className="prose">{(s as { body: string }).body}</p>
-          </article>
-        ))}
-        {exercises.length > 0 && (
-          <div className="stack">
-            <div className="strings" role="tablist" aria-label={t("learn.exercisesTab")}>
-              {exercises.map((e, i) => (
-                <button key={e.exerciseId} role="tab" aria-selected={current?.exerciseId === e.exerciseId} className="chip" onClick={() => setExercise(e)}>
-                  {i + 1}{progress.best[e.exerciseId] !== undefined ? ` · ${progress.best[e.exerciseId]}` : ""}
-                </button>
-              ))}
-            </div>
-            {current && <PlayAlong exercise={current} title={lesson.title} record={record} a4={a4} onFinished={(s) => onScore(current.exerciseId, s)} onListened={onListened} />}
-          </div>
-        )}
-      </section>
+      <article className="card stack">
+        <header lang="en" dir="ltr">
+          <h2>{section.title}</h2>
+          {section.instructions && <Prose text={section.instructions} />}
+        </header>
+        {best !== undefined && <p className="sub">{t("play.score", { n: best })}</p>}
+        <PlayAlong exercise={exercise} title={section.title} settings={settings} onFinished={(s) => onScore(exercise.exerciseId, s)} onListened={onListened} />
+      </article>
     );
   }
+  if (section.type === "notation") {
+    const data = section.vexflowData as unknown as Partial<StaffData> & { fingerboard?: { marks: BoardMark[] } };
+    return (
+      <article className="card stack" lang="en" dir="ltr">
+        <h2>{section.title}</h2>
+        {data.fingerboard && <Fingerboard marks={data.fingerboard.marks} label={section.title ?? ""} />}
+        {data.measures && <Staff data={data as StaffData} label={section.title ?? ""} />}
+      </article>
+    );
+  }
+  return (
+    <article className="card" lang="en" dir="ltr">
+      <h2>{section.title}</h2>
+      <Prose text={section.body} />
+    </article>
+  );
+}
 
+export function LessonView({ lesson, onOpen, ...shared }: Shared & { lesson: CourseLesson; onOpen: (id: string | null) => void }) {
+  const next = ordered[ordered.indexOf(lesson) + 1];
+  return (
+    <section className="stack" aria-labelledby="lesson-h">
+      <button className="link" onClick={() => onOpen(null)}><span className="flip" aria-hidden="true">←</span> {t("learn.back")}</button>
+      <div lang="en" dir="ltr">
+        <h1 id="lesson-h">{lesson.title}</h1>
+        <ul className="plain">{lesson.objectives.map((o) => <li key={o}>{o}</li>)}</ul>
+      </div>
+      {lesson.sections.map((s, i) => <Section key={i} section={s} lesson={lesson} {...shared} />)}
+      {next && (
+        <button className="row" onClick={() => onOpen(next.id)}>
+          <span className="sub">{t("home.next")}</span>
+          <span lang="en" dir="auto">{next.title}</span>
+        </button>
+      )}
+    </section>
+  );
+}
+
+export function Learn({ progress, onOpen }: { progress: Progress; onOpen: (id: string) => void }) {
+  const upNext = nextLesson(ordered, progress.best);
   return (
     <section className="stack" aria-labelledby="learn-h">
       <h1 id="learn-h">{t("learn.title")}</h1>
@@ -55,16 +89,43 @@ export function Learn({ progress, a4, record, onScore, onListened }: {
           <h2 className="tier">{t("learn.tier", { n: tier + 1 })}</h2>
           {lessons.map((l) => {
             const ex = lessonExercises(l);
-            const done = ex.filter((e) => progress.best[e.exerciseId] !== undefined).length;
+            const tried = ex.filter((e) => progress.best[e.exerciseId] !== undefined).length;
+            const done = lessonDone(l, progress.best);
             return (
-              <button key={l.id} className="row" onClick={() => setLesson(l)}>
-                <span>{l.title}</span>
-                <span className="sub">{t("learn.exercises", { n: ex.length })}{done ? ` · ${done}/${ex.length}` : ""}</span>
+              <button key={l.id} className="row" data-next={l === upNext} onClick={() => onOpen(l.id)}>
+                <span lang="en" dir="auto">{l.title}</span>
+                <span className="sub">
+                  {done ? <span className="good">✓ {t("learn.done")}</span> : t("learn.exercises", { n: ex.length })}
+                  {!done && tried > 0 && ` · ${tried}/${ex.length}`}
+                  {l === upNext && ` · ${t("home.next")}`}
+                </span>
               </button>
             );
           })}
         </div>
       ))}
     </section>
+  );
+}
+
+/** Shown under the tuner: a short warm-up, then the lesson to go on with. */
+export function UpNext({ progress, warmedUp, onOpen }: { progress: Progress; warmedUp: boolean; onOpen: (id: string) => void }) {
+  const next = nextLesson(ordered, progress.best);
+  const warmup = ordered[0]!;
+  return (
+    <div className="stack tight">
+      {!warmedUp && next !== warmup && (
+        <button className="row" onClick={() => onOpen(warmup.id)}>
+          <span className="sub">{t("home.warmup")}</span>
+          <span lang="en" dir="auto">{warmup.title}</span>
+        </button>
+      )}
+      {next && (
+        <button className="row" data-next="true" onClick={() => onOpen(next.id)}>
+          <span className="sub">{t("home.next")}</span>
+          <span lang="en" dir="auto">{next.title}</span>
+        </button>
+      )}
+    </div>
   );
 }

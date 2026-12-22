@@ -147,16 +147,19 @@ importers:
       '@keyboard-sensei/audio-analysis':
         specifier: workspace:*
         version: link:../../packages/audio-analysis
+      '@keyboard-sensei/music-theory':
+        specifier: workspace:*
+        version: link:../../packages/music-theory
       react:
         specifier: ^18.3.1
         version: 18.3.1
       react-dom:
         specifier: ^18.3.1
         version: 18.3.1(react@18.3.1)
+      vexflow:
+        specifier: ^4.2.5
+        version: 4.2.5
     devDependencies:
-      '@keyboard-sensei/music-theory':
-        specifier: workspace:*
-        version: link:../../packages/music-theory
       '@keyboard-sensei/shared-types':
         specifier: workspace:*
         version: link:../../packages/shared-types

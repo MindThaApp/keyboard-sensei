@@ -38,6 +38,8 @@ export interface GradeOptions {
   /** Timing tolerance, ms. */
   timingToleranceMs: number;
   a4?: number;
+  /** Known delay between playing and detection, ms; taken off every onset. */
+  latencyMs?: number;
 }
 
 const centsBetween = (f: number, ref: number) => 1200 * Math.log2(f / ref);
@@ -55,7 +57,7 @@ export function gradeAttempt(exercise: MidiExercise, played: readonly PlayedNote
   const results: NoteResult[] = [];
 
   for (const exp of exercise.expected) {
-    const at = options.offsetS + exp.startBeat * spb;
+    const at = options.offsetS + (options.latencyMs ?? 0) / 1000 + exp.startBeat * spb;
     let best = -1;
     let bestDist = Infinity;
     played.forEach((p, i) => {
@@ -101,7 +103,13 @@ export function gradeAttempt(exercise: MidiExercise, played: readonly PlayedNote
   };
 }
 
-/** The count-in is one bar; this is the tolerance table from the course (tighter as tiers advance). */
+/** Seconds of an attempt that count as practice: all of it if at least a third of the notes were heard, otherwise none. */
+export function practisedSeconds(result: AttemptResult, attemptS: number): number {
+  const heard = result.notes.filter((n) => n.verdict !== "missed").length;
+  return heard * 3 >= result.notes.length ? Math.round(attemptS) : 0;
+}
+
+/** The course's own tolerance (tighter as tiers advance). */
 export function toleranceFor(exercise: MidiExercise): number {
   return exercise.intonationToleranceCents ?? 30;
 }

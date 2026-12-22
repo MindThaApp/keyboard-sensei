@@ -8,7 +8,7 @@ import { t } from "../i18n";
 const STATE_KEY = { "in-tune": "tuner.inTune", sharp: "tuner.sharp", flat: "tuner.flat" } as const;
 const arrow = (s: "in-tune" | "sharp" | "flat") => (s === "in-tune" ? "●" : s === "sharp" ? `▼ ${t("tuner.lower")}` : `▲ ${t("tuner.raise")}`);
 
-export function Tuner({ a4, onA4 }: { a4: number; onA4: (v: number) => void }) {
+export function Tuner({ a4, micId, gateDb }: { a4: number; micId: string; gateDb: number | null }) {
   const [running, setRunning] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [locked, setLocked] = useState<ViolinString["name"] | null>(null);
@@ -16,6 +16,8 @@ export function Tuner({ a4, onA4 }: { a4: number; onA4: (v: number) => void }) {
   const needle = useRef<HTMLDivElement>(null);
   const live = useRef({ cents: 0, has: false });
   const session = useRef<MicSession | null>(null);
+  /** Bumped on stop and unmount, so a microphone that opens late is closed again. */
+  const run = useRef(0);
   const recent = useRef<number[]>([]);
   const settings = useRef({ a4, locked });
   settings.current = { a4, locked };
@@ -48,12 +50,13 @@ export function Tuner({ a4, onA4 }: { a4: number; onA4: (v: number) => void }) {
     return () => clearInterval(id);
   }, [running]);
 
-  useEffect(() => () => session.current?.stop(), []);
+  useEffect(() => () => { run.current++; session.current?.stop(); }, []);
 
   async function start() {
     setError(null);
+    const id = ++run.current;
     try {
-      session.current = await openMic(
+      const opened = await openMic(
         {
           onFrame(f) {
             if (f.gated || f.frequency === null) {
@@ -63,14 +66,17 @@ export function Tuner({ a4, onA4 }: { a4: number; onA4: (v: number) => void }) {
             recent.current = [...recent.current.slice(-4), f.frequency];
           },
         },
-        "tuner",
+        { profile: "tuner", deviceId: micId || undefined, gateDb: gateDb ?? undefined },
       );
+      if (id !== run.current) return opened.stop();
+      session.current = opened;
       setRunning(true);
     } catch (e) {
       setError(t(e instanceof MicError ? (`mic.${e.kind}` as "mic.failed") : "mic.failed"));
     }
   }
   function stop() {
+    run.current++;
     session.current?.stop();
     session.current = null;
     recent.current = [];
@@ -92,10 +98,10 @@ export function Tuner({ a4, onA4 }: { a4: number; onA4: (v: number) => void }) {
         ))}
       </div>
       <div className="meter" data-state={state ?? "idle"}>
-        <div className="meter-scale" aria-hidden="true">
+        <div className="meter-scale" dir="ltr" aria-hidden="true">
           <span>−50</span><span>0</span><span>+50</span>
         </div>
-        <div className="meter-track" aria-hidden="true">
+        <div className="meter-track" dir="ltr" aria-hidden="true">
           <div className="meter-zone" />
           <div className="meter-needle" ref={needle} />
         </div>
@@ -112,11 +118,7 @@ export function Tuner({ a4, onA4 }: { a4: number; onA4: (v: number) => void }) {
       </div>
       {error && <p role="alert" className="error">{error}</p>}
       <button className="primary" onClick={running ? stop : start}>{running ? t("tuner.stop") : t("tuner.start")}</button>
-      <label className="field">
-        {t("tuner.reference")}
-        <input type="number" min={430} max={450} value={a4} onChange={(e) => onA4(Math.min(450, Math.max(430, Number(e.target.value) || 440)))} />
-      </label>
-      <p className="sub">{t("tuner.privacy")}</p>
+      <p className="sub">A4 = {a4} Hz · {t("tuner.privacy")}</p>
     </section>
   );
 }

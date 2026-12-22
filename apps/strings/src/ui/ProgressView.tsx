@@ -1,13 +1,9 @@
 import type { Progress } from "../storage/store";
 import { currentStreak, dayKey, longestStreak } from "../logic/streak";
-import { LANGUAGES, t } from "../i18n";
+import { t } from "../i18n";
 import { Recordings } from "./Recordings";
 
-export function ProgressView({ progress, streakMinutes, onStreakMinutes, language, onLanguage, recordPractice, onRecordPractice, reducedMotion, onReducedMotion }: {
-  reducedMotion: boolean;
-  onReducedMotion: (on: boolean) => void;
-  recordPractice: boolean;
-  onRecordPractice: (on: boolean) => void; progress: Progress; streakMinutes: number; onStreakMinutes: (m: number) => void; language: string; onLanguage: (code: string) => void }) {
+export function ProgressView({ progress, streakMinutes }: { progress: Progress; streakMinutes: number }) {
   const min = streakMinutes * 60;
   const today = new Date();
   const todaySec = progress.practice[dayKey(today)] ?? 0;
@@ -33,26 +29,7 @@ export function ProgressView({ progress, streakMinutes, onStreakMinutes, languag
           </div>
         ))}
       </div>
-      <label className="field">
-        {t("progress.streakGoal")}
-        <input type="number" min={1} max={120} value={streakMinutes} onChange={(e) => onStreakMinutes(Math.min(120, Math.max(1, Math.round(Number(e.target.value)) || 5)))} />
-      </label>
-      <label className="check">
-        <input type="checkbox" checked={recordPractice} onChange={(e) => onRecordPractice(e.target.checked)} />
-        <span>{t("rec.toggle")}<span className="sub"> {t("rec.privacy")}</span></span>
-      </label>
-      <label className="check">
-        <input type="checkbox" checked={reducedMotion} onChange={(e) => onReducedMotion(e.target.checked)} />
-        <span>{t("settings.reducedMotion")}</span>
-      </label>
       <Recordings />
-      <label className="field">
-        {t("settings.language")}
-        <select value={language} onChange={(e) => onLanguage(e.target.value)}>
-          <option value="auto">{t("settings.languageAuto")}</option>
-          {LANGUAGES.map((l) => <option key={l.code} value={l.code}>{l.name}</option>)}
-        </select>
-      </label>
     </section>
   );
 }
