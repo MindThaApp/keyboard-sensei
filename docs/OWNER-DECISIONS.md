@@ -12,7 +12,7 @@ Store, pricing, paid API runs, legal wording, deleting data, creating repos or a
 
 ## Proceeding on default
 
-- **Translations for 11 locales** (ar, bn-BD, fil-PH, hi-IN, id-ID, nl-NL, sv-SE, th-TH, tr-TR, ur-PK, vi-VN) lack 292 messages (microphone, tuning aid, Piano check, tuner). They show English until translated; `apps/web/src/i18n/pendingTranslations.ts` caps the gap so it can only shrink. Options: commission or machine-translate with review. Recommendation: translate with a native review, since the Piano check safety text is safety wording.
+- **Translations.** All 24 locales now carry every message. The 292 messages added to ar, bn-BD, fil-PH, hi-IN, id-ID, nl-NL, sv-SE, th-TH, tr-TR, ur-PK and vi-VN have not been read by a native speaker. Recommendation: have one check at least the piano tuning safety text (keys `tuningAid.safety.*` and `tuningAid.plan.*`) before release.
 
 - **Course packs.** Guitar and violin are served only when `COURSE_PACKS` enables them; default is piano only.
 - **Tuner.** Piano-only (chromatic) in this app.
