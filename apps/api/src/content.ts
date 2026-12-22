@@ -1,6 +1,6 @@
 import type { ExerciseDynamics, Lesson, MidiExercise } from "@keyboard-sensei/shared-types";
-import { chainLessons } from "./content/helpers.js";
-import { estimateLessonMinutes } from "./content/build.js";
+import { chainLessons } from "@keyboard-sensei/course-content/authoring";
+import { estimateLessonMinutes } from "@keyboard-sensei/course-content/authoring";
 import { coreLessons, coreExercises } from "./content/core.js";
 import { repertoireLessons, repertoireExercises } from "./content/repertoire.js";
 import { earTrainingLessons, earTrainingExercises } from "./content/ear-training.js";
@@ -10,6 +10,7 @@ import { readingLessons, readingExercises } from "./content/reading.js";
 import { modernLessons, modernExercises } from "./content/modern.js";
 import { tierOf, withTier, validateTiers } from "./content/tiers.js";
 import { keyLessons, keyExercises } from "./content/keys.js";
+import { buildGuitarCourse, buildViolinCourse } from "@keyboard-sensei/course-content";
 
 /**
  * Exercises scored on dynamics as well (see ExerciseDynamics), because their
@@ -26,6 +27,17 @@ export const DYNAMICS_OPT_IN: Record<string, ExerciseDynamics> = {
   "broken-c-f-g-c": { evenVolume: true },
 };
 
+/**
+ * Course packs this server serves. The piano app serves only "piano"; the guitar and violin
+ * courses live in @keyboard-sensei/course-content and are opt-in (COURSE_PACKS="piano,guitar,violin")
+ * for hosts and tests that serve them.
+ */
+export function enabledPacks(env: string | undefined = process.env.COURSE_PACKS): Set<string> {
+  return new Set((env ?? "piano").split(",").map((pack) => pack.trim()).filter(Boolean));
+}
+const packs = enabledPacks();
+const extraCourses = [...(packs.has("guitar") ? [buildGuitarCourse()] : []), ...(packs.has("violin") ? [buildViolinCourse()] : [])];
+
 export const exercises: MidiExercise[] = [
   ...coreExercises,
   ...repertoireExercises,
@@ -35,6 +47,7 @@ export const exercises: MidiExercise[] = [
   ...keyExercises,
   ...readingExercises,
   ...modernExercises,
+  ...extraCourses.flatMap((course) => course.exercises),
 ].map((exercise) => (DYNAMICS_OPT_IN[exercise.exerciseId] ? { ...exercise, dynamics: DYNAMICS_OPT_IN[exercise.exerciseId] } : exercise));
 
 const exerciseById = new Map(exercises.map((exercise) => [exercise.exerciseId, exercise]));
@@ -68,6 +81,7 @@ const modernPath = chainLessons(byTier(modernLessons), ["lesson-12"]);
 export const lessons: Lesson[] = [...classicalPath, ...readingPath, ...modernPath]
   .map(withPractice)
   .map(withTier)
-  .map((lesson) => ({ ...lesson, estimatedMinutes: estimateLessonMinutes(lesson, exerciseById) }));
+  .map((lesson) => ({ ...lesson, estimatedMinutes: estimateLessonMinutes(lesson, exerciseById) }))
+  .concat(extraCourses.flatMap((course) => course.lessons));
 
 validateTiers(lessons);

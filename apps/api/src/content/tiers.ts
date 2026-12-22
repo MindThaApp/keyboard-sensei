@@ -7,6 +7,7 @@ interface TierAssignment {
 
 const at = (tier: TierId, skills: SkillChip[]): TierAssignment => ({ tier, skills });
 
+
 /**
  * Tier and skill chips for every lesson, keyed by the permanent lesson id.
  * Tiers 6 and 7 are intentionally empty (the UI shows them as "Coming soon").
@@ -84,6 +85,8 @@ export const LESSON_TIERS: Record<string, TierAssignment> = {
   "lesson-chords-progressions": at(5, ["chords"]),
   "lesson-chords-twelve-bar-blues": at(5, ["chords", "repertoire"]),
   "lesson-chords-lead-sheet": at(5, ["chords", "repertoire", "two-hands"]),
+
+  // Guitar and violin tiers live in @keyboard-sensei/course-content (COURSE_LESSON_TIERS).
 };
 
 /** The tier of a lesson id; throws if the lesson has no assignment. */
