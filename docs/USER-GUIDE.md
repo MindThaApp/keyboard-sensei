@@ -119,8 +119,8 @@ and don't let other noise (a fan, a television) run during the check.
   could use before is still yours.
 - **One account** works on the web, on Android and on Windows. Lessons
   finished on one device show as finished on the others.
-- **Offline.** The tuner always works offline. Downloading lessons for offline
-  use is **coming later**.
+- **Offline.** The tuner always works offline, and so do lessons you have opened or
+  downloaded. Attempts made offline sync when you are back online.
 - **Delete your account** any time from Settings → Account, or from the delete
   account page without signing in.
 - **Privacy.** Microphone sound is analysed on your device and is never

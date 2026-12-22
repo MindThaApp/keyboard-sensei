@@ -311,7 +311,7 @@
   "mic.section.summary": "सेट है: नॉइज़ गेट {gate} dB, माइक की देरी {latency} ms।",
   "mic.section.summaryDevice": "{device} के लिए सेट है: नॉइज़ गेट {gate} dB, माइक की देरी {latency} ms।",
   "mic.section.title": "माइक्रोफ़ोन",
-  "mic.setup.checkIntro": "A सुर या अपने खुले तार बजाएँ। आपको वही सुर दिखना चाहिए जो आप बजाते हैं।",
+  "mic.setup.checkIntro": "A सुर बजाएँ। आपको वही सुर दिखना चाहिए जो आप बजाते हैं।",
   "mic.setup.clicksFailed": "क्लिक साफ़ सुनाई नहीं दिए (हेडफ़ोन या धीमे स्पीकर के कारण)। इसके बजाय ताल के साथ बजाकर देखें, या छोड़ दें।",
   "mic.setup.humFiltered": "{hz} Hz (फ़िल्टर किया गया)",
   "mic.setup.input": "इनपुट",

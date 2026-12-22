@@ -311,7 +311,7 @@
   "mic.section.summary": "Set up: noise gate {gate} dB, mic delay {latency} ms.",
   "mic.section.summaryDevice": "Set up for {device}: noise gate {gate} dB, mic delay {latency} ms.",
   "mic.section.title": "Microphone",
-  "mic.setup.checkIntro": "Play an A, or your open strings. You should see the note you play.",
+  "mic.setup.checkIntro": "Play an A. You should see the note you play.",
   "mic.setup.clicksFailed": "The clicks did not come back clearly (headphones, or a quiet speaker). Try the tap-along instead, or skip.",
   "mic.setup.humFiltered": "{hz} Hz (filtered out)",
   "mic.setup.input": "Input",

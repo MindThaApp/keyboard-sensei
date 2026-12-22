@@ -311,7 +311,7 @@
   "mic.section.summary": "Configurado: puerta de ruido {gate} dB, retardo del micrófono {latency} ms.",
   "mic.section.summaryDevice": "Configurado para {device}: puerta de ruido {gate} dB, retardo del micrófono {latency} ms.",
   "mic.section.title": "Micrófono",
-  "mic.setup.checkIntro": "Toca un la o tus cuerdas al aire. Deberías ver la nota que tocas.",
+  "mic.setup.checkIntro": "Toca un la. Deberías ver la nota que tocas.",
   "mic.setup.clicksFailed": "Los clics no volvieron con claridad (audífonos o un altavoz con poco volumen). Prueba a tocar al ritmo de los clics o salta este paso.",
   "mic.setup.humFiltered": "{hz} Hz (filtrado)",
   "mic.setup.input": "Entrada",

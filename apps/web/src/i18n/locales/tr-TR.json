@@ -311,7 +311,7 @@
   "mic.section.summary": "Ayarlandı: gürültü kapısı {gate} dB, mikrofon gecikmesi {latency} ms.",
   "mic.section.summaryDevice": "{device} için ayarlandı: gürültü kapısı {gate} dB, mikrofon gecikmesi {latency} ms.",
   "mic.section.title": "Mikrofon",
-  "mic.setup.checkIntro": "Bir La (A) veya boş tellerini çal. Çaldığın notayı görmelisin.",
+  "mic.setup.checkIntro": "Bir La (A) çal. Çaldığın notayı görmelisin.",
   "mic.setup.clicksFailed": "Tıklamalar net duyulmadı (kulaklık veya kısık hoparlör). Bunun yerine ritme eşlik etmeyi dene ya da atla.",
   "mic.setup.humFiltered": "{hz} Hz (filtrelendi)",
   "mic.setup.input": "Giriş",

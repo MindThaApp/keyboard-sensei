@@ -311,7 +311,7 @@
   "mic.section.summary": "تم الإعداد: بوابة الضوضاء {gate} dB، تأخر الميكروفون {latency} ms.",
   "mic.section.summaryDevice": "تم الإعداد لـ {device}: بوابة الضوضاء {gate} dB، تأخر الميكروفون {latency} ms.",
   "mic.section.title": "الميكروفون",
-  "mic.setup.checkIntro": "اعزف نغمة لا (A) أو أوتارك المفتوحة. يجب أن ترى النغمة التي تعزفها.",
+  "mic.setup.checkIntro": "اعزف نغمة لا (A). يجب أن ترى النغمة التي تعزفها.",
   "mic.setup.clicksFailed": "لم تُسمع النقرات بوضوح (بسبب سماعات الرأس أو مكبر صوت خافت). جرّب النقر مع الإيقاع بدلًا من ذلك، أو تخطَّ الخطوة.",
   "mic.setup.humFiltered": "{hz} Hz (تمت تصفيته)",
   "mic.setup.input": "المدخل",

@@ -311,7 +311,7 @@
   "mic.section.summary": "설정됨: 노이즈 게이트 {gate} dB, 마이크 지연 {latency} ms.",
   "mic.section.summaryDevice": "{device}에 맞게 설정됨: 노이즈 게이트 {gate} dB, 마이크 지연 {latency} ms.",
   "mic.section.title": "마이크",
-  "mic.setup.checkIntro": "A음이나 개방현을 연주하세요. 연주한 음이 표시되어야 합니다.",
+  "mic.setup.checkIntro": "A음을 연주하세요. 연주한 음이 표시되어야 합니다.",
   "mic.setup.clicksFailed": "클릭 소리가 또렷하게 들어오지 않았습니다(헤드폰 사용 중이거나 스피커 소리가 작음). 대신 클릭에 맞춰 연주해 보거나 건너뛰세요.",
   "mic.setup.humFiltered": "{hz} Hz(제거됨)",
   "mic.setup.input": "입력",

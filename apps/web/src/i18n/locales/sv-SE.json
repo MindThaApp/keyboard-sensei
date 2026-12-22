@@ -311,7 +311,7 @@
   "mic.section.summary": "Inställd: brusgrind {gate} dB, mikrofonfördröjning {latency} ms.",
   "mic.section.summaryDevice": "Inställd för {device}: brusgrind {gate} dB, mikrofonfördröjning {latency} ms.",
   "mic.section.title": "Mikrofon",
-  "mic.setup.checkIntro": "Spela ett A eller dina lösa strängar. Du ska se tonen du spelar.",
+  "mic.setup.checkIntro": "Spela ett A. Du ska se tonen du spelar.",
   "mic.setup.clicksFailed": "Klicken hördes inte tydligt (hörlurar eller en svag högtalare). Prova att knacka med i stället, eller hoppa över.",
   "mic.setup.humFiltered": "{hz} Hz (bortfiltrerat)",
   "mic.setup.input": "Ingång",

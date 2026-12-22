@@ -311,7 +311,7 @@
   "mic.section.summary": "已設定：噪音門 {gate} dB，麥克風延遲 {latency} ms。",
   "mic.section.summaryDevice": "已為 {device} 設定：噪音門 {gate} dB，麥克風延遲 {latency} ms。",
   "mic.section.title": "麥克風",
-  "mic.setup.checkIntro": "彈一個 A 音或空弦，你應該能看到自己彈的音。",
+  "mic.setup.checkIntro": "彈一個 A 音，你應該能看到自己彈的音。",
   "mic.setup.clicksFailed": "沒能清楚聽到喀嗒聲（可能戴著耳機或喇叭音量太小）。請改為跟著喀嗒聲彈奏，或略過這一步。",
   "mic.setup.humFiltered": "{hz} Hz（已濾除）",
   "mic.setup.input": "輸入",

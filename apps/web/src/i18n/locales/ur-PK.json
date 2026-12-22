@@ -311,7 +311,7 @@
   "mic.section.summary": "سیٹ اپ ہے: نوائز گیٹ {gate} dB، مائیک کی تاخیر {latency} ms۔",
   "mic.section.summaryDevice": "{device} کے لیے سیٹ اپ ہے: نوائز گیٹ {gate} dB، مائیک کی تاخیر {latency} ms۔",
   "mic.section.title": "مائیکروفون",
-  "mic.setup.checkIntro": "A سُر یا اپنے کھلے تار بجائیں۔ آپ کو وہی سُر نظر آنا چاہیے جو آپ بجاتے ہیں۔",
+  "mic.setup.checkIntro": "A سُر بجائیں۔ آپ کو وہی سُر نظر آنا چاہیے جو آپ بجاتے ہیں۔",
   "mic.setup.clicksFailed": "کلکس صاف سنائی نہیں دیے (ہیڈفون یا دھیمے اسپیکر کی وجہ سے)۔ اس کے بجائے تال کے ساتھ بجا کر دیکھیں، یا چھوڑ دیں۔",
   "mic.setup.humFiltered": "{hz} Hz (فلٹر کر دیا گیا)",
   "mic.setup.input": "ان پٹ",

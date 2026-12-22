@@ -311,7 +311,7 @@
   "mic.section.summary": "Skonfigurowano: bramka szumów {gate} dB, opóźnienie mikrofonu {latency} ms.",
   "mic.section.summaryDevice": "Skonfigurowano dla {device}: bramka szumów {gate} dB, opóźnienie mikrofonu {latency} ms.",
   "mic.section.title": "Mikrofon",
-  "mic.setup.checkIntro": "Zagraj dźwięk A albo puste struny. Powinna pojawić się nuta, którą grasz.",
+  "mic.setup.checkIntro": "Zagraj dźwięk A. Powinna pojawić się nuta, którą grasz.",
   "mic.setup.clicksFailed": "Kliknięcia nie wróciły wyraźnie (słuchawki lub cichy głośnik). Spróbuj zamiast tego grać do kliknięć albo pomiń ten krok.",
   "mic.setup.humFiltered": "{hz} Hz (odfiltrowany)",
   "mic.setup.input": "Wejście",

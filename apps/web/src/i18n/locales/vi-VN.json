@@ -311,7 +311,7 @@
   "mic.section.summary": "Đã thiết lập: ngưỡng ồn {gate} dB, độ trễ micrô {latency} ms.",
   "mic.section.summaryDevice": "Đã thiết lập cho {device}: ngưỡng ồn {gate} dB, độ trễ micrô {latency} ms.",
   "mic.section.title": "Micrô",
-  "mic.setup.checkIntro": "Hãy đàn nốt La (A) hoặc các dây buông. Bạn sẽ thấy nốt mình đàn.",
+  "mic.setup.checkIntro": "Hãy đàn nốt La (A). Bạn sẽ thấy nốt mình đàn.",
   "mic.setup.clicksFailed": "Không nghe rõ các tiếng tách (do tai nghe hoặc loa nhỏ). Hãy thử gõ theo nhịp hoặc bỏ qua.",
   "mic.setup.humFiltered": "{hz} Hz (đã lọc bỏ)",
   "mic.setup.input": "Đầu vào",

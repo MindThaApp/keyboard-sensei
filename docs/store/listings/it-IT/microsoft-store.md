@@ -1,7 +1,7 @@
 # Microsoft Store listing (it-IT)
 
-Text for Partner Center, language `it-IT`. It describes only what version 1 plans to
-ship (see `docs/specs/MUSIC-PORTAL.md`); anything later is marked "coming later". No
+Text for Partner Center, language `it-IT`. It describes only what the app
+ships; anything later is marked "coming later". No
 prices, Store account ids or product ids appear here. The field labels are in English
 for the person filling in Partner Center; the text under each label is the store text.
 
@@ -11,23 +11,18 @@ MIDI Portal
 
 ## Short description
 
-Impara pianoforte, chitarra e violino con lezioni che ti ascoltano, più un accordatore gratuito e una verifica per il tuo pianoforte acustico.
+Impara il pianoforte con lezioni e brani da suonare che ti ascoltano, più un controllo per il tuo pianoforte acustico.
 
 ## Description
 
-MIDI Portal ti aiuta a imparare pianoforte, chitarra e violino con lezioni brevi e amichevoli che ti ascoltano mentre suoni. Prima si chiamava Midivory; il tuo account e i tuoi progressi restano.
+MIDI Portal ti aiuta a imparare il pianoforte con lezioni brevi e amichevoli e brani da suonare seguendo la musica. Prima si chiamava Midivory; il tuo account e i tuoi progressi restano.
 
 **Lezioni che ascoltano**
-Suona il tuo strumento vero e MIDI Portal ti ascolta tramite il microfono. Controlla le tue note e il tuo tempo. Al violino mostra anche quanto ogni nota è vicina all’intonazione giusta. Per la chitarra, gli accordi sono segnati come giusti o sbagliati, con un indizio su ciò che ha sentito. Tutto ciò che il microfono rileva viene analizzato sul tuo PC e scartato. Nulla viene registrato e nessun audio viene caricato.
+Suona il tuo strumento vero e MIDI Portal ti ascolta tramite il microfono. Controlla le tue note e il tuo tempo. Tutto ciò che il microfono rileva viene analizzato sul tuo PC e scartato. Nulla viene registrato e nessun audio viene caricato.
 
-**Pianoforte, chitarra e violino**
+**Suona a modo tuo**
 - Pianoforte: usa una tastiera MIDI USB o la tastiera sullo schermo. Con un pianoforte acustico, la modalità microfono valuta melodie a una voce. Le tastiere MIDI Bluetooth arriveranno più avanti su Windows.
-- Chitarra: note in pentagramma e tablatura, diagrammi degli accordi e una tastiera del manico sullo schermo.
-- Violino: diteggiature, posizioni e segni d’arco, e una tastiera del manico sullo schermo.
-- Al lancio, le lezioni di chitarra e violino vanno dai primi passi al livello intermedio iniziale. Altre arriveranno più avanti.
-
-**Un accordatore gratuito**
-L’accordatore cromatico funziona senza account e senza connessione a internet. Scegli un preset per chitarra (standard, Drop D, DADGAD, accordature aperte e altro), il preset per violino o la modalità pianoforte. Imposta la tua intonazione di riferimento (la4 da 415 a 466 Hz) e salva accordature personalizzate.
+- Lezioni e spartiti: dalle prime note alla lettura, alle scale, agli accordi e ai brani. Lo spartito scorre con te e le note che cadono mostrano cosa arriva dopo.
 
 **Verifica del pianoforte**
 Ti chiedi se il tuo pianoforte acustico abbia bisogno di un accordatore? Suona le note richieste dall’app e vedi quali sono crescenti o calanti, di quanto, e se tutto il pianoforte è calato. Un verdetto chiaro ti aiuta a decidere se chiamare un accordatore di pianoforti. Misura soltanto; non insegna ad accordare. Un assistente guidato all’accordatura arriverà più avanti.
@@ -36,7 +31,7 @@ Ti chiedi se il tuo pianoforte acustico abbia bisogno di un accordatore? Suona l
 Sfide quotidiane, quiz, serie e punti esperienza ti tengono in carreggiata. Un solo account funziona sul web, su Android e su Windows.
 
 **Gratis e a pagamento**
-L’accordatore e le prime lezioni di ogni strumento sono gratuiti. Alcune lezioni successive e strumenti extra fanno parte di un potenziamento facoltativo. Se usi già l’app, tutto ciò che hai oggi resta tuo.
+Le prime lezioni e l’accordatore sono gratuiti. Alcune lezioni successive e strumenti extra fanno parte di un potenziamento facoltativo. Se usi già l’app, tutto ciò che hai oggi resta tuo.
 
 **Privacy**
 MIDI Portal chiede l’accesso al microfono solo quando apri una lezione, l’accordatore o la verifica del pianoforte, e spiega prima il motivo. Se rifiuti, tutto ciò che usa una tastiera MIDI o gli strumenti sullo schermo continua a funzionare.
@@ -45,21 +40,20 @@ Domande o idee? Usa «Invia feedback» nell’app.
 
 ## Features (one line each)
 
-- Lezioni di pianoforte, chitarra e violino
-- Valutazione con microfono: note, tempo e intonazione al violino
-- Controllo degli accordi di chitarra con indizi su ciò che ha sentito
-- Notazione in pentagramma e tablatura, diagrammi degli accordi e diteggiature
-- Accordatore cromatico con preset per chitarra, violino e pianoforte
-- Intonazione di riferimento regolabile e accordature personalizzate
+- Lezioni di pianoforte, dalle prime note ai brani completi
+- Suona seguendo le note che cadono, con lo spartito che scorre
+- Valutazione al microfono per pianoforte acustico: note e tempo
 - Verifica del pianoforte: scopri quali note di un pianoforte acustico sono scordate
-- Pianoforte, tastiera del manico di chitarra e di violino sullo schermo
+- Percorsi di lettura, ritmo, scale e accordi
+- Pianoforte sullo schermo e uso della tastiera del computer
+- Le lezioni scaricate funzionano offline
 - Sfide quotidiane, quiz, serie e punti esperienza
 - Supporto per tastiere MIDI USB
 - Il suono del microfono resta sul tuo dispositivo e non viene mai caricato
 
 ## Search terms
 
-pianoforte, chitarra, violino, lezioni di musica, accordatore, accordatore cromatico, accordatore pianoforte, imparare musica, spartiti, MIDI
+pianoforte, lezioni di musica, accordatore, accordatore pianoforte, imparare musica, spartiti, MIDI
 
 ## Other fields
 

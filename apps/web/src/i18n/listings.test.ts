@@ -59,6 +59,10 @@ describe("every listing", () => {
       expect(md, file).not.toMatch(/\b9[A-Z0-9]{11}\b/); // Store product ids look like 9NBLGGH...
     }
   });
+  it("describes a piano app: guitar and violin belong to the strings app", () => {
+    const strings = /guitar|gitar|chitarr|viol[aãií]|geige|viool|fiol|skrzyp|скрип|гитар|keman|biola|biyolin|गिटार|वायलिन|গিটার|বেহালা|گٹار|وائلن|غيتار|الكمان|กีตาร์|ไวโอลิน|ギター|バイオリン|바이올린|吉他|小提琴/i;
+    for (const file of all) expect(readFileSync(file, "utf8"), file).not.toMatch(strings);
+  });
   it("keeps a coming-later line for the guided tuning aid in the Play update note", () => {
     expect(readFileSync(join(root, "en-US", "play.md"), "utf8")).toMatch(/Coming later/);
   });

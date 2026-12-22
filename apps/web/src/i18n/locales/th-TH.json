@@ -311,7 +311,7 @@
   "mic.section.summary": "ตั้งค่าแล้ว: นอยส์เกต {gate} dB, ความหน่วงไมโครโฟน {latency} ms",
   "mic.section.summaryDevice": "ตั้งค่าสำหรับ {device} แล้ว: นอยส์เกต {gate} dB, ความหน่วงไมโครโฟน {latency} ms",
   "mic.section.title": "ไมโครโฟน",
-  "mic.setup.checkIntro": "เล่นโน้ต A หรือสายเปล่า คุณควรเห็นโน้ตที่คุณเล่น",
+  "mic.setup.checkIntro": "เล่นโน้ต A  คุณควรเห็นโน้ตที่คุณเล่น",
   "mic.setup.clicksFailed": "ได้ยินเสียงคลิกไม่ชัด (อาจเพราะหูฟังหรือลำโพงเบา) ลองเคาะตามแทน หรือข้ามไป",
   "mic.setup.humFiltered": "{hz} Hz (กรองออกแล้ว)",
   "mic.setup.input": "อินพุต",

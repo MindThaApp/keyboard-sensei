@@ -1,7 +1,7 @@
 # Microsoft Store listing (pl-PL)
 
-Text for Partner Center, language `pl-PL`. It describes only what version 1 plans to
-ship (see `docs/specs/MUSIC-PORTAL.md`); anything later is marked "coming later". No
+Text for Partner Center, language `pl-PL`. It describes only what the app
+ships; anything later is marked "coming later". No
 prices, Store account ids or product ids appear here. The field labels are in English
 for the person filling in Partner Center; the text under each label is the store text.
 
@@ -11,23 +11,18 @@ MIDI Portal
 
 ## Short description
 
-Ucz się gry na pianinie, gitarze i skrzypcach dzięki lekcjom, które Cię słuchają. Do tego darmowy stroik i sprawdzenie pianina akustycznego.
+Ucz się gry na pianinie dzięki lekcjom i utworom, które Cię słuchają, i sprawdź swoje pianino akustyczne.
 
 ## Description
 
-MIDI Portal pomaga uczyć się gry na pianinie, gitarze i skrzypcach dzięki krótkim, przyjaznym lekcjom, które słuchają Twojej gry. Aplikacja nazywała się wcześniej Midivory; Twoje konto i postępy zostają.
+MIDI Portal pomaga uczyć się gry na pianinie dzięki krótkim, przyjaznym lekcjom i utworom do wspólnego grania. Aplikacja nazywała się wcześniej Midivory; Twoje konto i postępy zostają.
 
 **Lekcje, które słuchają**
-Graj na prawdziwym instrumencie, a MIDI Portal słucha przez mikrofon. Sprawdza Twoje dźwięki i rytm. Na skrzypcach pokazuje też, jak blisko czystego stroju jest każdy dźwięk. W przypadku gitary akordy są oznaczane jako poprawne lub błędne, z podpowiedzią, co usłyszała aplikacja. Wszystko, co zbiera mikrofon, jest analizowane na Twoim komputerze i odrzucane. Nic nie jest nagrywane, a dźwięk nie jest przesyłany.
+Graj na prawdziwym instrumencie, a MIDI Portal słucha przez mikrofon. Sprawdza Twoje dźwięki i rytm. Wszystko, co zbiera mikrofon, jest analizowane na Twoim komputerze i odrzucane. Nic nie jest nagrywane, a dźwięk nie jest przesyłany.
 
-**Pianino, gitara i skrzypce**
+**Graj po swojemu**
 - Pianino: używaj klawiatury MIDI przez USB lub klawiatury na ekranie. Z pianinem akustycznym tryb mikrofonu ocenia melodie jednogłosowe. Klawiatury MIDI przez Bluetooth pojawią się w systemie Windows później.
-- Gitara: nuty na pięciolinii i w tabulaturze, diagramy akordów i gryf na ekranie.
-- Skrzypce: palcowanie, pozycje i oznaczenia smyczkowania oraz podstrunnica na ekranie.
-- Na starcie lekcje gitary i skrzypiec obejmują drogę od pierwszych kroków do początku poziomu średniozaawansowanego. Kolejne pojawią się później.
-
-**Darmowy stroik**
-Stroik chromatyczny działa bez konta i bez połączenia z internetem. Wybierz ustawienie dla gitary (standardowy, Drop D, DADGAD, stroje otwarte i inne), ustawienie dla skrzypiec lub tryb pianina. Ustaw własną wysokość odniesienia (A4 od 415 do 466 Hz) i zapisuj własne stroje.
+- Lekcje i nuty: od pierwszych dźwięków po czytanie nut, gamy, akordy i utwory. Nuty przewijają się razem z Tobą, a spadające nuty pokazują, co będzie dalej.
 
 **Sprawdzenie pianina**
 Zastanawiasz się, czy Twoje pianino akustyczne wymaga strojenia? Zagraj dźwięki, o które prosi aplikacja, i zobacz, które są za wysokie lub za niskie, o ile i czy całe pianino nie obniżyło stroju. Czytelny werdykt pomaga zdecydować, czy wezwać stroiciela. Aplikacja tylko mierzy; nie uczy strojenia. Asystent strojenia pojawi się później.
@@ -36,7 +31,7 @@ Zastanawiasz się, czy Twoje pianino akustyczne wymaga strojenia? Zagraj dźwię
 Codzienne wyzwania, quizy, serie i punkty doświadczenia pomagają wytrwać. Jedno konto działa w sieci, na Androidzie i w systemie Windows.
 
 **Za darmo i płatnie**
-Stroik i pierwsze lekcje każdego instrumentu są darmowe. Niektóre późniejsze lekcje i dodatkowe narzędzia należą do opcjonalnego rozszerzenia. Jeśli już korzystasz z aplikacji, wszystko, co masz dziś, pozostaje Twoje.
+Pierwsze lekcje i stroik są darmowe. Niektóre późniejsze lekcje i dodatkowe narzędzia należą do opcjonalnego rozszerzenia. Jeśli już korzystasz z aplikacji, wszystko, co masz dziś, pozostaje Twoje.
 
 **Prywatność**
 MIDI Portal prosi o dostęp do mikrofonu tylko wtedy, gdy otwierasz lekcję, stroik lub sprawdzenie pianina, i najpierw wyjaśnia dlaczego. Jeśli odmówisz, wszystko, co korzysta z klawiatury MIDI lub instrumentów na ekranie, nadal działa.
@@ -45,21 +40,20 @@ Masz pytania lub pomysły? Użyj opcji „Wyślij opinię” w aplikacji.
 
 ## Features (one line each)
 
-- Lekcje pianina, gitary i skrzypiec
-- Ocena z mikrofonu: dźwięki, rytm i intonacja na skrzypcach
-- Sprawdzanie akordów gitarowych z podpowiedziami, co usłyszano
-- Zapis na pięciolinii i w tabulaturze, diagramy akordów i palcowanie
-- Stroik chromatyczny z ustawieniami dla gitary, skrzypiec i pianina
-- Regulowana wysokość odniesienia i własne stroje
+- Lekcje gry na pianinie od pierwszych dźwięków po całe utwory
+- Granie ze spadającymi nutami i przewijanym zapisem nutowym
+- Ocena przez mikrofon dla pianina akustycznego: dźwięki i rytm
 - Sprawdzenie pianina: zobacz, które dźwięki pianina akustycznego są rozstrojone
-- Pianino, gryf gitary i podstrunnica skrzypiec na ekranie
+- Kursy czytania nut, rytmu, gam i akordów
+- Pianino na ekranie i gra na klawiaturze komputera
+- Pobrane lekcje działają offline
 - Codzienne wyzwania, quizy, serie i punkty doświadczenia
 - Obsługa klawiatur MIDI przez USB
 - Dźwięk z mikrofonu zostaje na urządzeniu i nigdy nie jest przesyłany
 
 ## Search terms
 
-pianino, gitara, skrzypce, lekcje muzyki, stroik, stroik chromatyczny, strojenie pianina, nauka muzyki, nuty, MIDI
+pianino, lekcje muzyki, stroik, strojenie pianina, nauka muzyki, nuty, MIDI
 
 ## Other fields
 

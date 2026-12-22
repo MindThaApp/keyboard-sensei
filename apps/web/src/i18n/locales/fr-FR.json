@@ -311,7 +311,7 @@
   "mic.section.summary": "Configuré : noise gate {gate} dB, délai du micro {latency} ms.",
   "mic.section.summaryDevice": "Configuré pour {device} : noise gate {gate} dB, délai du micro {latency} ms.",
   "mic.section.title": "Microphone",
-  "mic.setup.checkIntro": "Joue un la, ou tes cordes à vide. Tu devrais voir la note que tu joues.",
+  "mic.setup.checkIntro": "Joue un la. Tu devrais voir la note que tu joues.",
   "mic.setup.clicksFailed": "Les clics ne sont pas revenus clairement (casque, ou haut-parleur trop faible). Essaie plutôt de jouer en rythme, ou passe cette étape.",
   "mic.setup.humFiltered": "{hz} Hz (filtré)",
   "mic.setup.input": "Entrée",

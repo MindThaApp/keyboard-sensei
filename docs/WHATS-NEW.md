@@ -14,6 +14,8 @@ more to learn.
   the microphone and get graded on notes and timing.
 - **Piano check.** Find out which notes on an acoustic piano are out of tune, how
   far, and whether the whole piano has drifted flat.
+- **Offline lessons.** Downloaded lessons work without a connection, and your
+  attempts sync when you are back online.
 - **MIDI Portal for Windows**, from the Microsoft Store, with USB MIDI
   keyboards and the microphone.
 - **A new name and look**, including the app name, icon and web page title.
@@ -33,4 +35,3 @@ Everything piano learners could use before is still free for existing users.
 - A guided piano tuning aid, with safety guidance. Piano check only measures for
   now.
 - Bluetooth MIDI keyboards on Windows.
-- Offline lessons.

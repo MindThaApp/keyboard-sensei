@@ -311,7 +311,7 @@
   "mic.section.summary": "Naka-set up: noise gate {gate} dB, delay ng mic {latency} ms.",
   "mic.section.summaryDevice": "Naka-set up para sa {device}: noise gate {gate} dB, delay ng mic {latency} ms.",
   "mic.section.title": "Mikropono",
-  "mic.setup.checkIntro": "Tumugtog ng A, o ng mga bukas mong kuwerdas. Dapat mong makita ang notang tinutugtog mo.",
+  "mic.setup.checkIntro": "Tumugtog ng A. Dapat mong makita ang notang tinutugtog mo.",
   "mic.setup.clicksFailed": "Hindi malinaw na narinig ang mga click (dahil sa headphones o mahinang speaker). Subukan na lang ang pagsabay sa tapik, o laktawan.",
   "mic.setup.humFiltered": "{hz} Hz (na-filter)",
   "mic.setup.input": "Input",

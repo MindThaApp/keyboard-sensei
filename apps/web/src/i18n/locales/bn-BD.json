@@ -311,7 +311,7 @@
   "mic.section.summary": "সেট আপ করা আছে: নয়েজ গেট {gate} dB, মাইকের বিলম্ব {latency} ms।",
   "mic.section.summaryDevice": "{device}-এর জন্য সেট আপ করা আছে: নয়েজ গেট {gate} dB, মাইকের বিলম্ব {latency} ms।",
   "mic.section.title": "মাইক্রোফোন",
-  "mic.setup.checkIntro": "একটি A সুর বা খোলা তারগুলো বাজান। আপনি যে সুর বাজান তা দেখতে পাওয়ার কথা।",
+  "mic.setup.checkIntro": "একটি A সুর বাজান। আপনি যে সুর বাজান তা দেখতে পাওয়ার কথা।",
   "mic.setup.clicksFailed": "ক্লিকগুলো স্পষ্ট শোনা যায়নি (হেডফোন বা আস্তে স্পিকারের কারণে)। বদলে তালে তালে বাজিয়ে দেখুন, বা বাদ দিন।",
   "mic.setup.humFiltered": "{hz} Hz (ফিল্টার করা হয়েছে)",
   "mic.setup.input": "ইনপুট",

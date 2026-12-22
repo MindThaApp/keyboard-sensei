@@ -311,7 +311,7 @@
   "mic.section.summary": "已设置：噪声门 {gate} dB，麦克风延迟 {latency} ms。",
   "mic.section.summaryDevice": "已为 {device} 设置：噪声门 {gate} dB，麦克风延迟 {latency} ms。",
   "mic.section.title": "麦克风",
-  "mic.setup.checkIntro": "弹一个 A 音或空弦，你应该能看到自己弹的音。",
+  "mic.setup.checkIntro": "弹一个 A 音，你应该能看到自己弹的音。",
   "mic.setup.clicksFailed": "没能清楚地听到咔嗒声（可能戴着耳机或扬声器音量太小）。请改为跟着咔嗒声弹奏，或跳过这一步。",
   "mic.setup.humFiltered": "{hz} Hz（已滤除）",
   "mic.setup.input": "输入",

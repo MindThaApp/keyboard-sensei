@@ -311,7 +311,7 @@
   "mic.section.summary": "Configurado: noise gate {gate} dB, atraso do microfone {latency} ms.",
   "mic.section.summaryDevice": "Configurado para {device}: noise gate {gate} dB, atraso do microfone {latency} ms.",
   "mic.section.title": "Microfone",
-  "mic.setup.checkIntro": "Toque um lá ou as cordas soltas. Você deve ver a nota que toca.",
+  "mic.setup.checkIntro": "Toque um lá. Você deve ver a nota que toca.",
   "mic.setup.clicksFailed": "Os cliques não voltaram com clareza (fones de ouvido ou alto-falante baixo). Tente tocar junto com os cliques ou pule esta etapa.",
   "mic.setup.humFiltered": "{hz} Hz (filtrado)",
   "mic.setup.input": "Entrada",

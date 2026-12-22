@@ -34,7 +34,7 @@ Wondering whether your acoustic piano needs a tuner? Play the notes the app asks
 Daily challenges, quizzes, streaks and experience points keep you going. One account works on the web, on Android and on Windows.
 
 **Free and paid**
-The first lessons and the Piano check are free. Some later lessons and extra tools are part of an optional upgrade. If you already use the app, everything you have today stays yours.
+The first lessons and the tuner are free. Some later lessons and extra tools are part of an optional upgrade. If you already use the app, everything you have today stays yours.
 
 **Privacy**
 MIDI Portal asks for microphone access only when you open a lesson or the Piano check, and explains why first. If you say no, everything that uses a MIDI keyboard or the on-screen piano still works.

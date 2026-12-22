@@ -2,8 +2,8 @@
 
 Listing copy for Google Play and the Microsoft Store, kept in the repo so every
 release uses the same words. The full, per-language drafts are in
-`docs/store/listings/` (`en-US` is the source; the other languages need redoing from
-it, see `docs/store/listings/README.md`). No prices, account ids or product ids belong
+`docs/store/listings/` (`en-US` is the source; see
+`docs/store/listings/README.md`). No prices, account ids or product ids belong
 in these files.
 
 Rules:

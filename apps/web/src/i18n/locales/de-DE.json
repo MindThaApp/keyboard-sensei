@@ -311,7 +311,7 @@
   "mic.section.summary": "Eingerichtet: Noise-Gate {gate} dB, Mikrofonverzögerung {latency} ms.",
   "mic.section.summaryDevice": "Eingerichtet für {device}: Noise-Gate {gate} dB, Mikrofonverzögerung {latency} ms.",
   "mic.section.title": "Mikrofon",
-  "mic.setup.checkIntro": "Spiel ein A oder deine leeren Saiten. Du solltest den gespielten Ton sehen.",
+  "mic.setup.checkIntro": "Spiel ein A. Du solltest den gespielten Ton sehen.",
   "mic.setup.clicksFailed": "Die Klicks kamen nicht deutlich zurück (Kopfhörer oder ein leiser Lautsprecher). Probiere stattdessen das Mitklopfen oder überspringe den Schritt.",
   "mic.setup.humFiltered": "{hz} Hz (herausgefiltert)",
   "mic.setup.input": "Eingang",

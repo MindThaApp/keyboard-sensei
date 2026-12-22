@@ -311,7 +311,7 @@
   "mic.section.summary": "Ingesteld: ruispoort {gate} dB, microfoonvertraging {latency} ms.",
   "mic.section.summaryDevice": "Ingesteld voor {device}: ruispoort {gate} dB, microfoonvertraging {latency} ms.",
   "mic.section.title": "Microfoon",
-  "mic.setup.checkIntro": "Speel een A, of je lege snaren. Je zou de noot die je speelt moeten zien.",
+  "mic.setup.checkIntro": "Speel een A. Je zou de noot die je speelt moeten zien.",
   "mic.setup.clicksFailed": "De klikken kwamen niet duidelijk terug (koptelefoon of een zachte speaker). Probeer in plaats daarvan mee te tikken, of sla over.",
   "mic.setup.humFiltered": "{hz} Hz (weggefilterd)",
   "mic.setup.input": "Invoer",

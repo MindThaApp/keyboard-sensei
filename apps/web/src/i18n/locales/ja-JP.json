@@ -311,7 +311,7 @@
   "mic.section.summary": "設定済み：ノイズゲート {gate} dB、マイクの遅延 {latency} ms。",
   "mic.section.summaryDevice": "{device}で設定済み：ノイズゲート {gate} dB、マイクの遅延 {latency} ms。",
   "mic.section.title": "マイク",
-  "mic.setup.checkIntro": "Aの音か、開放弦を弾いてください。弾いた音が表示されるはずです。",
+  "mic.setup.checkIntro": "Aの音を弾いてください。弾いた音が表示されるはずです。",
   "mic.setup.clicksFailed": "クリック音をはっきり聞き取れませんでした（ヘッドホン使用中、またはスピーカーの音が小さい）。代わりにクリックに合わせて弾く方法を試すか、スキップしてください。",
   "mic.setup.humFiltered": "{hz} Hz（除去済み）",
   "mic.setup.input": "入力",

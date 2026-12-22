@@ -311,7 +311,7 @@
   "mic.section.summary": "Configurato: noise gate {gate} dB, ritardo del microfono {latency} ms.",
   "mic.section.summaryDevice": "Configurato per {device}: noise gate {gate} dB, ritardo del microfono {latency} ms.",
   "mic.section.title": "Microfono",
-  "mic.setup.checkIntro": "Suona un la o le corde a vuoto. Dovresti vedere la nota che suoni.",
+  "mic.setup.checkIntro": "Suona un la. Dovresti vedere la nota che suoni.",
   "mic.setup.clicksFailed": "I clic non sono tornati in modo chiaro (cuffie o altoparlante troppo basso). Prova invece a suonare a tempo, oppure salta.",
   "mic.setup.humFiltered": "{hz} Hz (filtrato)",
   "mic.setup.input": "Ingresso",

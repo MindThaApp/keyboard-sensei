@@ -311,7 +311,7 @@
   "mic.section.summary": "Sudah diatur: gerbang derau {gate} dB, jeda mikrofon {latency} ms.",
   "mic.section.summaryDevice": "Sudah diatur untuk {device}: gerbang derau {gate} dB, jeda mikrofon {latency} ms.",
   "mic.section.title": "Mikrofon",
-  "mic.setup.checkIntro": "Mainkan nada A, atau senar terbukamu. Nada yang kamu mainkan akan terlihat.",
+  "mic.setup.checkIntro": "Mainkan nada A. Nada yang kamu mainkan akan terlihat.",
   "mic.setup.clicksFailed": "Bunyi klik tidak terdengar jelas (headphone, atau speaker pelan). Coba ikuti dengan ketukan, atau lewati.",
   "mic.setup.humFiltered": "{hz} Hz (disaring)",
   "mic.setup.input": "Input",
