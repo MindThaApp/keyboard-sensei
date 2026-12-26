@@ -54,7 +54,7 @@ The build must run without a server: the course ships inside the app as a genera
 
 ## 7. Languages
 
-Top 20 by speakers, same set as the piano app: English, Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Swahili, Marathi, Telugu, Turkish, Tamil, Vietnamese, Korean. Strings live in `apps/strings/src/i18n/locales/<code>.json` (codes: en zh hi es fr ar bn pt ru ur id de ja sw mr te tr ta vi ko), keyed, with `en.json` as the source and fallback for any missing key. The language follows the device unless chosen in the Progress tab; Arabic and Urdu switch the page to right-to-left. `pnpm locales` checks every locale file for missing, empty or unknown keys and for changed `{placeholders}`. Course text (lesson titles and explanations) is still English and is a separate translation pass.
+Top 20 by speakers, same set as the piano app: English, Mandarin Chinese, Hindi, Spanish, French, Arabic, Bengali, Portuguese, Russian, Urdu, Indonesian, German, Japanese, Swahili, Marathi, Telugu, Turkish, Tamil, Vietnamese, Korean. Strings live in `apps/strings/src/i18n/locales/<code>.json` (codes: en zh hi es fr ar bn pt ru ur id de ja sw mr te tr ta vi ko), keyed, with `en.json` as the source and fallback for any missing key. The language follows the device unless chosen in Settings; Arabic and Urdu switch the page to right-to-left. `pnpm locales` checks every locale file for missing, empty or unknown keys and for changed `{placeholders}`. Course text (lesson titles and explanations) is still English and is a separate translation pass.
 
 ## 8. Interface quality
 
@@ -96,9 +96,11 @@ In: shell, tuner, intonation play-along over the course, progress, practice time
 
 Decided (2026-12-06): tiers are shown to learners as 1-5 (internal ids stay 0-4); the streak goal is configurable in Settings, default 5 minutes (recommended: short enough to keep a habit, long enough to mean real playing).
 
+Decided (2026-12-26): the name is Strings Portal and the app id is `com.mindthaapp.strings`. Suggested store title: "Strings Portal: Learn Violin".
+
 Still open:
 
-- Final product name (fallbacks: Bowline, Fingerboard).
+- Check that the name is free in the Google Play and Microsoft Store apps before publishing.
 
 ## 13. Status (2026-12-22)
 
@@ -115,7 +117,7 @@ Built and checked in a desktop browser with synthesised violin audio fed in as t
 Not done:
 
 - Tests on real phones, tablets and violins, including the click-delay measurement.
-- Android, iOS and Windows packages: waiting for the final name and app id (the id in `capacitor.config.ts` is a placeholder).
+- Android, iOS and Windows packages: after the web version has been tried with a real violin.
 - Translation of the course text. It is shown in English and marked as English for screen readers.
 - Native-speaker review of the interface translations.
 - "Speak offsets" option and text-size setting from sections 3 and 6.
