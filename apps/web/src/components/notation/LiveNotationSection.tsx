@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from "react";
+import { t } from "../../i18n";
 import { midiToVexKey } from "../../utils/measureNotation";
 import { useMidiContext } from "../midi/MidiContext";
 import NotationRenderer from "./NotationRenderer";

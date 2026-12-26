@@ -1,6 +1,16 @@
-# Midivory
+# MIDI Portal
 
-Piano MIDI Player.
+Piano lessons and play-along songs with your MIDI keyboard, microphone grading for acoustic
+pianos and a Piano check. Formerly **Midivory**. Guitar and violin content is not part of this
+app: it lives in shared packages (`docs/specs/SHARED-PACKAGES.md`) used by the separate strings
+app. The earlier multi-instrument plan is `docs/specs/MUSIC-PORTAL.md` (superseded).
+
+The product name changed; the technical identifiers did not. The Android id
+`com.midivory.app`, the `@keyboard-sensei/*` packages, the `keyboard_sensei` database,
+the `keyboard-sensei-*` Docker volumes and GHCR images, the `ks-*` / `keyboard-sensei-*`
+browser storage keys and every lesson id stay as they are, because stored data and
+installed apps depend on them (spec section 1.2). `node scripts/check-old-name.mjs`
+keeps the old name out of everything else.
 
 Full-stack piano learning app. pnpm monorepo: `apps/web` (React/Vite/TypeScript/Tailwind/VexFlow/Zustand), `apps/api` (Express 5/Prisma/PostgreSQL/JWT/Zod), plus shared `packages/*` for domain types, MIDI capture/scoring, note naming, and lesson validation.
 
